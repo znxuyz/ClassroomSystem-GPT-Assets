@@ -49,3 +49,4 @@ Y2-01 蛋蛋孵化所正在製作。正式整合及實機驗收由 Claude 接手
 | 16 | Y2-02 第十六批：怪奇混搭獸標題 | [d6072b6](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/d6072b63ae38d692f3d3030f1c2eb6138707e540) |
 ### [Y2-03 變異花園](Y2-03-QA.md) · [預覽](../../previews/Y2-03/key.webp)
 [花園合成](../../previews/Y2-03/scene.webp) · [分層](../../previews/Y2-03/layers.png)
+[穿葉](../../previews/Y2-03/traverse.webp) · [離葉](../../previews/Y2-03/traverse-back.webp)
