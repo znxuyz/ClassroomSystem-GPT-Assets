@@ -36,3 +36,15 @@ Y2-01 蛋蛋孵化所正在製作。正式整合及實機驗收由 Claude 接手
 [混合機](../../previews/Y2-02/core.png)
 [彩煙](../../previews/Y2-02/burst.mp4)
 [標題](../../previews/Y2-02/title.png)
+
+| 批次 | 內容 | 提交 |
+|---|---|---|
+| 9 | Y2-02 第九批：混搭工坊構圖與進料方向檢查 | [2ac001d](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/2ac001d4c3518298b11c9fcd3dbe97455629d5e4) |
+| 10 | Y2-02 第十批：混搭工坊 4K 四層 | [0a6c3e3](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/0a6c3e3af262b905162ef9373101df1d8eebda00) |
+| 11 | Y2-02 第十一批：漏斗喉口 | [f69cfd1](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/f69cfd166301ba680467866e54e5b1a7eeeebdc7) |
+| 12 | Y2-02 第十二批：工坊三層配樂與機械音效 | [935a771](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/935a7719314c969fd6f43843d1a710b2e4696286) |
+| 13 | Y2-02 第十三批：送料機卡包與封口 | [984081e](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/984081e8a93210aa660527ada82c38c54c82adaa) |
+| 14 | Y2-02 第十四批：混合機轉子與進料 | [24ba826](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/24ba826b5eeae8f2393310bf0f52c6a870227d69) |
+| 15 | Y2-02 第十五批：雙排氣彩煙 | [43133ea](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/43133ea51d97d39fea08b859cf06ba6d6b9e1184) |
+| 16 | Y2-02 第十六批：怪奇混搭獸標題 | [d6072b6](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/d6072b63ae38d692f3d3030f1c2eb6138707e540) |
+\n### [Y2-03 變異花園](Y2-03-QA.md) · [預覽](../../previews/Y2-03/key.webp)
