@@ -1,0 +1,1 @@
+convert \( Y2-04-title.png -resize 560 -background '#171633' -alpha remove \) \( Y2-04-title.png -resize 320 -background '#fff2d1' -alpha remove -gravity center -extent 560x110 \) -append ../../../previews/Y2-04/title.png

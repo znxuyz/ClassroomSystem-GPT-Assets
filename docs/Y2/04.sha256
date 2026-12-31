@@ -50,6 +50,10 @@ f70d5d3fce4a7c2d067c6b043495fe934dd811c939ef5ea24fb9fc8ebde2dbf0  cards/Y2-04/sc
 fdfdd6769cb8bc88bc99e06d70e2f6f14fd010c126dacbe393db0d8763ba0573  cards/Y2-04/scene/source/traverse.cjs
 9bd84849c0160331321a900344a04121b7878f01908a0531ec0851e55787ea86  cards/Y2-04/scene/source/tunnel.png
 cb02efdd3ee468ee224032289f3fe72a904e0e54ac1090a9787b3ccb41bac1ef  cards/Y2-04/scene/source/valley.png
+d9496ed6cfd1ed47c46862e448c9e2656d7b8347b9012df03c23ebba4037a35e  cards/Y2-04/title/Y2-04-title.png
+56deaf500f604616ad60658f401d6f492a0c38d90a0c0102e1e5ae59bbf03126  cards/Y2-04/title/Y2-04-title.webp
+a1f0df4fbc490f3b1efcb2064aa24b93cee0cc66a75d94a580611b74ecd2303d  cards/Y2-04/title/source/letter.cjs
+8f924480f69f4aefa03b985fc9b3e62903f65ce8ac9809ae5c4f04f13c626dcf  cards/Y2-04/title/source/preview.sh
 dd87d831dec4e6d7fb39b42f40f0c5d5f2e5f4b747d5a0dd36dcb60abed88f47  previews/Y2-04/blend.png
 dcbab1e1a68bf3e91da1db41f8c2a7b4a42860e35057f92571eea2109f27c828  previews/Y2-04/burst.mp4
 444908f32ae93a066166cbb720c9d854c127c179f61f4931432bfb215379157e  previews/Y2-04/check.txt
@@ -66,6 +70,7 @@ e31d6fdd1095a9506ec50ebe656088befcc988ac27e2628f001107fdfdc471ce  previews/Y2-04
 ef0802ec756ee81a0098fa0deb8056a5b93284e547bb141d6192dc0d8632dd4b  previews/Y2-04/shift-1.png
 b57dfdf67672d3403db13f59692e157e5b4b20e45a0cc7cd8139eb72dfa0ee1c  previews/Y2-04/shift1.png
 2c24d7735a0fa937a2f251e9a4b25a56d6dddd2ceee30c1ea55c23600af10b05  previews/Y2-04/strike.png
+db2e0e7fd7e662be4cbcf8c5ba2d7c4856da95cdea7fbcca16c3c317220adf1b  previews/Y2-04/title.png
 1f207ac3b6621f4098d50f7b4a330185a5c47fad680c27984d911e77e40328df  previews/Y2-04/traverse.webp
 629ad2a9394b5054fce2c758138d484058e52595d3debe94df08246b633f5417  previews/Y2-04/valley.png
 8d39b4a6322a3eb33ae5e3d1296af874c91f57d2c70ff3bc5d554ec4d925370d  vfx/Y2-04/thunderburst/Y2-04-fx-thunderburst.png
