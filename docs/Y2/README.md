@@ -47,4 +47,5 @@ Y2-01 蛋蛋孵化所正在製作。正式整合及實機驗收由 Claude 接手
 | 14 | Y2-02 第十四批：混合機轉子與進料 | [24ba826](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/24ba826b5eeae8f2393310bf0f52c6a870227d69) |
 | 15 | Y2-02 第十五批：雙排氣彩煙 | [43133ea](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/43133ea51d97d39fea08b859cf06ba6d6b9e1184) |
 | 16 | Y2-02 第十六批：怪奇混搭獸標題 | [d6072b6](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/d6072b63ae38d692f3d3030f1c2eb6138707e540) |
-\n### [Y2-03 變異花園](Y2-03-QA.md) · [預覽](../../previews/Y2-03/key.webp)
+### [Y2-03 變異花園](Y2-03-QA.md) · [預覽](../../previews/Y2-03/key.webp)
+[花園合成](../../previews/Y2-03/scene.webp) · [分層](../../previews/Y2-03/layers.png)
