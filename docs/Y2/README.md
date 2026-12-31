@@ -160,3 +160,17 @@ Y2-01 蛋蛋孵化所正在製作。正式整合及實機驗收由 Claude 接手
 第62批 [三段霓虹燈與竹蒸籠](Y2-08-QA.md)
 第63批 [霓虹蒸氣爆發](Y2-08-QA.md)
 第64批 [霓虹夜市標題](Y2-08-QA.md)
+
+|批次|提交|
+|---|---|
+| Y2-08 第57批 霓虹夜市構圖 | [1025f75](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/1025f756b6980d50832ffac18d4d379581595041) |
+| Y2-08 第58批 雨後夜市四層 | [50b2ede](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/50b2ede87a68162b9f545d34f2f06c0d12de6037) |
+| Y2-08 第59批 霓虹雲門穿巷特寫 | [7c37e6c](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/7c37e6cbe700911dace4d8cdd9c74f74140dbc98) |
+| Y2-08 第60批 夜市電音與蒸氣燈響 | [797b02d](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/797b02dc4471768b4eaa57114c5645df1da1a3d6) |
+| Y2-08 第61批 燈籠蒸籠霓虹箔卡包 | [9a0d180](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/9a0d180441a114a501cc1db025dd3a3d28df590c) |
+| Y2-08 第62批 三段霓虹燈與竹蒸籠 | [570ac28](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/570ac28f0cabf092b37d0652e55dc5c74bfcc48c) |
+| Y2-08 第63批 霓虹蒸氣爆發 | [4380e5e](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/4380e5e1da4d38a362cff437fc0ac489c321150d) |
+| Y2-08 第64批 霓虹夜市標題 | [cadeb91](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/cadeb91ca3c4db3c93a14de0efc554b25c96f6d5) |
+
+### [Y2-09 古代遺跡守衛](Y2-09-QA.md) · [構圖](../../previews/Y2-09/key.webp)
+第65批 [古代遺跡守衛構圖](Y2-09-QA.md)
