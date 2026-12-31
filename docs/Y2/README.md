@@ -13,3 +13,4 @@ Y2-01 蛋蛋孵化所正在製作。正式整合及實機驗收由 Claude 接手
 [卡包](../../previews/Y2-01/pack.png)
 [孵化蛋](../../previews/Y2-01/core.png)
 [爆發](../../previews/Y2-01/burst.mp4)
+[標題](../../previews/Y2-01/title.png)
