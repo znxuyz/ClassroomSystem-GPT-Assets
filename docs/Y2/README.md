@@ -29,3 +29,4 @@ Y2-01 蛋蛋孵化所正在製作。正式整合及實機驗收由 Claude 接手
 | 8 | Y2-01 第八批：蛋蛋孵化所標題 | [dc59706](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/dc59706e31e583ea3b8288d02845d40210afa5c4) |
 
 ### [Y2-02 怪奇混搭獸](Y2-02-QA.md) · [預覽](../../previews/Y2-02/key.webp)
+[工坊合成](../../previews/Y2-02/scene.webp) · [分層](../../previews/Y2-02/layers.png)
