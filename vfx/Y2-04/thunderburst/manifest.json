@@ -1,0 +1,23 @@
+{
+  "themeId": "Y2-04",
+  "effect": "thunderburst",
+  "file": "Y2-04-fx-thunderburst.png",
+  "width": 4096,
+  "height": 4096,
+  "columns": 8,
+  "rows": 8,
+  "frames": 64,
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "fps": 24,
+  "loop": false,
+  "frameOrder": "row-major-left-to-right",
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "recommendedBlend": "normal",
+  "alpha": true,
+  "peakFrameOneBased": 20,
+  "sha256": "8d39b4a6322a3eb33ae5e3d1296af874c91f57d2c70ff3bc5d554ec4d925370d"
+}
