@@ -1,0 +1,23 @@
+{
+  "themeId": "Y2-03",
+  "effect": "spores",
+  "file": "Y2-03-fx-spores.png",
+  "width": 4096,
+  "height": 4096,
+  "columns": 8,
+  "rows": 8,
+  "frames": 64,
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "fps": 24,
+  "loop": false,
+  "frameOrder": "row-major-left-to-right",
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "recommendedBlend": "normal",
+  "alpha": true,
+  "peakFrameOneBased": 21,
+  "sha256": "ad31c06a96330e90f697c2728aab786e2a36dac6edbb45a252fafa3f19f23cd3"
+}
