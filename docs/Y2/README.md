@@ -118,3 +118,17 @@ Y2-01 蛋蛋孵化所正在製作。正式整合及實機驗收由 Claude 接手
 第46批 [山紋銅鐘與雙索撞槌](Y2-06-QA.md)
 第47批 [氣勁竹葉爆發](Y2-06-QA.md)
 第48批 [功夫動物標題](Y2-06-QA.md)
+
+|批次|提交|
+|---|---|
+| Y2-06 第41批 功夫動物構圖 | [aaca104](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/aaca104a61e2b99aa56445b9854a7d05b91e2cf5) |
+| Y2-06 第42批 道館庭院四層 | [1eec681](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/1eec6814005861d51aa32f33f1c4194bb9a4ea0d) |
+| Y2-06 第43批 晨霧穿門特寫 | [4af6e44](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/4af6e44ecda124a2b88af2647028f82ee52f69ad) |
+| Y2-06 第44批 松門鼓笛與銅鐘 | [54ffb3c](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/54ffb3c9ce00a191d2bfdf16f39cfe2a52f6905a) |
+| Y2-06 第45批 竹葉銅金青石紙卡包 | [dbfa78e](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/dbfa78e63437284def7a45e4262b97f1bd7f209e) |
+| Y2-06 第46批 山紋銅鐘與雙索撞槌 | [c3e1d69](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/c3e1d6930b776fc572f088ec32cee1fb45b58f5a) |
+| Y2-06 第47批 氣勁竹葉爆發 | [9d936aa](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/9d936aacbf79cf84d00d92593c5ffbeb727e9334) |
+| Y2-06 第48批 功夫動物標題 | [c0c1fa3](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/c0c1fa3dab47e52af3649dd67f7f6614c0826987) |
+
+### [Y2-07 極限運動](Y2-07-QA.md) · [構圖](../../previews/Y2-07/key.webp)
+第49批 [極限運動構圖](Y2-07-QA.md)
