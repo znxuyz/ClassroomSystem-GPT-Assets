@@ -1,0 +1,23 @@
+{
+  "themeId": "Y2-10",
+  "effect": "pumpkinparty",
+  "file": "Y2-10-fx-pumpkinparty.png",
+  "width": 4096,
+  "height": 4096,
+  "columns": 8,
+  "rows": 8,
+  "frames": 64,
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "fps": 24,
+  "loop": false,
+  "frameOrder": "row-major-left-to-right",
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "recommendedBlend": "normal",
+  "alpha": true,
+  "peakFrameOneBased": 21,
+  "sha256": "09886f5c08270b83d440ae9083a864cac16c8dd7a3c0c9242142b2b3bc9d6c3b"
+}
