@@ -32,3 +32,4 @@ Y2-01 蛋蛋孵化所正在製作。正式整合及實機驗收由 Claude 接手
 [工坊合成](../../previews/Y2-02/scene.webp) · [分層](../../previews/Y2-02/layers.png)
 [漏斗特寫](../../previews/Y2-02/traverse.png)
 [工坊合奏](../../audio/Y2-02/bgm/listen-reveal.ogg) · [機械音效](../../audio/Y2-02/sfx/listen-all.ogg)
+[卡包](../../previews/Y2-02/pack.png)
