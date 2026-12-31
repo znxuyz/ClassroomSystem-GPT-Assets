@@ -1,0 +1,205 @@
+{
+  "size": 2048,
+  "origin": "top left",
+  "center": [
+    1024,
+    1024
+  ],
+  "scale": 1,
+  "layers": [
+    {
+      "n": "tube-1",
+      "pivot": [
+        768,
+        560
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        491,
+        451,
+        913,
+        681
+      ],
+      "center": [
+        702,
+        566
+      ]
+    },
+    {
+      "n": "tube-2",
+      "pivot": [
+        1024,
+        560
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        878,
+        451,
+        1169,
+        681
+      ],
+      "center": [
+        1023.5,
+        566
+      ]
+    },
+    {
+      "n": "tube-3",
+      "pivot": [
+        1280,
+        560
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        1134,
+        451,
+        1556,
+        681
+      ],
+      "center": [
+        1345,
+        566
+      ]
+    },
+    {
+      "n": "neon-sign",
+      "pivot": [
+        1024,
+        1590
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        397,
+        362,
+        1649,
+        1615
+      ],
+      "center": [
+        1023,
+        988.5
+      ]
+    },
+    {
+      "n": "steamer",
+      "pivot": [
+        1024,
+        1644
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        500,
+        958,
+        1412,
+        1648
+      ],
+      "center": [
+        956,
+        1303
+      ]
+    },
+    {
+      "n": "neon-glow",
+      "pivot": [
+        1024,
+        560
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        491,
+        451,
+        1556,
+        681
+      ],
+      "center": [
+        1023.5,
+        566
+      ]
+    },
+    {
+      "n": "steam",
+      "pivot": [
+        1109,
+        1195
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        807,
+        721,
+        1323,
+        1207
+      ],
+      "center": [
+        1065,
+        964
+      ]
+    },
+    {
+      "n": "normal",
+      "pivot": [
+        1024,
+        1644
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        397,
+        362,
+        1649,
+        1648
+      ],
+      "center": [
+        1023,
+        1005
+      ]
+    },
+    {
+      "n": "lit",
+      "pivot": [
+        1024,
+        1644
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        397,
+        362,
+        1649,
+        1648
+      ],
+      "center": [
+        1023,
+        1005
+      ]
+    },
+    {
+      "n": "glow",
+      "pivot": [
+        1024,
+        1644
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        397,
+        362,
+        1649,
+        1648
+      ],
+      "center": [
+        1023,
+        1005
+      ]
+    }
+  ],
+  "vents": [
+    [
+      914,
+      1183
+    ],
+    [
+      1109,
+      1195
+    ],
+    [
+      1239,
+      1157
+    ]
+  ]
+}
