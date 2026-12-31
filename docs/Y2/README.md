@@ -8,3 +8,5 @@ Y2-01 蛋蛋孵化所正在製作。正式整合及實機驗收由 Claude 接手
 [場景](../../cards/Y2-01/scene/) · [疊圖](../../previews/Y2-01/scene.webp) · [視差](../../previews/Y2-01/parallax.html)
 
 [穿越特寫](../../previews/Y2-01/traverse.png)
+
+[配樂合奏](../../audio/Y2-01/bgm/listen-reveal.ogg) · [音效試聽](../../audio/Y2-01/sfx/listen-all.ogg) · [音訊原檔](../../audio/Y2-01/)
