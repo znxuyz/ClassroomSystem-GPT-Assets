@@ -1,0 +1,23 @@
+{
+  "themeId": "Y2-08",
+  "effect": "neonsteam",
+  "file": "Y2-08-fx-neonsteam.png",
+  "width": 4096,
+  "height": 4096,
+  "columns": 8,
+  "rows": 8,
+  "frames": 64,
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "fps": 24,
+  "loop": false,
+  "frameOrder": "row-major-left-to-right",
+  "pivot": [
+    0.4765625,
+    0.80859375
+  ],
+  "recommendedBlend": "normal",
+  "alpha": true,
+  "peakFrameOneBased": 22,
+  "sha256": "197783ef0308f4169c28cc0f4c9978078c58b40db51b0d109770d0290e6fe78a"
+}
