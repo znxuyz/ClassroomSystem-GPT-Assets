@@ -1,0 +1,158 @@
+{
+  "size": 2048,
+  "origin": "top left",
+  "center": [
+    1024,
+    1024
+  ],
+  "scale": 1,
+  "layers": [
+    {
+      "n": "vine",
+      "pivot": [
+        1024,
+        1936
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        256,
+        1000,
+        1777,
+        2023
+      ],
+      "center": [
+        1016.5,
+        1511.5
+      ]
+    },
+    {
+      "n": "petal-left",
+      "pivot": [
+        1024,
+        1278
+      ],
+      "clockwiseDegrees": -58,
+      "boundsInclusive": [
+        804,
+        247,
+        1208,
+        1280
+      ],
+      "center": [
+        1006,
+        763.5
+      ]
+    },
+    {
+      "n": "petal-right",
+      "pivot": [
+        1024,
+        1278
+      ],
+      "clockwiseDegrees": 58,
+      "boundsInclusive": [
+        839,
+        247,
+        1243,
+        1280
+      ],
+      "center": [
+        1041,
+        763.5
+      ]
+    },
+    {
+      "n": "bud",
+      "pivot": [
+        1024,
+        1278
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        397,
+        94,
+        1638,
+        1318
+      ],
+      "center": [
+        1017.5,
+        706
+      ]
+    },
+    {
+      "n": "pollen-glow",
+      "pivot": [
+        1024,
+        1278
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        264,
+        59,
+        1796,
+        1608
+      ],
+      "center": [
+        1030,
+        833.5
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": "normal",
+      "pivot": [
+        1024,
+        1936
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        256,
+        94,
+        1777,
+        2023
+      ],
+      "center": [
+        1016.5,
+        1058.5
+      ]
+    },
+    {
+      "n": "opening",
+      "pivot": [
+        1024,
+        1936
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        256,
+        66,
+        1796,
+        2023
+      ],
+      "center": [
+        1026,
+        1044.5
+      ]
+    },
+    {
+      "n": "charged",
+      "pivot": [
+        1024,
+        1936
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        217,
+        59,
+        1830,
+        2023
+      ],
+      "center": [
+        1023.5,
+        1041
+      ]
+    }
+  ],
+  "growth": "Reveal vine bottom up from y=1936. Anchor bud at (1024,1278), then rotate outer petals and fade in glow. Do not stack references."
+}

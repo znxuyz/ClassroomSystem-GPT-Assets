@@ -1,3 +1,17 @@
+1583798167060aece7588f18ca7bc8469a4448da635b32e37113202fbab56b9b  cards/Y2-03/core/Y2-03-bud.png
+c2444be71a98eac5f6186186ef411f00fabe74b87d0f7e354a38c9887fe5a2b3  cards/Y2-03/core/Y2-03-charged.png
+fa17bba4afb82889b490f0140d2e096ea28d98e037d8424b23ef48c0abb295d8  cards/Y2-03/core/Y2-03-normal.png
+30b7db690cdf0564045d70cfe87740f8201a060ca634a23d43916c0780df27ac  cards/Y2-03/core/Y2-03-opening.png
+420952d38276886184b2687fd7ac1befb5e7c56413281782d7e1f8a926dcb582  cards/Y2-03/core/Y2-03-petal-left.png
+b51ea0631dd8f4a92b90b6c38d735990a4db7f15827186a17ccd78131f107799  cards/Y2-03/core/Y2-03-petal-right.png
+6a675531b80058001503366ce852e1ee48dc69c01092ee9d66f18fbf6cc3dbcb  cards/Y2-03/core/Y2-03-pollen-glow.png
+0396332fc0cfe7087c839d50afac0b86e5b5d2cb729145f428b4b3d457a33e89  cards/Y2-03/core/Y2-03-vine.png
+b8937388835c5053cccbf48be69fcff1b80f5844d71aac9d906c1bedb6ab4a1d  cards/Y2-03/core/rig.json
+6e68e58a32b56449b0f1bc68e813cffea64149a77fd30023ba3347bee5f27c1a  cards/Y2-03/core/source/bud.png
+36d3e9eadaccb1c4599cd40f7af88ffc95df2d520f539a97acd45c97d158c145  cards/Y2-03/core/source/build.cjs
+503f0045aea38a7071125f6d7ecedc3e2ef8f48c136710da8f523d7e39f69ff3  cards/Y2-03/core/source/check.cjs
+92ab359ded2b4fbf32381004fcdcb7c4228f83ffcfc144475d12c8c1f0a35479  cards/Y2-03/core/source/petal.png
+cb0f0ab492bd4bb920aa48cfefd62f2a1a1d02c402380cb3eeb641192169d580  cards/Y2-03/core/source/root.png
 345a40b6e50ca525f72570469feda6fdab8fdf2e356157e2e82af7b971d1f576  cards/Y2-03/pack/Y2-03-pack-body.png
 b103c19489b705c5ae0d48dacc29ccaeb9e0febdb29fd90a0ec0a7b86a9c1bbc  cards/Y2-03/pack/Y2-03-pack-body.webp
 555dd1ef06254c5cb92010f074437bceebfb36820fe31209e38a41489d674974  cards/Y2-03/pack/Y2-03-pack-top.png
@@ -36,6 +50,7 @@ d4d468b98e3b8344fe2af1b17c11ce1961cbe9573049991040237e295429f99f  cards/Y2-03/sc
 ab672cc22ad605778c840756dbf8c26238c8f406a83654bf353c53329a481afd  cards/Y2-03/scene/source/vine.png
 e8c9db9f33a14e4e5cf71f8024dbec2b5dac1ecef3317494c816203f168b4fe0  cards/Y2-03/scene/source/wall.png
 6046df18a594ea221492fd79b0ec8ed49af1dc8a6556a9904bb7cfb2f266b877  previews/Y2-03/check.txt
+f48e728ce0af8b4b2ab8e32bc006515128fc0060392a2cb451c82d4da186e7c9  previews/Y2-03/core.png
 c035f419bc681557cafa32dcb6d189d94bbc52879c722604f37427041f99c8f5  previews/Y2-03/corolla.png
 3b54becf973e8caf9b96ee52e5b4b42585ddabf8966129eefce44362a03f243e  previews/Y2-03/key.webp
 3fb10928a5b0524ad3199ae41d8abee914e20ecc9137c8f9d0fb5144300be468  previews/Y2-03/layers.png
