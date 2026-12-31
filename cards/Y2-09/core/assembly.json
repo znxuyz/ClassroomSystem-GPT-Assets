@@ -1,0 +1,277 @@
+{
+  "size": 2048,
+  "origin": "top left",
+  "center": [
+    1024,
+    1024
+  ],
+  "scale": 1,
+  "layers": [
+    {
+      "n": "rune-tablet",
+      "pivot": [
+        1024,
+        1024
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        397,
+        444,
+        1588,
+        1600
+      ],
+      "center": [
+        992.5,
+        1022
+      ]
+    },
+    {
+      "n": "fracture",
+      "pivot": [
+        1024,
+        1024
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        460,
+        458,
+        1585,
+        1589
+      ],
+      "center": [
+        1022.5,
+        1023.5
+      ]
+    },
+    {
+      "n": "piece-0",
+      "pivot": [
+        1024,
+        1024
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        460,
+        642,
+        1023,
+        1125
+      ],
+      "center": [
+        741.5,
+        883.5
+      ],
+      "offset": [
+        -206,
+        -55
+      ]
+    },
+    {
+      "n": "piece-1",
+      "pivot": [
+        1024,
+        1024
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        397,
+        448,
+        1023,
+        1023
+      ],
+      "center": [
+        710,
+        735.5
+      ],
+      "offset": [
+        -106,
+        -185
+      ]
+    },
+    {
+      "n": "piece-2",
+      "pivot": [
+        1024,
+        1024
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        923,
+        444,
+        1405,
+        1023
+      ],
+      "center": [
+        1164,
+        733.5
+      ],
+      "offset": [
+        55,
+        -206
+      ]
+    },
+    {
+      "n": "piece-3",
+      "pivot": [
+        1024,
+        1024
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        1025,
+        502,
+        1588,
+        1023
+      ],
+      "center": [
+        1306.5,
+        762.5
+      ],
+      "offset": [
+        185,
+        -106
+      ]
+    },
+    {
+      "n": "piece-4",
+      "pivot": [
+        1024,
+        1024
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        1024,
+        923,
+        1588,
+        1389
+      ],
+      "center": [
+        1306,
+        1156
+      ],
+      "offset": [
+        206,
+        55
+      ]
+    },
+    {
+      "n": "piece-5",
+      "pivot": [
+        1024,
+        1024
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        1025,
+        1025,
+        1450,
+        1600
+      ],
+      "center": [
+        1237.5,
+        1312.5
+      ],
+      "offset": [
+        106,
+        185
+      ]
+    },
+    {
+      "n": "piece-6",
+      "pivot": [
+        1024,
+        1024
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        653,
+        1025,
+        1125,
+        1596
+      ],
+      "center": [
+        889,
+        1310.5
+      ],
+      "offset": [
+        -55,
+        206
+      ]
+    },
+    {
+      "n": "piece-7",
+      "pivot": [
+        1024,
+        1024
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        397,
+        1025,
+        1023,
+        1532
+      ],
+      "center": [
+        710,
+        1278.5
+      ],
+      "offset": [
+        -185,
+        106
+      ]
+    },
+    {
+      "n": "tablet-pieces",
+      "pivot": [
+        1024,
+        1024
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        212,
+        238,
+        1794,
+        1802
+      ],
+      "center": [
+        1003,
+        1020
+      ]
+    },
+    {
+      "n": "rune-light",
+      "pivot": [
+        1024,
+        1024
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        469,
+        463,
+        1569,
+        1569
+      ],
+      "center": [
+        1019,
+        1016
+      ]
+    },
+    {
+      "n": "rune-glow",
+      "pivot": [
+        1024,
+        1024
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        397,
+        427,
+        1619,
+        1620
+      ],
+      "center": [
+        1008,
+        1023.5
+      ]
+    }
+  ]
+}
