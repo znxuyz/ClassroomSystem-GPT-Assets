@@ -1,0 +1,266 @@
+{
+  "size": 2048,
+  "origin": "top left",
+  "center": [
+    1024,
+    1024
+  ],
+  "scale": 1,
+  "layers": [
+    {
+      "n": "bedrock",
+      "pivot": [
+        1024,
+        1794
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        137,
+        1050,
+        1896,
+        1936
+      ],
+      "center": [
+        1016.5,
+        1493
+      ]
+    },
+    {
+      "n": "point-0",
+      "pivot": [
+        756,
+        1284
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        222,
+        437,
+        991,
+        1283
+      ],
+      "center": [
+        606.5,
+        860
+      ],
+      "bakedAngle": -24,
+      "sourceCell": 0
+    },
+    {
+      "n": "point-1",
+      "pivot": [
+        1278,
+        1285
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        1039,
+        498,
+        1782,
+        1284
+      ],
+      "center": [
+        1410.5,
+        891
+      ],
+      "bakedAngle": 26,
+      "sourceCell": 2
+    },
+    {
+      "n": "point-2",
+      "pivot": [
+        1024,
+        1311
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        768,
+        388,
+        1279,
+        1310
+      ],
+      "center": [
+        1023.5,
+        849
+      ],
+      "bakedAngle": 0,
+      "sourceCell": 1
+    },
+    {
+      "n": "point-3",
+      "pivot": [
+        640,
+        1342
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        163,
+        933,
+        839,
+        1341
+      ],
+      "center": [
+        501,
+        1137
+      ],
+      "bakedAngle": -51,
+      "sourceCell": 1
+    },
+    {
+      "n": "point-4",
+      "pivot": [
+        1368,
+        1342
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        1156,
+        967,
+        1806,
+        1341
+      ],
+      "center": [
+        1481,
+        1154
+      ],
+      "bakedAngle": 52,
+      "sourceCell": 0
+    },
+    {
+      "n": "point-5",
+      "pivot": [
+        842,
+        1374
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        624,
+        986,
+        912,
+        1373
+      ],
+      "center": [
+        768,
+        1179.5
+      ],
+      "bakedAngle": -17,
+      "sourceCell": 2
+    },
+    {
+      "n": "point-6",
+      "pivot": [
+        1180,
+        1379
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        1042,
+        953,
+        1433,
+        1378
+      ],
+      "center": [
+        1237.5,
+        1165.5
+      ],
+      "bakedAngle": 18,
+      "sourceCell": 0
+    },
+    {
+      "n": "facet-glow",
+      "pivot": [
+        1024,
+        1344
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        158,
+        300,
+        1787,
+        1485
+      ],
+      "center": [
+        972.5,
+        892.5
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": "crystal-shards",
+      "pivot": [
+        1024,
+        1344
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        163,
+        388,
+        1806,
+        1378
+      ],
+      "center": [
+        984.5,
+        883
+      ]
+    },
+    {
+      "n": "growth",
+      "pivot": [
+        1024,
+        1794
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        137,
+        783,
+        1896,
+        1936
+      ],
+      "center": [
+        1016.5,
+        1359.5
+      ]
+    },
+    {
+      "n": "crystal-cluster",
+      "pivot": [
+        1024,
+        1794
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        137,
+        388,
+        1896,
+        1936
+      ],
+      "center": [
+        1016.5,
+        1162
+      ]
+    },
+    {
+      "n": "charged",
+      "pivot": [
+        1024,
+        1794
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        137,
+        300,
+        1896,
+        1936
+      ],
+      "center": [
+        1016.5,
+        1118
+      ]
+    }
+  ],
+  "sourceCellSize": [
+    512,
+    1024
+  ],
+  "growth": "Scale each point about its pivot from 0 to 1. Angles baked. crystal-shards replaces all seven points."
+}
