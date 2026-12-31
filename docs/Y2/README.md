@@ -51,3 +51,4 @@ Y2-01 蛋蛋孵化所正在製作。正式整合及實機驗收由 Claude 接手
 [花園合成](../../previews/Y2-03/scene.webp) · [分層](../../previews/Y2-03/layers.png)
 [穿葉](../../previews/Y2-03/traverse.webp) · [離葉](../../previews/Y2-03/traverse-back.webp)
 [夜間授粉](../../audio/Y2-03/bgm/listen-reveal.ogg) · [事件](../../audio/Y2-03/sfx/listen-all.ogg)
+[卡包拆解](../../previews/Y2-03/pack.png)
