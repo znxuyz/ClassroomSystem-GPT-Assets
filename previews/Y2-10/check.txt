@@ -1,0 +1,6 @@
+../Y2-10-sky.png 4096 2048 srgb 255 255
+../Y2-10-far.png 4096 2048 srgb 0 255
+../Y2-10-mid.png 4096 2048 srgb 0 255
+../Y2-10-near.png 4096 2048 srgb 0 255
+../Y2-10-full.png 4096 2048 srgb 255 255
+identical
