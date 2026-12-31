@@ -1,0 +1,23 @@
+{
+  "themeId": "Y2-09",
+  "effect": "runestoneburst",
+  "file": "Y2-09-fx-runestoneburst.png",
+  "width": 4096,
+  "height": 4096,
+  "columns": 8,
+  "rows": 8,
+  "frames": 64,
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "fps": 24,
+  "loop": false,
+  "frameOrder": "row-major-left-to-right",
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "recommendedBlend": "normal",
+  "alpha": true,
+  "peakFrameOneBased": 21,
+  "sha256": "2865bc54d9b199bfdb7825af15b779fb1026a4036ce96960eb2f61a9e5f1d8fe"
+}
