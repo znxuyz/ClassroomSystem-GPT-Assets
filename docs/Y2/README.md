@@ -97,3 +97,17 @@ Y2-01 蛋蛋孵化所正在製作。正式整合及實機驗收由 Claude 接手
 第38批 [七晶柱與共用基岩](Y2-05-QA.md)
 第39批 [晶片折射爆發](Y2-05-QA.md)
 第40批 [寶石巨獸標題](Y2-05-QA.md)
+
+|批次|提交|
+|---|---|
+| Y2-05 第33批 晶礦坑構圖 | [fd9d10f](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/fd9d10f3d9617a3adc2c6058db040348cc09d3f4) |
+| Y2-05 第34批 晶簇礦坑四層 | [ff17ce5](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/ff17ce5fe2c84aa68a189299e0a8cf628a2e8243) |
+| Y2-05 第35批 巨晶折射特寫 | [1f588ad](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/1f588adc9e81a3496ec5813481d9a54d9e9e2266) |
+| Y2-05 第36批 綠柱石回廊配樂與晶響 | [e2f4673](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/e2f46730b01b9eb0eae2760d1d405e778bf65492) |
+| Y2-05 第37批 曜石折光卡包 | [0ab6d2f](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/0ab6d2fe0a4773d3a81b6ef66d6087798c3b2e92) |
+| Y2-05 第38批 七晶柱與共用基岩 | [0d80442](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/0d8044282e4bceb252ee1462e65bc19ffe246f42) |
+| Y2-05 第39批 晶片折射爆發 | [ae3221d](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/ae3221d397257f52e809411427177f643ad15f92) |
+| Y2-05 第40批 寶石巨獸標題 | [1354567](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/1354567c94c5a7e5af92682e316df3624e79269e) |
+
+### [Y2-06 功夫動物](Y2-06-QA.md) · [構圖](../../previews/Y2-06/key.webp)
+第41批 [功夫動物構圖](Y2-06-QA.md)
