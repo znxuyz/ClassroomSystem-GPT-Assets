@@ -48,6 +48,10 @@ f2b0fafa77cbd597a8298da5a5be47c86726bcde6833b071e423c4b5a2efc3c5  cards/Y2-05/sc
 a8ccb247f05fa5aed07cd2e9e0b8a151c03ea9eb4ff4cb5c16d1e9cb4045e5af  cards/Y2-05/scene/source/stage.png
 4783bcf0f0d852373ce076c504a5ea045a818b266d2637314a6752427e0c700d  cards/Y2-05/scene/source/traverse.cjs
 035fd90e4005aa379679ca7c92bb6901111298a62ba337d2be6c93c3c7a80e5b  cards/Y2-05/scene/source/wall.png
+7c97407e786d4744eb3e585274b1229f7a176a4afb47d4bb37463ba5fdb07d02  cards/Y2-05/title/Y2-05-title.png
+d7a26d1b1b92ffe89840f2fd043099f3252a2ad4bf49fc286a8a8d3cdcdb169e  cards/Y2-05/title/Y2-05-title.webp
+18cdb68bf8faea846feca422e811225a20e897e2babb1f734e6095748d327586  cards/Y2-05/title/source/export.sh
+bd8f18ce6cd5ab48310cf6a4e1491c246c890930839644a57c408c129bf5cfb0  cards/Y2-05/title/source/script.png
 6f8919edc4aaf1708b401856b38ebdd7509927479df17dbaa221b06016c02c14  previews/Y2-05/blend.png
 a173d8445be572d3e7e09e144d21f4e5173b01eda88bcaea694d33a7c042cfcf  previews/Y2-05/burst.mp4
 db0bdaf527a3939560f5b49902f1e3f780ead313fe03cb1e42acb2a9b112ee33  previews/Y2-05/cart.png
@@ -65,6 +69,7 @@ ca90bc8c592a44ca4500c292a222b96766e506e832af07fbbc559e33da073f7d  previews/Y2-05
 4a23d10e218f3c9d9c8c000f0eb58f4b8c057bae11babf8e5b880b15b2162d07  previews/Y2-05/shift-1.png
 0f0708b530a78a7966e8dd9e7361ba1d34c1439a2e50fb4aa90e5b88599b1124  previews/Y2-05/shift1.png
 885603382a73b677cca3a61d49f4a6efb050ec1aa570da42a8f04ef32aa92487  previews/Y2-05/stage.png
+3c7025c3139e7bee521b450488e64508e404211ff94700e71f1257d9ae19b7b4  previews/Y2-05/title.png
 edd1dff8a9233f9104cf52081a84c7368818beba603b3fa74c04584aa1b611f7  previews/Y2-05/traverse.webp
 11b2e2573d2be48c2281057641b3bd2207471777af20184fb5a5cc484b6aae4c  vfx/Y2-05/crystalburst/Y2-05-fx-crystalburst.png
 3141c0c6ae9551a3da7bd372f246b39c6fd71ac4b03e7d99d8c798a8e5a71bd5  vfx/Y2-05/crystalburst/Y2-05-fx-crystalburst.webp
