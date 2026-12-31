@@ -1,0 +1,23 @@
+{
+  "themeId": "Y2-06",
+  "effect": "qiburst",
+  "file": "Y2-06-fx-qiburst.png",
+  "width": 4096,
+  "height": 4096,
+  "columns": 8,
+  "rows": 8,
+  "frames": 64,
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "fps": 24,
+  "loop": false,
+  "frameOrder": "row-major-left-to-right",
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "recommendedBlend": "normal",
+  "alpha": true,
+  "peakFrameOneBased": 20,
+  "sha256": "96be4e9084e4c6744cb8b17f6c664d3f6dd77f1f5cf6b5d29432ce58603b5fd9"
+}
