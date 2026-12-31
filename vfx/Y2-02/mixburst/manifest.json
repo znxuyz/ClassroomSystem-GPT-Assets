@@ -1,0 +1,23 @@
+{
+  "themeId": "Y2-02",
+  "effect": "mixburst",
+  "file": "Y2-02-fx-mixburst.png",
+  "width": 4096,
+  "height": 4096,
+  "columns": 8,
+  "rows": 8,
+  "frames": 64,
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "fps": 24,
+  "loop": false,
+  "frameOrder": "row-major-left-to-right",
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "recommendedBlend": "normal",
+  "alpha": true,
+  "peakFrameOneBased": 22,
+  "sha256": "cb2640a464c54d5094643d7cebf5553d08e1b57aff8648acf8a651eb608c2566"
+}
