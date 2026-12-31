@@ -8,9 +8,13 @@ c07c84029e83aee30da54d280dcff2f90023ba7855a3194eec9ce2c5fd42a168  cards/Y2-01/sc
 a8dbffef78c6cff0981d16a10433b3ebf6fcfa48c13b81d9a854caad53e95964  cards/Y2-01/scene/Y2-01-near.webp
 b34716f87f80eb3e7d0aae78f7f721f8e9ba1b20caedd7b427b9d99a35fe53fd  cards/Y2-01/scene/Y2-01-sky.png
 1ecb464f466b457d9578fe89b0ad7a5a091fedce4a40d6533765d53bc27e04d8  cards/Y2-01/scene/Y2-01-sky.webp
+ae7c08f86bb85088c4326f7317b07627ddb6286f0c699f434c2c833fc86b5fc3  cards/Y2-01/scene/Y2-01-traverse.png
+2db9b2589c9ed35b815263546ffe3353fde7f81a055d4041998c856cb5fc2180  cards/Y2-01/scene/Y2-01-traverse.webp
 d4907bb164a1956bcd687c29b0ee7cfd9350038c00ce986e3f8f145ffe2821af  cards/Y2-01/scene/source/dawn.png
 cf1158e78f383aca88d9908b4d008cfca42788ba43eb548e4b9420e8155afa09  cards/Y2-01/scene/source/door.png
+233403cb76f6bd2dcd0a88d84a907e830de0150c048954bd0797ba5ef341685a  cards/Y2-01/scene/source/hinge.png
 e034c3f21c3cbcf36f894eb8562981f80e8f59a08f6c46dfa0f7fc6de352c62f  cards/Y2-01/scene/source/key-v1.png
+2f40c75c8c89e32b8b08b042d65e9735990a72ac7231f7294375e5c2e891f221  cards/Y2-01/scene/source/latch.png
 c453d61fd2bb5de329aa866bde151b946805a02b583ded34b91eab7fff9dbf75  cards/Y2-01/scene/source/left.png
 8d09cc32efad134180dd88158e85d9e4de3b70f765501e1c530999364afbecb9  cards/Y2-01/scene/source/nest.png
 eff3c2b1e9f5acc2b77bb44da2ee637bc09a4e4bed32ec523380c78ee62d5d29  cards/Y2-01/scene/source/pod.png
@@ -18,6 +22,7 @@ cfaf8771c641e3911692218e8c111e55613ca0f3d2389643b267fc63b45f02b2  cards/Y2-01/sc
 f99f8194e9951d36fdcadbd7474eaf3a9934efd6f28dac63780883cd59a5593c  cards/Y2-01/scene/source/right.png
 81ffffd0e3429b731ff82ff22ecde6e687651b6e8dd6d21b13d40226269a4492  cards/Y2-01/scene/source/scene.cjs
 aa46ff97599f082a1d5dcc4f7f38dcaca5cc8e6014c6b88103f97c926f305b28  cards/Y2-01/scene/source/sky.png
+4c79c0c4d65f3fcb53daa9df506d314d6a6102434b108ba639cb039a3f5de092  cards/Y2-01/scene/source/traverse.cjs
 1f2416fd18848b9d883f620dde34bffe958cdb0aeb383d609fc82c9d10e021c1  previews/Y2-01/check.txt
 718b63bb5744c9113309cb438d0e8317cf5c53c1f8970e7f7a5b59399bab297c  previews/Y2-01/gate.png
 21bf727a2f9afe30eb9762b0435fa686212037dcf98128b31e6c9d8097665914  previews/Y2-01/key-v1.webp
@@ -26,5 +31,6 @@ aa46ff97599f082a1d5dcc4f7f38dcaca5cc8e6014c6b88103f97c926f305b28  cards/Y2-01/sc
 6b8a5a5f9596b3fef8db5aa2b6fd8c47ecb21ca7685555e0d9244a2a7c3b589b  previews/Y2-01/scene.webp
 1489760c164194aef1c380aec5fa386914fb9757addd051f09a12e0a4e1a9cb0  previews/Y2-01/shift-1.png
 f4f9d6054a38cf2bfe806989d4c2f5c1a1fc5120cb0fda57f468fd2e7114bb6c  previews/Y2-01/shift1.png
+6915a89836d8330571d2822d00e5eb8dc5737fbfe14c29ba188c7ab0767e8343  previews/Y2-01/traverse.png
 4053d06ab3aee40df1af527f3e55c10c1245c96d45e1bed54b10b0599c26401a  previews/Y2-01/twig.png
 7848499b71a020b3baa15ecc7ee1d857c260575ae21bdd5728e9a1d4d19ca3e9  previews/Y2-01/walk.png
