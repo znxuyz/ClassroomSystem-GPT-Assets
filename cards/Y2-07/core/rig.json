@@ -1,0 +1,92 @@
+{
+  "origin": "top left",
+  "size": 2048,
+  "scale": 1,
+  "flipPivot": [
+    1024,
+    1024
+  ],
+  "axles": [
+    [
+      466.47,
+      1113.53
+    ],
+    [
+      582.33,
+      964.56
+    ],
+    [
+      1465.67,
+      1256.27
+    ],
+    [
+      1581.54,
+      1107.31
+    ]
+  ],
+  "radius": 0.273,
+  "groundZ": -0.698,
+  "bounds": {
+    "normal": {
+      "inclusive": [
+        152,
+        742,
+        1895,
+        1323
+      ],
+      "center": [
+        1023.5,
+        1032.5
+      ]
+    },
+    "underside": {
+      "inclusive": [
+        152,
+        724,
+        1895,
+        1305
+      ],
+      "center": [
+        1023.5,
+        1014.5
+      ]
+    },
+    "glow": {
+      "inclusive": [
+        152,
+        742,
+        1895,
+        1323
+      ],
+      "center": [
+        1023.5,
+        1032.5
+      ]
+    },
+    "skateboard": {
+      "inclusive": [
+        152,
+        742,
+        1895,
+        1196
+      ],
+      "center": [
+        1023.5,
+        969
+      ]
+    },
+    "skateboard-wheels": {
+      "inclusive": [
+        399,
+        896,
+        1648,
+        1323
+      ],
+      "center": [
+        1023.5,
+        1109.5
+      ]
+    }
+  },
+  "units": "3D distances in dm. PNG pixel coordinates for bounds, pivot and axles. Composite wheels first, deck above."
+}

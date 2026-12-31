@@ -1,3 +1,15 @@
+862125d9f72f3af3a718c0191b4e3036f630db7202dfde5c30a266b7a19a8dfb  cards/Y2-07/core/Y2-07-glow.png
+8e137f630bd3269822a47c7adc3345bf17b70bef24422a0307d0f95615544771  cards/Y2-07/core/Y2-07-normal.png
+53ea2b69e35b03d7059020227c19704094a9431fd9ae46131c9a7c2c5c4ce7fd  cards/Y2-07/core/Y2-07-skateboard-wheels.png
+0914ae50ede9b8871519b37b01731c43552fcb750e4db7d93a94651b1e8fa177  cards/Y2-07/core/Y2-07-skateboard.png
+46eb894f629a4131b00a995c60fdb67ff5faef0aee6fa547943b91a7916e18f2  cards/Y2-07/core/Y2-07-underside.png
+0b13b7ba76afab5472bcc66c3418df7958adcaeeb21c1867130aeb650c2544fa  cards/Y2-07/core/flight.csv
+d0bf7566022002fe51c383d49315ac8cc4fd209399be7fc6083c26db137b8405  cards/Y2-07/core/rig.json
+436ec0093240e90f6a6a884c61a42fb25110416610cd1051d29718e4ee55b461  cards/Y2-07/core/source/board.blend
+9dc098a1c15a61580368e21f40adbe9865f687f9ade274ecfdaef66d481cc7f1  cards/Y2-07/core/source/board.py
+f5e39e4c7a9262cfda0de06e1a01c89b744d1d19d39c9da06f2675f073df4e7c  cards/Y2-07/core/source/flip.blend
+310d8c2604165acdbdeac82bc6c7a40cc4947a3ebc507a26746b4b1b9feca15a  cards/Y2-07/core/source/motion.py
+b566a14c3c875a8b544e86ec5d13f333173d6c911c06f5376d7fccc49c0ff2b4  cards/Y2-07/core/source/qa.cjs
 c807468daeeddc4acd173ba9e1c5c1ec295877774c476752e7b57ffbe7204258  cards/Y2-07/pack/Y2-07-pack-body.png
 48c08a40681119d731b403a71fe068a0a3a0f1268faccd998043c46fe4e85513  cards/Y2-07/pack/Y2-07-pack-body.webp
 3da1f95060d98148bf058d2c483d48da23cb38b19a917ffa1cfb7ce87e902b8e  cards/Y2-07/pack/Y2-07-pack-top.png
@@ -32,6 +44,8 @@ d1496a854e5fb3f848188295235ed3f8c5690c6368c9e349640d362d1f1eafc0  cards/Y2-07/sc
 0e451de69d187c66e944bad78b6e100eec08503a7960433f3fa342e26e1f1be9  cards/Y2-07/scene/source/traverse.cjs
 330d3e66364d7467f304e399cf10d5fcbf2231d8fc2d211e2791fe97cfc845b0  cards/Y2-07/scene/source/tray.png
 7556ee97b0d5726b390b5e154f57031dc463af730f206d1f96e912a791749783  previews/Y2-07/check.txt
+abdd2eef5b7f2cc3181745a0521eac3311b887c454f9e095830d9eee656bdfc9  previews/Y2-07/core.png
+f84801ea545fafa2e291ac90602bd5662c0f40b0b00e0e8eade06b8c12c05017  previews/Y2-07/flight.png
 498a171fc28c12ce08eb3a8bfcead8df1da1ff5e6fc08a36e3c977d938233e3d  previews/Y2-07/key.webp
 7540eadc6b4c27a1a972d06cce77bc5c31ac4078af507668f0367c1efaa99187  previews/Y2-07/layers.png
 019ebb1c36d3c4157c7c89ee043221d2aa3a472c989af4010fb9d05ce808f50f  previews/Y2-07/pack.png
