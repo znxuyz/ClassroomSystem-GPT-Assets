@@ -12,3 +12,4 @@ Y2-01 蛋蛋孵化所正在製作。正式整合及實機驗收由 Claude 接手
 [配樂合奏](../../audio/Y2-01/bgm/listen-reveal.ogg) · [音效試聽](../../audio/Y2-01/sfx/listen-all.ogg) · [音訊原檔](../../audio/Y2-01/)
 [卡包](../../previews/Y2-01/pack.png)
 [孵化蛋](../../previews/Y2-01/core.png)
+[爆發](../../previews/Y2-01/burst.mp4)
