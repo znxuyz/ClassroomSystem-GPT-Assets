@@ -48,6 +48,10 @@ bf9be7ac0aac865187f3d1762355b3f44e98645c176ed5c64f0f776b8edcbb41  cards/Y2-02/sc
 3ac39957951ee73fe0e4de713f0e3425e1c02b10d216f092baf5bd9711d25f0d  cards/Y2-02/scene/source/scene.cjs
 fc7ead6f2fd4c0fa71cf878df56de111e6ccfbc34d91fc61389fdef395a151ac  cards/Y2-02/scene/source/traverse.cjs
 7a83bcfd64ccc14df129d309c2c00f1ce578133f2fddafde6739c6c620ba9c96  cards/Y2-02/scene/source/wall.png
+1e77bc1c4a52afe3e91474670d42f301a5839f96d7893c0b4164e721c3d5d300  cards/Y2-02/title/Y2-02-title.png
+03018d0c3bb7fae6822c6dd52fcedbfc9e7bd59f2ea675976615645923200e8c  cards/Y2-02/title/Y2-02-title.webp
+db0f86efde0842bfb609bdccb556ff5e89c25dc13dbbcb2a6e1f3224e7ee7964  cards/Y2-02/title/source/export.sh
+dca637212ccee606cc5dab167ef3afb5ac2a421818f705162fdf4e76c6995b87  cards/Y2-02/title/source/script.png
 a66e45a6a1d5cb89f9ae5f080e86dc6bc350360b3af312a526be934a402b5dd2  previews/Y2-02/blend.png
 da2aa67922ff44dd174a9746da9accc15d10e9429560a01ac87d9511ab923164  previews/Y2-02/bolts.png
 57247b081ae330beed5b75d0fde64ea1865bf5949209689ecfd3950abf0a070c  previews/Y2-02/burst.mp4
@@ -63,6 +67,7 @@ d5bd496bde83dc9679aa0fa3f49287f8adf825257917575bc34a067c74f84ae3  previews/Y2-02
 d6fdd231e2abedee6c61e738b1630495e9070105f7183834dbc9f2c92d93304e  previews/Y2-02/sheet.png
 7e05cbe745efbbcfdb2b0bd38cf3917675228f25b5ac0163a199ff31ddb32243  previews/Y2-02/shift-1.png
 e2a02e9d1bb8b3a1ab01006a87ae2e494624dcf57d75052019c01b99dfb28fa1  previews/Y2-02/shift1.png
+2eeff3241b17ec2ff1086d39472103b65fa4fb5a5bb96232d24729c3bd50445a  previews/Y2-02/title.png
 0255a5b5d2e9266b60ef634a0e7b34bb4c712923c00c05458a21324d30c830be  previews/Y2-02/traverse.png
 62372986cbcd05e037ca87fe66a81725aad7fff14b0c7b86e7b357a3164b77ba  previews/Y2-02/walk.png
 3586d36e7eaae331fd1b699fc3d5f212cd002763627025f4115774a364784b55  vfx/Y2-02/mixburst/QA.md
