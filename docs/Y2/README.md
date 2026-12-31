@@ -76,3 +76,17 @@ Y2-01 蛋蛋孵化所正在製作。正式整合及實機驗收由 Claude 接手
 第30批 [聚雲與雷擊接收針](Y2-04-QA.md)
 第31批 [雷波與飛沫](Y2-04-QA.md)
 第32批 [雷雨天氣精靈標題](Y2-04-QA.md)
+
+|批次|提交|
+|---|---|
+| Y2-04 第25批 雷雨山脊構圖 | [f48bfbc](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/f48bfbc3d309e174a28f2f357fde49ae6c70e3bf) |
+| Y2-04 第26批 山脊觀測站四層 | [4a51aec](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/4a51aecd729904275ac74d7a808829ba3d819a55) |
+| Y2-04 第27批 雷雲眼穿越 | [702dfc8](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/702dfc85cb28ecd5144fb4a362ded24e3fc15bc4) |
+| Y2-04 第28批 迎風隘口三層配樂與雷雨音效 | [c7070be](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/c7070be41ea5ca96df21eff4b6cba4b54063cb8b) |
+| Y2-04 第29批 霧藍電紋卡包 | [c3c9849](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/c3c98492e661daff67c32444f8e3f860590c5fd2) |
+| Y2-04 第30批 聚雲與雷擊接收針 | [1122687](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/1122687f1fa7a6b0572244edd105a532fe5c21ae) |
+| Y2-04 第31批 雷波與飛沫 | [f7ff9d6](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/f7ff9d6f5dc4d0c6131f760df1129f85f99b76cd) |
+| Y2-04 第32批 雷雨天氣精靈標題 | [423605d](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/423605de5856bd60bd39011711b06ef1dddd38a5) |
+
+### [Y2-05 寶石巨獸](Y2-05-QA.md) · [構圖](../../previews/Y2-05/key.webp)
+第33批 [晶礦坑構圖](Y2-05-QA.md)
