@@ -1,0 +1,23 @@
+{
+  "themeId": "Y2-07",
+  "effect": "graffitiburst",
+  "file": "Y2-07-fx-graffitiburst.png",
+  "width": 4096,
+  "height": 4096,
+  "columns": 8,
+  "rows": 8,
+  "frames": 64,
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "fps": 24,
+  "loop": false,
+  "frameOrder": "row-major-left-to-right",
+  "pivot": [
+    0.5,
+    0.63671875
+  ],
+  "recommendedBlend": "normal",
+  "alpha": true,
+  "peakFrameOneBased": 22,
+  "sha256": "eae3445a51b32efb9804beeacec8634727d1dff1f3e9aa603e6f5c12e732157d"
+}
