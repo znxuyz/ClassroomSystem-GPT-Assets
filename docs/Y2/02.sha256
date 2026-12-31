@@ -8,6 +8,8 @@ d2d0fd58911068a1894594e79aca65dab7da57b8bef5a2af22403632e6da2da1  cards/Y2-02/sc
 23399e22097fdefe405e39c634db7e2fda227d775dbe45cc0beef57e5efbecb1  cards/Y2-02/scene/Y2-02-near.webp
 d5498d45185c3b73e9def606c8d7dc2793bd654d930008c2f9316bab0fd0413e  cards/Y2-02/scene/Y2-02-sky.png
 c90d56c107674026e1b6b262550cca8f16c3f6183be17aa209a8f180027c5513  cards/Y2-02/scene/Y2-02-sky.webp
+9e1cb8833b1b2d392cddf5fe8e0023672c4de524e2beb3c1c029298f8951d8a1  cards/Y2-02/scene/Y2-02-traverse.png
+b5f321563310e0b64a09a1daab149c7e0f28f15323d916a0320238a4176b49f8  cards/Y2-02/scene/Y2-02-traverse.webp
 58b6318a0cd1a74d2cd4867e955141e2fb3cff527294446542df0d01a31e6cf9  cards/Y2-02/scene/source/bench.png
 1716c3ab6fa428d0a38adac8894245d2eff218b8bba82d6fb83c952f2f671462  cards/Y2-02/scene/source/fruit.png
 118cd7c8c7e079840be13032929d3eee2da000b7a197d063305e4d8a18c50eba  cards/Y2-02/scene/source/hall.png
@@ -17,6 +19,7 @@ d72e0de03cd7472fc77a957bd2753bdebf8f089add771547219e57a55105e1a1  cards/Y2-02/sc
 9bf2a41ee9a792115c571f0941de3ce31428c6ac0568efcc57ee81b09b06d542  cards/Y2-02/scene/source/post.png
 bf9be7ac0aac865187f3d1762355b3f44e98645c176ed5c64f0f776b8edcbb41  cards/Y2-02/scene/source/qa.cjs
 3ac39957951ee73fe0e4de713f0e3425e1c02b10d216f092baf5bd9711d25f0d  cards/Y2-02/scene/source/scene.cjs
+fc7ead6f2fd4c0fa71cf878df56de111e6ccfbc34d91fc61389fdef395a151ac  cards/Y2-02/scene/source/traverse.cjs
 7a83bcfd64ccc14df129d309c2c00f1ce578133f2fddafde6739c6c620ba9c96  cards/Y2-02/scene/source/wall.png
 da2aa67922ff44dd174a9746da9accc15d10e9429560a01ac87d9511ab923164  previews/Y2-02/bolts.png
 2ff143ac625bf822dcdb5c4c4cdc9737b3fbf0a38b8d0f377691c8d39c453d11  previews/Y2-02/check.txt
@@ -27,4 +30,5 @@ c0edf309ff99d50cef48e84c454b7c9e20d5ea8e56ff26aea60dd2752f16f680  previews/Y2-02
 d5bd496bde83dc9679aa0fa3f49287f8adf825257917575bc34a067c74f84ae3  previews/Y2-02/scene.webp
 7e05cbe745efbbcfdb2b0bd38cf3917675228f25b5ac0163a199ff31ddb32243  previews/Y2-02/shift-1.png
 e2a02e9d1bb8b3a1ab01006a87ae2e494624dcf57d75052019c01b99dfb28fa1  previews/Y2-02/shift1.png
+0255a5b5d2e9266b60ef634a0e7b34bb4c712923c00c05458a21324d30c830be  previews/Y2-02/traverse.png
 62372986cbcd05e037ca87fe66a81725aad7fff14b0c7b86e7b357a3164b77ba  previews/Y2-02/walk.png

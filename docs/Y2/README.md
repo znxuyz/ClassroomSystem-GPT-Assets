@@ -30,3 +30,4 @@ Y2-01 蛋蛋孵化所正在製作。正式整合及實機驗收由 Claude 接手
 
 ### [Y2-02 怪奇混搭獸](Y2-02-QA.md) · [預覽](../../previews/Y2-02/key.webp)
 [工坊合成](../../previews/Y2-02/scene.webp) · [分層](../../previews/Y2-02/layers.png)
+[漏斗特寫](../../previews/Y2-02/traverse.png)
