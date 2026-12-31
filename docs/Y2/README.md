@@ -139,3 +139,17 @@ Y2-01 蛋蛋孵化所正在製作。正式整合及實機驗收由 Claude 接手
 第54批 [雙翹滑板與慢動作翻板](Y2-07-QA.md)
 第55批 [落板塗鴉噴漆爆發](Y2-07-QA.md)
 第56批 [極限運動標題](Y2-07-QA.md)
+
+|批次|提交|
+|---|---|
+| Y2-07 第49批 極限運動構圖 | [fc79ec2](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/fc79ec2f5b354e4f357d0022e1866b42de984e3f) |
+| Y2-07 第50批 海濱運動公園四層 | [20bd96a](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/20bd96ac4f2de2643640f1da8aa9a654f622b0c7) |
+| Y2-07 第51批 半管低視角特寫 | [c341ed3](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/c341ed39ca035bbed8180cd1a94780ef421d4f89) |
+| Y2-07 第52批 海灣滑行配樂與輪響 | [643170a](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/643170a3818ea7a221b64b1f33e374561a4043a0) |
+| Y2-07 第53批 止滑紋噴漆卡包 | [c34b574](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/c34b5746b96dc6282e5cf9e454b58b40e04c222c) |
+| Y2-07 第54批 雙翹滑板與慢動作翻板 | [c44e1ac](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/c44e1ac14dabdeb9855c4ccc03f97abc3f3d2326) |
+| Y2-07 第55批 落板塗鴉噴漆爆發 | [2b966b2](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/2b966b289eb27db5b9db917759907f2f4d6d4c4f) |
+| Y2-07 第56批 極限運動標題 | [7830d70](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/7830d7021cb043f7583fbbea500307bfbe7ba785) |
+
+### [Y2-08 霓虹夜市](Y2-08-QA.md) · [構圖](../../previews/Y2-08/key.webp)
+第57批 [霓虹夜市構圖](Y2-08-QA.md)
