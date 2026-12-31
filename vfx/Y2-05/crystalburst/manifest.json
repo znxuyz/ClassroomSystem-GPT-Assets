@@ -1,0 +1,23 @@
+{
+  "themeId": "Y2-05",
+  "effect": "crystalburst",
+  "file": "Y2-05-fx-crystalburst.png",
+  "width": 4096,
+  "height": 4096,
+  "columns": 8,
+  "rows": 8,
+  "frames": 64,
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "fps": 24,
+  "loop": false,
+  "frameOrder": "row-major-left-to-right",
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "recommendedBlend": "normal",
+  "alpha": true,
+  "peakFrameOneBased": 20,
+  "sha256": "11b2e2573d2be48c2281057641b3bd2207471777af20184fb5a5cc484b6aae4c"
+}
