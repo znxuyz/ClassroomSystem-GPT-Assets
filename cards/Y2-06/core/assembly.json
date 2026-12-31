@@ -1,0 +1,164 @@
+{
+  "size": 2048,
+  "origin": "top left",
+  "center": [
+    1024,
+    1024
+  ],
+  "scale": 1,
+  "layers": [
+    {
+      "n": "stand",
+      "pivot": [
+        1024,
+        1840
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        11,
+        20,
+        2008,
+        1828
+      ],
+      "center": [
+        1009.5,
+        924
+      ]
+    },
+    {
+      "n": "bell",
+      "pivot": [
+        723,
+        439
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        229,
+        346,
+        1185,
+        1573
+      ],
+      "center": [
+        707,
+        959.5
+      ]
+    },
+    {
+      "n": "pin",
+      "pivot": [
+        723,
+        439
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        684,
+        186,
+        1607,
+        477
+      ],
+      "center": [
+        1145.5,
+        331.5
+      ]
+    },
+    {
+      "n": "bell-striker",
+      "pivot": [
+        1416,
+        247
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        1091,
+        247,
+        1708,
+        1332
+      ],
+      "center": [
+        1399.5,
+        789.5
+      ]
+    },
+    {
+      "n": "qi-ring",
+      "pivot": [
+        1095,
+        1286
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        416,
+        612,
+        1741,
+        1948
+      ],
+      "center": [
+        1078.5,
+        1280
+      ]
+    },
+    {
+      "n": "normal",
+      "pivot": [
+        1095,
+        1286
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        11,
+        20,
+        2008,
+        1828
+      ],
+      "center": [
+        1009.5,
+        924
+      ]
+    },
+    {
+      "n": "impact",
+      "pivot": [
+        1095,
+        1286
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        11,
+        20,
+        2008,
+        1828
+      ],
+      "center": [
+        1009.5,
+        924
+      ]
+    },
+    {
+      "n": "glow",
+      "pivot": [
+        1095,
+        1286
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        11,
+        20,
+        2008,
+        1948
+      ],
+      "center": [
+        1009.5,
+        984
+      ]
+    }
+  ],
+  "hit": [
+    1095,
+    1286
+  ],
+  "ropeAnchors": [
+    1269,
+    1584
+  ],
+  "motion": "Translate striker (999 sin(a),999 (cos(a)-1)), maintain horizontal log, redraw ropes to fixed anchors. Approach from +0.14 rad to zero then withdraw. Bell clockwise +4 deg after contact. Scale ring at hit."
+}
