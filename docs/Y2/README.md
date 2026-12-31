@@ -181,3 +181,17 @@ Y2-01 蛋蛋孵化所正在製作。正式整合及實機驗收由 Claude 接手
 第70批 [八片符文石板與雙滑門](Y2-09-QA.md)
 第71批 [八片裂石符紋爆發](Y2-09-QA.md)
 第72批 [古代遺跡守衛標題](Y2-09-QA.md)
+
+|批次|提交|
+|---|---|
+| Y2-09 第65批 古代遺跡守衛構圖 | [c54e55f](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/c54e55f27243429534c6859b456c09d784eb044f) |
+| Y2-09 第66批 琥珀石門與叢林遺跡四層 | [0b2b953](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/0b2b953341ef4c8bb9fc73f0d964c8d61c031c04) |
+| Y2-09 第67批 琥珀穿門特寫 | [3c322e1](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/3c322e1cf5eafb123ba8b58416b1151458f81186) |
+| Y2-09 第68批 石門鼓號與合唱 | [fce149c](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/fce149c97f00b41b6d2efe3bc026932ef2d12d20) |
+| Y2-09 第69批 苔綠封口青石卡包 | [8f17d6e](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/8f17d6e530261727e49359213341ed90dba57b3d) |
+| Y2-09 第70批 八片符文石板與雙滑門 | [529e05b](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/529e05ba11a8962ea7b1506c9ac11ba767a1c965) |
+| Y2-09 第71批 八片裂石符紋爆發 | [385edbc](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/385edbc57530228f573c8d2fb45c5b109bb6f34c) |
+| Y2-09 第72批 古代遺跡守衛標題 | [6d5dc80](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/6d5dc80b1397c3f88f22bb4af9f43dc44d491987) |
+
+### [Y2-10 南瓜怪物派對](Y2-10-QA.md) · [構圖](../../previews/Y2-10/key.webp)
+第73批 [南瓜怪物派對構圖](Y2-10-QA.md)
