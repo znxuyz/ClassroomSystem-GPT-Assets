@@ -51,6 +51,10 @@ c680cc95f4fbe91e5cebded4f9f8da4d2da52709d5533c8749b4a203dbfb833f  cards/Y2-09/sc
 95fa0ff8079808b4611e9fcb4060e7cdeeaf8c15a93c54f04e8f574eb4d872f7  cards/Y2-09/scene/source/stairs.png
 0dc01e68674c9ed4a50096439c8298f492abf3b290ac75c0a5ac956d2c1b809b  cards/Y2-09/scene/source/traverse.cjs
 5e0b7b322b5266124b6b68fea3116b3dde351d657cd4404cd2e6f0b3bfdb3410  cards/Y2-09/scene/source/tray.png
+1400a20ae650db4faf04f105d6bf30d1739f1c305c05df005c0c5d97b7a65d0e  cards/Y2-09/title/Y2-09-title.png
+9e7e7f3c2a1bd4c773b571346baa79224de8f5accff8ccaf8600859948b75ad3  cards/Y2-09/title/Y2-09-title.webp
+602e2ecba692ec2dc1bb4c533ccb99a66ced9205b32ecdf62f26de02c3bd6375  cards/Y2-09/title/source/export.sh
+ed9c05f7b47bae070e16436c30bfec23cd3b5e8c424b85c99dada525e8c346e4  cards/Y2-09/title/source/script.png
 0b1bad85742c063c8f090d10519def372c9a040fbb8e09e4e4d4dcdd44608d96  previews/Y2-09/blend.png
 09feacdcad04646adaf689519835df1929c2e5e24afef99cd8037b62ed233f91  previews/Y2-09/burst.mp4
 c8732d887b31b5c6197be9963f0d30756757c89291480619223fbca0d358c6e6  previews/Y2-09/check.txt
@@ -67,6 +71,7 @@ fd7a76edfa71a83fdeab21d011c93eec87cd0d64165b57b0a99e8e7f53aec720  previews/Y2-09
 31fa54819a9c246fe4b2f6220e11924d1adb7b00f0ed36badad130ef374d9f3d  previews/Y2-09/shift-1.png
 f897855df4016f26d66781ba6f2d9c567217b482960087e24366e9d5e1eaf1ba  previews/Y2-09/shift1.png
 0e29397adb364a770fb06eaeb2c4d1e992bc966067cec2f475e468059392e22b  previews/Y2-09/stairs.png
+ac3533232771719066f0c6c5a1ac24c2d0625e9a72591adaf9f2d1cf575a3f9c  previews/Y2-09/title.png
 2da37c12a88bbc317bcf2da86851ab23c4abf16b747e9a8de3c4903be0ee18b5  previews/Y2-09/traverse.webp
 f8bbcacdd4cf84fdbbe2e2f25a69b2f7cc7ca9bb292255d83d533e2c3302351d  previews/Y2-09/tray.png
 2865bc54d9b199bfdb7825af15b779fb1026a4036ce96960eb2f61a9e5f1d8fe  vfx/Y2-09/runestoneburst/Y2-09-fx-runestoneburst.png
