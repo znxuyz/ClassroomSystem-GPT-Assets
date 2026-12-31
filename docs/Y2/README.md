@@ -55,3 +55,17 @@ Y2-01 蛋蛋孵化所正在製作。正式整合及實機驗收由 Claude 接手
 第22批 [花苞與藤蔓](Y2-03-QA.md)
 第23批 [孢子爆發](Y2-03-QA.md)
 第24批 [變異花園標題](Y2-03-QA.md)
+
+|批次|提交|
+|---|---|
+| Y2-03 第十七批：玻璃溫室構圖 | [900c085](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/900c085a2dd82bc82e5981219e16f507fc2e93d2) |
+| Y2-03 第十八批：變異花園 4K 四層 | [c4b062f](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/c4b062fd8df82761b05a994f023e85fde8bd32ed) |
+| Y2-03 第十九批：穿葉花冠 | [a4e945a](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/a4e945aa7de1a25166e78e5a12e79614029dcd55) |
+| Y2-03 第20批 夜間授粉與11事件 | [7623dde](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/7623dde7c2e4f7f0191eab3055239bc360835020) |
+| Y2-03 第21批 葉脈箔卡包 | [956377a](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/956377aed8d72cdb83eab14abe318c1420e83a9c) |
+| Y2-03 第22批 花苞與藤蔓 | [5547c0e](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/5547c0ef430231d8eb8372a45988846f71942bd7) |
+| Y2-03 第23批 孢子爆發 | [1176689](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/1176689f12bcc118d12703991d1933a269980efe) |
+| Y2-03 第24批 變異花園標題 | [0721ac6](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/0721ac69eb6a249e429f998dd5d65956b5e63cf1) |
+
+### [Y2-04 雷雨天氣精靈](Y2-04-QA.md) · [構圖](../../previews/Y2-04/key.webp)
+第25批 [雷雨山脊構圖](Y2-04-QA.md)
