@@ -1,0 +1,213 @@
+{
+  "size": 2048,
+  "origin": "top left",
+  "center": [
+    1024,
+    1024
+  ],
+  "scale": 1,
+  "layers": [
+    {
+      "n": "bank-left",
+      "pivot": [
+        572,
+        352
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        85,
+        190,
+        1053,
+        443
+      ],
+      "center": [
+        569,
+        316.5
+      ]
+    },
+    {
+      "n": "bank-right",
+      "pivot": [
+        1475,
+        420
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        975,
+        253,
+        1968,
+        512
+      ],
+      "center": [
+        1471.5,
+        382.5
+      ]
+    },
+    {
+      "n": "stormcloud",
+      "pivot": [
+        1024,
+        658
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        132,
+        44,
+        1899,
+        930
+      ],
+      "center": [
+        1015.5,
+        487
+      ]
+    },
+    {
+      "n": "weather-vane",
+      "pivot": [
+        1024,
+        1976
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        479,
+        1191,
+        1596,
+        1983
+      ],
+      "center": [
+        1037.5,
+        1587
+      ]
+    },
+    {
+      "n": "branches",
+      "pivot": [
+        1024,
+        1192
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        598,
+        666,
+        1412,
+        1262
+      ],
+      "center": [
+        1005,
+        964
+      ]
+    },
+    {
+      "n": "lightning-core",
+      "pivot": [
+        1024,
+        1192
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        923,
+        611,
+        1114,
+        1234
+      ],
+      "center": [
+        1018.5,
+        922.5
+      ]
+    },
+    {
+      "n": "contact",
+      "pivot": [
+        1024,
+        1192
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        812,
+        446,
+        1235,
+        1403
+      ],
+      "center": [
+        1023.5,
+        924.5
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": "gather",
+      "pivot": [
+        1024,
+        1976
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        30,
+        87,
+        2023,
+        1983
+      ],
+      "center": [
+        1026.5,
+        1035
+      ]
+    },
+    {
+      "n": "normal",
+      "pivot": [
+        1024,
+        1976
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        85,
+        44,
+        1968,
+        1983
+      ],
+      "center": [
+        1026.5,
+        1013.5
+      ]
+    },
+    {
+      "n": "charged",
+      "pivot": [
+        1024,
+        1976
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        85,
+        44,
+        1968,
+        1983
+      ],
+      "center": [
+        1026.5,
+        1013.5
+      ]
+    }
+  ],
+  "em": [
+    1024,
+    658
+  ],
+  "tip": [
+    1024,
+    1192
+  ],
+  "foot": [
+    1024,
+    1976
+  ],
+  "arrowAxis": [
+    1024,
+    1558
+  ],
+  "initialBankOffsetsX": [
+    -55,
+    55
+  ]
+}
