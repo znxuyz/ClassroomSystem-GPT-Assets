@@ -1,0 +1,56 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>星藏 · 第二年演出檢查</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:3vw;max-width:1180px;background:#0c1222;color:#edeff8;font:16px/1.6 system-ui}h1{font-size:clamp(22px,3vw,32px);margin:0}header,section{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{justify-content:space-between;margin-bottom:18px}button,select{font:inherit;padding:7px 15px;background:#202c45;color:white;border:1px solid #485875;border-radius:9px}button{background:#86edd3;color:#0b2436;cursor:pointer}canvas{width:100%;border-radius:15px;background:#141d32}input{accent-color:#84ebd4}#seek{width:100%}p{color:#a5b5d5}a{color:#8ce2df}#time{font-variant-numeric:tabular-nums;margin-left:auto}button:disabled{opacity:.4}
+</style>
+<header><h1>星藏　第二年演出檢查</h1><section><select aria-label="月份" id="month"></select><select aria-label="階級" id="rank"><option>UR</option><option>SSR</option></select></section></header>
+<canvas width="1280" height="640" id="screen"></canvas>
+<input aria-label="秒數" type="range" id="seek" min="0" max="13" step=".01" value="0">
+<section><button id="play" disabled>播放</button><label><input type="checkbox" id="mute" checked>靜音</label><label><input type="checkbox" id="reduce">低動態</label><output id="time">載入中</output></section>
+<p>網頁縮圖測試 · 13 秒。使用檢查用混音及簡化的核心定位，揭曉區用卡包示意。預設靜音，低動態會停用特效與推鏡。正式遊戲的卡面與裝置效能另驗。</p>
+<section id="links"></section>
+<script>
+const $=id=>document.getElementById(id),c=$('screen').getContext('2d'),music=new Audio(),button=$('play'),slider=$('seek')
+let images={},token=0,ready=false,monthIndex,clock=0
+$('reduce').checked=matchMedia('(prefers-reduced-motion: reduce)').matches
+const names='蛋蛋孵化所 怪奇混搭獸 變異花園 雷雨天氣精靈 寶石巨獸 功夫動物 極限運動 霓虹夜市 古代遺跡守衛 南瓜怪物派對 玩具箱大冒險 極光雪原'.split(' ')
+names.forEach((name,i)=>$('month').add(new Option(String(i+1).padStart(2,'0')+'　'+name,i)))
+const cores='egg mixer charged charged charged impact normal lit rune-tablet lit assembled assembled'.split(' ')
+function pause(){music.pause();button.textContent='播放';cancelAnimationFrame(clock)}
+async function load(){
+ pause();let id=++token;ready=false;button.disabled=slider.disabled=true;slider.value=0;$('time').value='載入中'
+ const i=monthIndex=+$('month').value,y='Y2-'+String(i+1).padStart(2,'0'),base='../../cards/'+y+'/',prev='../../previews/'+y+'/',fx='../../vfx/'+y+'/'
+ music.src=prev+'audio/mix-'+$('rank').value.toLowerCase()+'.ogg';music.muted=$('mute').checked
+ const link=$('links');link.replaceChildren()
+ const a=document.createElement('a');a.href='../../#'+y;a.textContent='返回兩年放映室';link.append(a)
+ try{
+ const paths={scene:prev+'scene.webp',gate:base+'scene/'+y+'-traverse.webp',title:base+'title/'+y+'-title.png',pack:base+'pack/'+y+'-pack.png',ambient:fx+'ambient/'+y+'-fx-ambient.png'}
+ for(const k of ['top','body','core','burst','rare'])paths[k]='../../screen/'+y+'-'+k+'.webp'
+ let next={};await Promise.all(Object.entries(paths).map(async([k,path])=>{let a=new Image();a.src=path;await a.decode();next[k]=a}))
+ if(id!==token)return
+ images=next;ready=true;button.disabled=slider.disabled=false;draw(0)
+ }catch(e){if(id===token)$('time').value='載入失敗，請從素材庫根目錄用 HTTP 開啟。'}
+}
+function draw(t){
+ if(!ready)return
+ let low=$('reduce').checked,cl=x=>Math.max(0,Math.min(1,x))
+ const show=(k,w,h,x=640,y=320,a=1)=>{c.globalAlpha=cl(a);c.drawImage(images[k],x-w/2,y-h/2,w,h);c.globalAlpha=1}
+ const fx=(k,f,w,x=640,y=320)=>{if(low)return;let n=k==='ambient'?4:8,d=images[k].width/n;if(f<0||f>=n*n)return;c.drawImage(images[k],f%n*d,Math.floor(f/n)*d,d,d,x-w/2,y-w/2,w,w)}
+ let z=low?1:1+.16*cl((t-1)/2)*(1-cl(t-3));show('scene',1280*z,640*z,640,320+160*(z-1))
+ for(let x of [182,1098])fx('ambient',Math.floor(t*12)%16,165,x,300)
+ if(t<1.7){let y=cl((t-.25)*2),a=cl((1.7-t)*2);show('body',250,322,640,344,a);show('top',250,48,640,159-(low?0:122*y),a*(1-y))}
+ if(!low&&t>1&&t<3.5)show('gate',1280,720,640,320,Math.min(t-1,3.5-t)*1.6)
+ if(t>=3&&t<6.4){let w=low?500:375+158*cl((t-3)/2);show('core',w,w,640,317,Math.min(t-3,6.4-t)*3)}
+ fx('burst',Math.floor((t-6)*24),622)
+ if(t>=8.5){let a=cl((t-8.5)*4);fx('rare',Math.floor((t-8.5)*24),526,640,360);show('pack',154,228,640,360,a);show('title',425,127.5,640,80,a)}
+ $('time').value=t.toFixed(2)+' / 13.00 s　'+(t<1?'拆封':t<3?'穿越':t<6?'聚能':t<8.5?'爆發':'揭曉')
+}
+function tick(){slider.value=music.currentTime;draw(music.currentTime);if(!music.paused)clock=requestAnimationFrame(tick)}
+button.onclick=async()=>{if(!music.paused)return pause();if(+slider.value>=12.99)slider.value=0;music.currentTime=+slider.value;try{await music.play();button.textContent='暫停';tick()}catch{ $('time').value='請使用支援 OGG 的瀏覽器'}}
+music.onended=()=>{pause();slider.value=13;draw(13)}
+slider.oninput=()=>{pause();draw(+slider.value)}
+$('mute').onchange=()=>music.muted=$('mute').checked
+$('reduce').onchange=()=>draw(+slider.value)
+$('month').onchange=$('rank').onchange=load
+$("month").value=Number(location.hash.slice(-2)||1)-1;load()
+</script></html>

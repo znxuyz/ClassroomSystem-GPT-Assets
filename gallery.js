@@ -81,7 +81,7 @@ function choose(i){
  })
  month.value=i
  for(const key of ['pack','title'])$(key).href=$(key).firstElementChild.src=item[key]
- $('assets').href='https://github.com/znxuyz/ClassroomSystem-GPT-Assets/tree/integration/y1-y2/cards/'+item.id
+ $('assets').href='https://github.com/znxuyz/ClassroomSystem-GPT-Assets/tree/main/cards/'+item.id
  $('review').hidden=!second
  if(second)$('review').href='docs/Y2/review.html#'+item.id
  else $('review').removeAttribute('href')

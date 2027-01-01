@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>星藏・卡牌典藏｜兩年放映室</title>
+<link rel="stylesheet" href="gallery.css">
+<header><strong><span>✧</span> 星藏・卡牌典藏</strong><nav><button id="first">第一年</button><button id="second">第二年</button></nav></header>
+<main>
+<aside aria-label="月份"></aside>
+<article>
+<div class="line"><div><small id="number"></small><h1></h1></div><select id="month" aria-label="選擇月份"></select>
+<nav><button id="story">分鏡</button><button id="loop">背景循環</button></nav></div>
+<div class="stage"><video playsinline controls preload="metadata" muted></video><img id="still" alt="靜態背景" hidden></div>
+<div class="line notes"><a id="movie">開啟 MP4</a><span id="spec"></span><label><input id="low" type="checkbox"> 低動態</label></div>
+<div id="marks" aria-label="暫停並跳至關鍵畫面"></div>
+<section><div class="line"><h2>配樂與音效</h2><button id="stop">全部停止</button></div>
+<p>影片無聲。選一軌試聽，或啟動三層合奏，切換聲部時會保持同一拍。</p>
+<div class="line"><select id="tracks" aria-label="試聽曲目"></select><audio controls preload="none"></audio><a id="listen">原檔</a></div>
+<div class="line"><button id="mix">播放三層合奏</button><div id="layers"><label><input type="checkbox" checked>基底</label><label><input type="checkbox" checked>能量</label><label><input type="checkbox" checked>揭曉</label></div></div>
+<output aria-live="polite"></output><a id="review">13 秒互動檢查　SSR / UR・混音・低動態 ↗</a>
+</section>
+<section class="art"><a id="pack"><img alt="卡包"></a><div><a id="title"><img alt="主題標題"></a><p>揭曉畫面為演出示意。點圖可看原尺寸。</p><a id="assets">本月素材與製作檔 ↗</a></div></section>
+</article>
+</main>
+<footer>星藏放映室　 /　24 個主題　·　48 支影片</footer>
+<script src="catalog.js"></script><script src="gallery.js"></script>
+</html>

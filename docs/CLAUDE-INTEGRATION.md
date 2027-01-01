@@ -1,6 +1,6 @@
 # 星藏・卡牌典藏｜兩年正式遊戲整合交接
 
-請 Claude 在獨立測試環境接手。資產來源為 [znxuyz/ClassroomSystem-GPT-Assets 的 integration/y1-y2](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/tree/integration/y1-y2)。導入前記錄實際提交 SHA，固定版本，核對 [接收紀錄](integration/IMPORT.md) 與 [月表](integration/months.csv)。展示分支只供試看。本次交付範圍是素材、技術證據與展示，未修改正式遊戲。
+請 Claude 在獨立測試環境接手。資產來源為 [znxuyz/ClassroomSystem-GPT-Assets 的 main](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/tree/main)。導入前記錄實際提交 SHA，固定版本，核對 [接收紀錄](integration/IMPORT.md) 與 [月表](integration/months.csv)。請從根目錄的 cards、audio、vfx、videos 讀取素材。docs 下的同名目錄只供 Pages 試看。本次交付範圍是素材、技術證據與展示，未修改正式遊戲。
 
 ## 1　先走通兩個月份
 

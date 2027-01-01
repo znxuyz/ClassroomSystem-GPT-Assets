@@ -20,9 +20,9 @@ python3 docs/Y2/audit.py
 python3 docs/integration/media.py
 python3 docs/integration/films.py
 python3 docs/integration/site.py ../new-showcase
-node docs/integration/player-test.cjs ../new-showcase
+node docs/integration/player-test.cjs docs
 python3 docs/integration/package.py ../new-showcase
-python3 docs/integration/remote.py HEAD integration/y1-y2
+python3 docs/integration/remote.py HEAD main
 git fetch origin showcase:showcase
 python3 docs/integration/audit.py
 python3 docs/integration/remote.py showcase showcase
@@ -34,15 +34,15 @@ python3 docs/integration/remote.py showcase showcase
 
 [桌面截圖](desktop.jpg) · [手機版截圖](mobile.jpg) · [瀏覽器測試](browser.txt) · [影片批次遠端核對](films-remote.json)
 
-網站採相對路徑及獨立的 showcase 分支。白名單及容量驗證共 584 檔，763,697,458 bytes。482 個目錄項目含 48 影片、24 海報、24 卡包、24 標題、72 聲部、242 音效和 48 段試聽。另有 96 個互動頁依賴與 6 個網站檔。原 MP4、配樂與音效逐檔保留，第二年舊互動頁的圖集、核心與拆件採展示用縮圖。原始 4096 圖集、分層、素材來源、製作腳本和驗收記錄只從整合分支接收。
+main 的 /docs 為發佈來源，沿用 showcase 的展示包並將素材連結更新至 main。原始展示包統計如下。白名單及容量驗證共 584 檔，763,697,458 bytes。482 個目錄項目含 48 影片、24 海報、24 卡包、24 標題、72 聲部、242 音效和 48 段試聽。另有 96 個互動頁依賴與 6 個網站檔。原 MP4、配樂與音效逐檔保留，第二年舊互動頁的圖集、核心與拆件採展示用縮圖。原始 4096 圖集、分層、素材來源、製作腳本和驗收記錄只從整合分支接收。
 
 本機以支援 HTTP Range 的伺服器搭配 Chromium、Playwright 測試。24 個月份均載入正確標題、卡包、海報及選單，播放背景和分鏡，確認七個節點存在並實際跳至揭曉，試播單次音效，切換時影音停止。1366×850 與 375×850 測試年份、月份、合奏啟停、聲部開關、低動態、影片播放與水平溢出。Y2 互動頁十二月逐一載入並播放，交替切換 SSR、UR 和低動態。這是 Chromium 視窗模擬，未測真機 Safari 或 iPad。
 
 ## GitHub Pages 發布與回復
 
-進入目的庫 Settings → Pages → Build and deployment，選 Deploy from a branch、showcase、/ (root)，按 Save。僅在 Pages 尚未設定時需要此操作。不要以整合庫或 year2-assets 的根目錄發布。部署後應使用 GitHub 顯示的網址逐一開啟首頁、#Y1-01、#Y2-07、#Y2-12-loop 和 docs/Y2/review.html#Y2-08，核對大小寫、影片 seek 與音訊手勢。若有問題，在展示分支以新的提交恢復先前已驗的樹，避免強推或動到資產來源。也可下載展示分支 ZIP，在解壓後含 index.html 的目錄執行本機 HTTP 伺服器。
+進入目的庫 Settings → Pages → Build and deployment，選 Deploy from a branch、main、/docs，按 Save。僅在 Pages 尚未設定時需要此操作。不要以整合庫或 year2-assets 的根目錄發布。部署後應使用 GitHub 顯示的網址逐一開啟首頁、#Y1-01、#Y2-07、#Y2-12-loop 和 docs/Y2/review.html#Y2-08，核對大小寫、影片 seek 與音訊手勢。若有問題，在 main 以新提交修正 docs 下的展示檔，避免強推或動到資產來源。也可下載展示分支 ZIP，在解壓後含 index.html 的目錄執行本機 HTTP 伺服器。
 
-## 發布紀錄
+## 原 showcase 發布紀錄（合併前）
 
 [展示分支遠端核對](showcase-remote.json) · [整合頁遠端核對](gallery-remote.json)
 

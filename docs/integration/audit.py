@@ -4,7 +4,10 @@ import subprocess as sp,json,re,hashlib,csv
 def tree(ref):
  return {path:(mode,blob) for line in sp.check_output(['git','ls-tree','-r',ref],text=True).splitlines() for mode,kind,blob,path in [line.split(maxsplit=3)]}
 current=tree('HEAD')
-site=tree('showcase')
+snapshot=tree('ad938b71a8a138c9e4457d93645a8d81b7591587')
+site={p:current['docs/'+p] for p in snapshot}
+assert all(site[p]==snapshot[p] for p in snapshot if p!='gallery.js')
+assert 'docs/.nojekyll' in current and '/tree/main/cards/' in Path('docs/gallery.js').read_text()
 original=list(csv.DictReader(open('docs/integration/source.tsv'),delimiter='\t'))
 assert len(original)==2824
 for row in original:
