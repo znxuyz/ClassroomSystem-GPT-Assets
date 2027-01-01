@@ -202,3 +202,17 @@ Y2-01 蛋蛋孵化所正在製作。正式整合及實機驗收由 Claude 接手
 第78批 [星眼南瓜燈與四款糖果](Y2-10-QA.md)
 第79批 [紫煙旋渦與噴糖爆發](Y2-10-QA.md)
 第80批 [南瓜怪物派對標題與月檢](Y2-10-QA.md)
+
+|批次|提交|
+|---|---|
+| Y2-10 第73批 南瓜怪物派對構圖 | [0697a47](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/0697a47f2d28e585ebddc905f4f25aac2cff952f) |
+| Y2-10 第74批 星夜南瓜田四層 | [e41083c](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/e41083c1cacfe41aa94adfe04979908419a35c4a) |
+| Y2-10 第75批 星眼笑口穿越 | [9132d38](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/9132d38377fb17e699a5d42428589753356c213b) |
+| Y2-10 第76批 南瓜燈搖擺舞曲與十一音效 | [4d37d02](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/4d37d02d87e73395343975c897edb635977aca0a) |
+| Y2-10 第77批 紫箔南瓜藤卡包 | [060becf](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/060becf65da740cd8e2af5cff25e4bb52931e5fd) |
+| Y2-10 第78批 星眼南瓜燈與四款糖果 | [1ad3ec4](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/1ad3ec4e522934823221a1db00da59d7def348dd) |
+| Y2-10 第79批 紫煙旋渦與噴糖爆發 | [5ab4db0](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/5ab4db0a17e7f76b1fd9f1b8b663efc167abce9e) |
+| Y2-10 第80批 南瓜怪物派對標題與月檢 | [4a55d6c](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/4a55d6c4a44ed2f429461f8aebb1e17fa62fa015) |
+
+### [Y2-11 玩具箱大冒險](Y2-11-QA.md)
+第81批 [玩具盒行進曲與十一音效](Y2-11-QA.md)
