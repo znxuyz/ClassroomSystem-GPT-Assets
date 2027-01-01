@@ -1,0 +1,149 @@
+{
+  "size": 2048,
+  "origin": "top left",
+  "center": [
+    1024,
+    1024
+  ],
+  "scale": 1,
+  "layers": [
+    {
+      "n": "ice-crystal",
+      "pivot": [
+        1024,
+        1754
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        751,
+        288,
+        1296,
+        1753
+      ],
+      "center": [
+        1023.5,
+        1020.5
+      ]
+    },
+    {
+      "n": "root",
+      "pivot": [
+        1024,
+        1754
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        141,
+        1512,
+        1902,
+        2045
+      ],
+      "center": [
+        1021.5,
+        1778.5
+      ]
+    },
+    {
+      "n": "cold-light",
+      "pivot": [
+        1024,
+        1754
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        95,
+        15,
+        1952,
+        2001
+      ],
+      "center": [
+        1023.5,
+        1008
+      ]
+    },
+    {
+      "n": "ribbon-back",
+      "pivot": [
+        1024,
+        1754
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        214,
+        174,
+        1745,
+        1572
+      ],
+      "center": [
+        979.5,
+        873
+      ]
+    },
+    {
+      "n": "ribbon-front",
+      "pivot": [
+        1024,
+        1754
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        216,
+        316,
+        1747,
+        1647
+      ],
+      "center": [
+        981.5,
+        981.5
+      ]
+    },
+    {
+      "n": "aurora-ribbon",
+      "pivot": [
+        1024,
+        1754
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        214,
+        174,
+        1747,
+        1647
+      ],
+      "center": [
+        980.5,
+        910.5
+      ]
+    },
+    {
+      "n": "assembled",
+      "pivot": [
+        1024,
+        1754
+      ],
+      "clockwiseDegrees": 0,
+      "boundsInclusive": [
+        95,
+        15,
+        1952,
+        2045
+      ],
+      "center": [
+        1023.5,
+        1030
+      ]
+    }
+  ],
+  "order": [
+    "root",
+    "ribbon-back",
+    "cold-light",
+    "ice-crystal",
+    "ribbon-front"
+  ],
+  "track": "ribbon(phase radians,progress 0..1) in build.cjs",
+  "contact": [
+    1024,
+    1754
+  ]
+}
