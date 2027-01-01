@@ -6,6 +6,8 @@
 
 ## 放映室
 
+展示分支已驗證。GitHub Pages 尚未開通，建站憑證回覆 403。[開通步驟及測試紀錄](docs/integration/QA.md) · [展示包 ZIP](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/archive/refs/heads/showcase.zip)
+
 使用 [展示分支](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/tree/showcase) 或在本分支根目錄執行 `python3 -m http.server 8000 --bind 127.0.0.1`。開啟 [本機放映室](http://127.0.0.1:8000/)，可用 `#Y1-01`、`#Y2-12-loop` 等網址定位。先選年份與月份，再點影片播放或跳至七個分鏡節點。背景播放會循環。低動態只顯示靜態圖。點卡包與標題看原尺寸。
 
 配樂與影片分開控制。下拉選單提供單軌、事件音效和第二年試聽混音。三層合奏用同一音訊時鐘，可逐層開關。第二年另有 [13 秒演出驗收](docs/Y2/review.html)，可切 SSR／UR、低動態與靜音。建議使用支援 H.264、OGG 與 Web Audio 的新版瀏覽器。

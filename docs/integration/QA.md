@@ -41,3 +41,9 @@ python3 docs/integration/remote.py showcase showcase
 ## GitHub Pages 發布與回復
 
 進入目的庫 Settings → Pages → Build and deployment，選 Deploy from a branch、showcase、/ (root)，按 Save。僅在 Pages 尚未設定時需要此操作。不要以整合庫或 year2-assets 的根目錄發布。部署後應使用 GitHub 顯示的網址逐一開啟首頁、#Y1-01、#Y2-07、#Y2-12-loop 和 docs/Y2/review.html#Y2-08，核對大小寫、影片 seek 與音訊手勢。若有問題，在展示分支以新的提交恢復先前已驗的樹，避免強推或動到資產來源。也可下載展示分支 ZIP，在解壓後含 index.html 的目錄執行本機 HTTP 伺服器。
+
+## 發布紀錄
+
+[展示分支遠端核對](showcase-remote.json) · [整合頁遠端核對](gallery-remote.json)
+
+已在目的庫建立 showcase 並完整讀回，提交 ad938b71a8a138c9e4457d93645a8d81b7591587。GitHub Pages 建站 API 回覆 HTTP 403，Resource not accessible by integration，目的庫 has_pages 為 false。雲端瀏覽器也未能開啟設定頁。尚未公開上線或驗證公開播放。需有 Pages 管理權限的維護者依上方步驟啟用，無需重傳任何檔案。
