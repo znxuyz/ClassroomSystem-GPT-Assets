@@ -90,8 +90,8 @@ module.exports=async({c,m,id,asset,atlas,glow,alpha,read})=>{
  }
  let enter=e(107,124),leave=e(159,179),show=e(177,199)
  if(f>=107){
- const s=[0,800,875,770,720,790,800,1120,862,895,880,880,799][m]/2048
- let cy=m===7?484:510
+ const s=[0,800,875,770,720,790,800,1040,862,895,880,880,799][m]/2048
+ let cy=m===7?445:510
  glow(960,cy,660,enter*(1-leave)*.65)
  if(f<179){
  c.save();alpha(enter*(1-leave));c.translate(960,cy+230*(1-enter));c.scale(s*(.56+.44*enter),s*(.56+.44*enter));c.translate(-1024,-1024);action(f);c.restore()
@@ -99,7 +99,8 @@ module.exports=async({c,m,id,asset,atlas,glow,alpha,read})=>{
  for(let i=0;i<44;i++){let u=((f-107)/46+i*.618)%1,a=i*2.4+u*.9,r=140+420*u
  glow(960+r*cos(a),cy+r*sin(a)*.76,5+12*(i%3),.8*sin(PI*u)*enter)}
  const [x,y0]=({1:[1052,1231],2:[1019,1130],3:[1024,1278],4:[1024,1192],6:[1095,1286],10:[1020,1220],11:[1416,1090]})[m]||[1024,1024]
- fx(f-156,960+(x-1024)*s,m===7?630:m===8?444:cy+(y0-1024)*s,1110)
+ if(m===8)fx(f-156,1004,328,800)
+ else fx(f-156,960+(x-1024)*s,m===7?645:cy+(y0-1024)*s,1110)
  if(f>=177){
  glow(960,530,710,.6*show)
  c.save();alpha(show);c.translate(960,536+8*sin((f-199)/13));let a=.68+.32*show;c.scale(a,a)
