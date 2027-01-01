@@ -1,0 +1,26 @@
+{
+  "themeId": "Y2-09",
+  "effect": "ambient",
+  "label": "石刻方環",
+  "file": "Y2-09-fx-ambient.png",
+  "width": 512,
+  "height": 512,
+  "columns": 4,
+  "rows": 4,
+  "frames": 16,
+  "frameWidth": 128,
+  "frameHeight": 128,
+  "fps": 12,
+  "loop": true,
+  "frameOrder": "row-major-left-to-right",
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "recommendedBlend": "normal",
+  "alpha": true,
+  "peakFrameOneBased": 2,
+  "sha256": "7e1eedba0dc2454dd2dffdbbdbd01317daa9d1d1fc6d717b83bda5a5108c1b39",
+  "use": "background only, behind card",
+  "source": "../../../docs/Y2/effects.cjs"
+}

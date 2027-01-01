@@ -1,0 +1,26 @@
+{
+  "themeId": "Y2-03",
+  "effect": "rare",
+  "label": "藤瓣繞生",
+  "file": "Y2-03-fx-rare.png",
+  "width": 4096,
+  "height": 4096,
+  "columns": 8,
+  "rows": 8,
+  "frames": 64,
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "fps": 24,
+  "loop": false,
+  "frameOrder": "row-major-left-to-right",
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "recommendedBlend": "normal",
+  "alpha": true,
+  "peakFrameOneBased": 29,
+  "sha256": "e28f32e31af8ab410cb563310a27991c19fc055a8fc5a6c7f58eadeceaf621aa",
+  "use": "around card, keep center 169x239 clear",
+  "source": "../../../docs/Y2/effects.cjs"
+}

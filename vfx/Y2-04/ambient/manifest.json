@@ -1,0 +1,26 @@
+{
+  "themeId": "Y2-04",
+  "effect": "ambient",
+  "label": "雷雲折電",
+  "file": "Y2-04-fx-ambient.png",
+  "width": 512,
+  "height": 512,
+  "columns": 4,
+  "rows": 4,
+  "frames": 16,
+  "frameWidth": 128,
+  "frameHeight": 128,
+  "fps": 12,
+  "loop": true,
+  "frameOrder": "row-major-left-to-right",
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "recommendedBlend": "normal",
+  "alpha": true,
+  "peakFrameOneBased": 10,
+  "sha256": "b6861557b795bdba2cc254397ed07d51e78b8f7dc0135377d1f4aab504aacccc",
+  "use": "background only, behind card",
+  "source": "../../../docs/Y2/effects.cjs"
+}

@@ -51,6 +51,9 @@ b0044d2ccad087775517f2cffc236a2c39a0da901514da2118e6c74cb3a53667  cards/Y2-11/ti
 ae55aa757f93867dc9b5eb3eb9043a51325fd98714b8820e4ed749218bcb8267  cards/Y2-11/title/Y2-11-title.webp
 b2f9d80156fde23a59bfca12b574cc9e7df24ba08c15c9746b694f3ff1ab05cb  cards/Y2-11/title/source/export.sh
 ddc9b88faf6ea6a6288a205da05909f21c18b84ae301bac0fb4a3a08b5075748  cards/Y2-11/title/source/script.png
+d862069c2c40332d751929efcf2c9c1803ac0a3cd9d52cc86f16cd2dcb421bd2  previews/Y2-11/ambient.csv
+3ce32e7c7c0052d64bc58d5522d75a9a7a44ad150605e91a0dc7e090110aea7c  previews/Y2-11/ambient.mp4
+0f377d4c05b50ae7a39707b01fd2c03f9a562da9338b528359d3ae2aa125c4c4  previews/Y2-11/ambient.webp
 402728e943814bae4849ec31605fd8a9fee602bf16ad0f029d6a5a39a3ece917  previews/Y2-11/audio/loop-joint.ogg
 46461cf739e4228f1f9fc329fac9763dafee2612063fc8cb784ba3fc35f99612  previews/Y2-11/audio/metrics.json
 1c5f00bd2b3ed1e259efac95e2c60425e9c27594734e641ed3d998ea463e0c9f  previews/Y2-11/audio/mix-ssr.ogg
@@ -68,6 +71,9 @@ b6412387a890ba7fdd1ef8fdff5aaf1d1ce76e24b2b29b746381c660da3ce6de  previews/Y2-11
 de277254a4f05b137eb9978e7b945eced4a447df83d46da0087249067a137d29  previews/Y2-11/pack.png
 66d2d7627fbcbd944fd196e5cd0448a11bbedf94b6d6bb4a3bd99a9500a63760  previews/Y2-11/parallax.html
 eb60a009bdefbbbe0320332d74a1f41c3d1cbc9f353d1f89d49c1d8bf7eda831  previews/Y2-11/path.png
+ab2387ae7f94e15b3d9933a42847b5d38e50c49c546c46c9d10800eed67a8007  previews/Y2-11/rare.csv
+e9daeff5ab10d9ae8974c3dff2a12aeb1d3ec938cc4923ffae0b753aa705f1b6  previews/Y2-11/rare.mp4
+0c5993fb7b225d8073a7fb70051ce7ba84ac0beb5fb21d6cdaabcb78dd87e295  previews/Y2-11/rare.webp
 4023543a5fc15c9f1607d8647fae92d039a1f3bc4e1d1ebfe836d0b18c91b3ae  previews/Y2-11/scene.webp
 9baafb84d45bfe42922aa420e7f3b475e6ebf8b317180d796e9dfec307930eef  previews/Y2-11/sheet.png
 e97bc3ee0fe6057ed2b9395b343ee2ea19eabcd135c425ce94f948a1430950d2  previews/Y2-11/shift-1.png
@@ -76,6 +82,12 @@ e97bc3ee0fe6057ed2b9395b343ee2ea19eabcd135c425ce94f948a1430950d2  previews/Y2-11
 9f5fee26b4fb76280c80e52665caf603ceda3b4c1e49896f83f1dcc79f17039b  previews/Y2-11/traverse.webp
 c8b42a47698718ab0dd216e27c240597d606c5fcb44ab89c0fa69366e105c3d0  previews/Y2-11/tray.png
 4eddb2c8c9b40381b11b2aea53255fb4cd944e32ef1bdad74e5bb64d139eb61c  previews/Y2-11/turn.png
+5b4c3988bdb1e9998015632f81426a6a3cfce355c2a430438fcc8081e0b5cd54  vfx/Y2-11/ambient/QA.md
+2ca009fe4f4da6ec5db4a41d0efed0ce50a5265c6f6ce82fc3c2265ad2288213  vfx/Y2-11/ambient/Y2-11-fx-ambient.png
+3fa4cc4a4c00c966e880a074de9d2d9a8330728a440dbe8ddf6305f9a4ab7d3c  vfx/Y2-11/ambient/manifest.json
+7eefa9cd94d5b7daf4f04dfa566199639c976d4317be462bdb32210439be5f68  vfx/Y2-11/rare/QA.md
+c1fe6e98ce2b811e0ff915ecec7273aa80fa92abcd6dd91818bb61f5b2948289  vfx/Y2-11/rare/Y2-11-fx-rare.png
+9132f662e47e37144673b4a4a5c0963a4c3eb16a1f26930f951ae4f1e0ab7eae  vfx/Y2-11/rare/manifest.json
 152ca596e9688c83a4aab374dc65a75e3a31e03f4e70122fa4f46c222bce29cc  vfx/Y2-11/toyburst/QA.md
 c2024b9bebb75715f9813fa10ec60fac58bdffb1a507a423ff27a430d6369678  vfx/Y2-11/toyburst/Y2-11-fx-toyburst.png
 302f397b7f9c4558b1c481ee28acd3dc5792c0761bb4fcbbae69eadff8b2229b  vfx/Y2-11/toyburst/Y2-11-fx-toyburst.webp

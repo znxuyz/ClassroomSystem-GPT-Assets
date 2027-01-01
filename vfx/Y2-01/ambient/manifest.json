@@ -1,0 +1,26 @@
+{
+  "themeId": "Y2-01",
+  "effect": "ambient",
+  "label": "巢環裂殼",
+  "file": "Y2-01-fx-ambient.png",
+  "width": 512,
+  "height": 512,
+  "columns": 4,
+  "rows": 4,
+  "frames": 16,
+  "frameWidth": 128,
+  "frameHeight": 128,
+  "fps": 12,
+  "loop": true,
+  "frameOrder": "row-major-left-to-right",
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "recommendedBlend": "normal",
+  "alpha": true,
+  "peakFrameOneBased": 10,
+  "sha256": "7ca070fcc2bbb4b6d0e5b63c061861812022291df4c9b2fefe4d39bedc28642d",
+  "use": "background only, behind card",
+  "source": "../../../docs/Y2/effects.cjs"
+}

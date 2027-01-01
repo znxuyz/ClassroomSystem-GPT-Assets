@@ -1,0 +1,26 @@
+{
+  "themeId": "Y2-06",
+  "effect": "rare",
+  "label": "雙層鐘波",
+  "file": "Y2-06-fx-rare.png",
+  "width": 4096,
+  "height": 4096,
+  "columns": 8,
+  "rows": 8,
+  "frames": 64,
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "fps": 24,
+  "loop": false,
+  "frameOrder": "row-major-left-to-right",
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "recommendedBlend": "normal",
+  "alpha": true,
+  "peakFrameOneBased": 24,
+  "sha256": "ef39575fbdc8e02b026d41dbec2cdbf2f4cd9e84207284050cb22b170ed56516",
+  "use": "around card, keep center 169x239 clear",
+  "source": "../../../docs/Y2/effects.cjs"
+}

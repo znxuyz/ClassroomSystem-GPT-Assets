@@ -1,0 +1,26 @@
+{
+  "themeId": "Y2-06",
+  "effect": "ambient",
+  "label": "雙層鐘波",
+  "file": "Y2-06-fx-ambient.png",
+  "width": 512,
+  "height": 512,
+  "columns": 4,
+  "rows": 4,
+  "frames": 16,
+  "frameWidth": 128,
+  "frameHeight": 128,
+  "fps": 12,
+  "loop": true,
+  "frameOrder": "row-major-left-to-right",
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "recommendedBlend": "normal",
+  "alpha": true,
+  "peakFrameOneBased": 2,
+  "sha256": "5f5dbb4dbf93d6a3dc7a054ecd67138edc5474dbf45d602ad54a98f8f6230458",
+  "use": "background only, behind card",
+  "source": "../../../docs/Y2/effects.cjs"
+}

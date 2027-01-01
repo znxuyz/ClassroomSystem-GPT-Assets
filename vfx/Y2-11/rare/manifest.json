@@ -1,0 +1,26 @@
+{
+  "themeId": "Y2-11",
+  "effect": "rare",
+  "label": "發條彈簧",
+  "file": "Y2-11-fx-rare.png",
+  "width": 4096,
+  "height": 4096,
+  "columns": 8,
+  "rows": 8,
+  "frames": 64,
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "fps": 24,
+  "loop": false,
+  "frameOrder": "row-major-left-to-right",
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "recommendedBlend": "normal",
+  "alpha": true,
+  "peakFrameOneBased": 18,
+  "sha256": "c1fe6e98ce2b811e0ff915ecec7273aa80fa92abcd6dd91818bb61f5b2948289",
+  "use": "around card, keep center 169x239 clear",
+  "source": "../../../docs/Y2/effects.cjs"
+}

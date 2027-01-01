@@ -1,0 +1,26 @@
+{
+  "themeId": "Y2-04",
+  "effect": "rare",
+  "label": "雷雲折電",
+  "file": "Y2-04-fx-rare.png",
+  "width": 4096,
+  "height": 4096,
+  "columns": 8,
+  "rows": 8,
+  "frames": 64,
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "fps": 24,
+  "loop": false,
+  "frameOrder": "row-major-left-to-right",
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "recommendedBlend": "normal",
+  "alpha": true,
+  "peakFrameOneBased": 17,
+  "sha256": "d8b291f661cef41db60d32a668c040dcf873892e8f867bfcd6d4b496f5bccab2",
+  "use": "around card, keep center 169x239 clear",
+  "source": "../../../docs/Y2/effects.cjs"
+}

@@ -1,0 +1,26 @@
+{
+  "themeId": "Y2-09",
+  "effect": "rare",
+  "label": "石刻方環",
+  "file": "Y2-09-fx-rare.png",
+  "width": 4096,
+  "height": 4096,
+  "columns": 8,
+  "rows": 8,
+  "frames": 64,
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "fps": 24,
+  "loop": false,
+  "frameOrder": "row-major-left-to-right",
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "recommendedBlend": "normal",
+  "alpha": true,
+  "peakFrameOneBased": 34,
+  "sha256": "7b4bc36c54a3b38f6903e36e324debd3ff4de6733f18e868047279bf618c5530",
+  "use": "around card, keep center 169x239 clear",
+  "source": "../../../docs/Y2/effects.cjs"
+}

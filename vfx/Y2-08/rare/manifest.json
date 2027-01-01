@@ -1,0 +1,26 @@
+{
+  "themeId": "Y2-08",
+  "effect": "rare",
+  "label": "霓虹跑燈",
+  "file": "Y2-08-fx-rare.png",
+  "width": 4096,
+  "height": 4096,
+  "columns": 8,
+  "rows": 8,
+  "frames": 64,
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "fps": 24,
+  "loop": false,
+  "frameOrder": "row-major-left-to-right",
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "recommendedBlend": "normal",
+  "alpha": true,
+  "peakFrameOneBased": 29,
+  "sha256": "a236022f909ea14d91352932c7ff43c1e54d6b5f0a70a9f43738a8e54561fee2",
+  "use": "around card, keep center 169x239 clear",
+  "source": "../../../docs/Y2/effects.cjs"
+}

@@ -1,0 +1,26 @@
+{
+  "themeId": "Y2-02",
+  "effect": "ambient",
+  "label": "雙齒輪傳動",
+  "file": "Y2-02-fx-ambient.png",
+  "width": 512,
+  "height": 512,
+  "columns": 4,
+  "rows": 4,
+  "frames": 16,
+  "frameWidth": 128,
+  "frameHeight": 128,
+  "fps": 12,
+  "loop": true,
+  "frameOrder": "row-major-left-to-right",
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "recommendedBlend": "normal",
+  "alpha": true,
+  "peakFrameOneBased": 10,
+  "sha256": "82c4ef9f7b09ebf53b2fa9f8319d3e11e681659f67151c2857e774639a75f561",
+  "use": "background only, behind card",
+  "source": "../../../docs/Y2/effects.cjs"
+}

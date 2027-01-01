@@ -54,6 +54,9 @@ aa46ff97599f082a1d5dcc4f7f38dcaca5cc8e6014c6b88103f97c926f305b28  cards/Y2-01/sc
 724675d5950f47afa0569eba49b8c9f30c93161d0a4f6eb7e2e7acd1c944fc2b  cards/Y2-01/title/Y2-01-title.webp
 358d822e06107b43983010619a75c8aa500fab0c7dd97e6b0cd42041d911e697  cards/Y2-01/title/source/export.sh
 e1a8e4862d7fa0ad1da0c457c556085afe33666e9257887a56bd34c510fc949f  cards/Y2-01/title/source/script.png
+03a9d3967c83008be02d5ac941c4d65ae348321b80e531f2d2084dc3fbb9743a  previews/Y2-01/ambient.csv
+ef70ab5cd07af915e9276dc7433f46faa16183d4862dc988fa7a90d2c2442eb3  previews/Y2-01/ambient.mp4
+83270746c39642d3696cc343ff51b3138eaa75478a0a3aba2547d1d111c97adf  previews/Y2-01/ambient.webp
 69c147b0e223bf5966f92abd7746f6ca12f2e5d351589a6d64a0e37cc600b567  previews/Y2-01/audio/loop-joint.ogg
 84609435c166cc81e8a8a9c33c2802a6c697ae5df5a84ce6668d35d94b1834f9  previews/Y2-01/audio/metrics.json
 a8a1453e623a772dc26d731aba655d688c3a0b0028084cbc28018a62a23fc3a6  previews/Y2-01/audio/mix-ssr.ogg
@@ -70,6 +73,9 @@ c627feb5f467762b114cb7cb6d7312cfcc7ca9733d3b9725da749172499ed026  previews/Y2-01
 2196583f4b2d49be3a7f694704298c230520d06286eae94f87749f5df11830b4  previews/Y2-01/layers.png
 156c4f947c26cf643481d96db829ab96318108daabd09a5fe961ddc585114130  previews/Y2-01/pack.png
 46270922c98147a19b55d9e14426a9edc0d51c4ab0b8d6462e3986acfb6267b0  previews/Y2-01/parallax.html
+84d61855b757ac4012d4caa9dbb1d31e932100def3adf47b6fb007b58a496f8e  previews/Y2-01/rare.csv
+ab2878b91aa33b879bc0310136a3ff60b21272ee503119418a070b41b7e30196  previews/Y2-01/rare.mp4
+6fcbe0d62e3de9493890a8fb4828347fe502cafd3c16fc2b076254446876f8c6  previews/Y2-01/rare.webp
 6b8a5a5f9596b3fef8db5aa2b6fd8c47ecb21ca7685555e0d9244a2a7c3b589b  previews/Y2-01/scene.webp
 8ddfcd1c73580213c188dd4e7be7fc46edf8d26e78a03baf9d3afe38c7766654  previews/Y2-01/sheet.png
 1489760c164194aef1c380aec5fa386914fb9757addd051f09a12e0a4e1a9cb0  previews/Y2-01/shift-1.png
@@ -78,9 +84,15 @@ f4f9d6054a38cf2bfe806989d4c2f5c1a1fc5120cb0fda57f468fd2e7114bb6c  previews/Y2-01
 6915a89836d8330571d2822d00e5eb8dc5737fbfe14c29ba188c7ab0767e8343  previews/Y2-01/traverse.png
 4053d06ab3aee40df1af527f3e55c10c1245c96d45e1bed54b10b0599c26401a  previews/Y2-01/twig.png
 7848499b71a020b3baa15ecc7ee1d857c260575ae21bdd5728e9a1d4d19ca3e9  previews/Y2-01/walk.png
+8f98aba90197ffa9ddcb463a0a057cd25e43b2c95a8ef9c2c84cbcda6a915322  vfx/Y2-01/ambient/QA.md
+7ca070fcc2bbb4b6d0e5b63c061861812022291df4c9b2fefe4d39bedc28642d  vfx/Y2-01/ambient/Y2-01-fx-ambient.png
+85c5bacd63c90c24dc637ba60d66647f9871cd33397e60c4f56163f69adccb7d  vfx/Y2-01/ambient/manifest.json
 bc02bdff2a8256ddfa82b396855b54f016964ed822de65a028776129a7ca2534  vfx/Y2-01/hatchburst/QA.md
 21c8d4ea20b1db5da0d18ef111b07c17e878c83d5c8eb252989cac576b99d12f  vfx/Y2-01/hatchburst/Y2-01-fx-hatchburst.png
 b62ececdbdbe113358ef246210826a03fec5e388c636e69dee6e3302e784d34d  vfx/Y2-01/hatchburst/Y2-01-fx-hatchburst.webp
 48967736d620446f7dcd81d2e6e924f20896f0a688fcba7d18e65b0bbfab0a3c  vfx/Y2-01/hatchburst/manifest.json
 02b204af261ef937ccde8e2bb376eda2c8d29173bd10dfe4a8b8d52b4a330c0a  vfx/Y2-01/hatchburst/source/burst.cjs
 b2c18d7b9ba4f82dfd09249566e9b93d0154102572199dc0dd9988dd0783906b  vfx/Y2-01/hatchburst/source/preview.cjs
+d8ad8f9bfbbeec92261e6d3843f4cef3a7d3815afa55b49290ef0decc32698fd  vfx/Y2-01/rare/QA.md
+c19b48553745e34c5a63e6bf375acc1f00f54557d34a0b83fecfb2fa3db2d3ec  vfx/Y2-01/rare/Y2-01-fx-rare.png
+2ee8e09dd4d1eda438fc3a60d4e7e6700dd3a4677f7d6f31e7086ee2829c189a  vfx/Y2-01/rare/manifest.json

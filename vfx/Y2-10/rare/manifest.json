@@ -1,0 +1,26 @@
+{
+  "themeId": "Y2-10",
+  "effect": "rare",
+  "label": "南瓜糖旋",
+  "file": "Y2-10-fx-rare.png",
+  "width": 4096,
+  "height": 4096,
+  "columns": 8,
+  "rows": 8,
+  "frames": 64,
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "fps": 24,
+  "loop": false,
+  "frameOrder": "row-major-left-to-right",
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "recommendedBlend": "normal",
+  "alpha": true,
+  "peakFrameOneBased": 18,
+  "sha256": "2611979edbf35898ff9d1d5af6bf92d09f2ac0fef335e8593657f7511ff878e8",
+  "use": "around card, keep center 169x239 clear",
+  "source": "../../../docs/Y2/effects.cjs"
+}

@@ -1,0 +1,26 @@
+{
+  "themeId": "Y2-12",
+  "effect": "rare",
+  "label": "極光波帷",
+  "file": "Y2-12-fx-rare.png",
+  "width": 4096,
+  "height": 4096,
+  "columns": 8,
+  "rows": 8,
+  "frames": 64,
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "fps": 24,
+  "loop": false,
+  "frameOrder": "row-major-left-to-right",
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "recommendedBlend": "normal",
+  "alpha": true,
+  "peakFrameOneBased": 29,
+  "sha256": "416e620c68da26654d5e5de42c261c3095cb7e08c1c46d20d824b2c34dbf1eb1",
+  "use": "around card, keep center 169x239 clear",
+  "source": "../../../docs/Y2/effects.cjs"
+}

@@ -1,0 +1,26 @@
+{
+  "themeId": "Y2-12",
+  "effect": "ambient",
+  "label": "極光波帷",
+  "file": "Y2-12-fx-ambient.png",
+  "width": 512,
+  "height": 512,
+  "columns": 4,
+  "rows": 4,
+  "frames": 16,
+  "frameWidth": 128,
+  "frameHeight": 128,
+  "fps": 12,
+  "loop": true,
+  "frameOrder": "row-major-left-to-right",
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "recommendedBlend": "normal",
+  "alpha": true,
+  "peakFrameOneBased": 2,
+  "sha256": "39f8deef1e5ef4799b3ed2307cf6099b5c7564348666e411463ef741f722f952",
+  "use": "background only, behind card",
+  "source": "../../../docs/Y2/effects.cjs"
+}

@@ -1,0 +1,26 @@
+{
+  "themeId": "Y2-10",
+  "effect": "ambient",
+  "label": "南瓜糖旋",
+  "file": "Y2-10-fx-ambient.png",
+  "width": 512,
+  "height": 512,
+  "columns": 4,
+  "rows": 4,
+  "frames": 16,
+  "frameWidth": 128,
+  "frameHeight": 128,
+  "fps": 12,
+  "loop": true,
+  "frameOrder": "row-major-left-to-right",
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "recommendedBlend": "normal",
+  "alpha": true,
+  "peakFrameOneBased": 2,
+  "sha256": "bba61ef1e4aa06a6893b16080bc707a1ab67bb71a0b5bb5e2e50f15cd156478e",
+  "use": "background only, behind card",
+  "source": "../../../docs/Y2/effects.cjs"
+}

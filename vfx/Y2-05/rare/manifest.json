@@ -1,0 +1,26 @@
+{
+  "themeId": "Y2-05",
+  "effect": "rare",
+  "label": "九稜折光",
+  "file": "Y2-05-fx-rare.png",
+  "width": 4096,
+  "height": 4096,
+  "columns": 8,
+  "rows": 8,
+  "frames": 64,
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "fps": 24,
+  "loop": false,
+  "frameOrder": "row-major-left-to-right",
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "recommendedBlend": "normal",
+  "alpha": true,
+  "peakFrameOneBased": 18,
+  "sha256": "4a06db99570842f48441e8b0a6ffe56ae472718419201637eec0566c55693277",
+  "use": "around card, keep center 169x239 clear",
+  "source": "../../../docs/Y2/effects.cjs"
+}

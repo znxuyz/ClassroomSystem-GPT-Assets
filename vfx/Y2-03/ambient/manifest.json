@@ -1,0 +1,26 @@
+{
+  "themeId": "Y2-03",
+  "effect": "ambient",
+  "label": "藤瓣繞生",
+  "file": "Y2-03-fx-ambient.png",
+  "width": 512,
+  "height": 512,
+  "columns": 4,
+  "rows": 4,
+  "frames": 16,
+  "frameWidth": 128,
+  "frameHeight": 128,
+  "fps": 12,
+  "loop": true,
+  "frameOrder": "row-major-left-to-right",
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "recommendedBlend": "normal",
+  "alpha": true,
+  "peakFrameOneBased": 10,
+  "sha256": "ee7b5eaef0c619aa0b3516003259e0207faa9597815c4d56b65edb3daed52cac",
+  "use": "background only, behind card",
+  "source": "../../../docs/Y2/effects.cjs"
+}

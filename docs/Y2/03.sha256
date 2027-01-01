@@ -53,6 +53,9 @@ e8c9db9f33a14e4e5cf71f8024dbec2b5dac1ecef3317494c816203f168b4fe0  cards/Y2-03/sc
 710f07c2ef3bf487fb458b2d59cec110cf2248f8e3b60e41bf2dab37a9710416  cards/Y2-03/title/Y2-03-title.webp
 de8f9473ca87b6e660b484d9a5bc8be2eac69f682713510cde41c5bf3e6c71c0  cards/Y2-03/title/source/letter.cjs
 82836589b530efc9a0959ac937c24c6c33b0aa0534021a8921bcf181eaf36379  cards/Y2-03/title/source/preview.sh
+a11e9d8bed97597adeb90a01168a6998abafc413e132aee4aadd4e86548934df  previews/Y2-03/ambient.csv
+0f2846a3bb07282bffad4002ec8ce218b9f8f85a28496d1ef6da91fb0c0c114a  previews/Y2-03/ambient.mp4
+5f3879572ba4e59da18b1fa93fae4c3aa3b845100d0eaa843fb79af226019612  previews/Y2-03/ambient.webp
 b855e960a3efb99f31f7339848ce9139a03a272cdbf26efb923fa837d34be68c  previews/Y2-03/audio/loop-joint.ogg
 c33fe49a5e8ba3d66d50707f97e57d3fdc5a533d7c8553de20e733db3f8cad06  previews/Y2-03/audio/metrics.json
 8f87b6b1f3a8dc1ee5ff37c0ba42970fcab01c010aacc8c2a07a16c34199193f  previews/Y2-03/audio/mix-ssr.ogg
@@ -71,6 +74,9 @@ a294c108ad1f135b49a19db99545b306608107d6f24b811fd30e4f4d9d648caf  previews/Y2-03
 8fd2c23820f7c627ae5bc5588667273a1a5775f2ad966613d1c4f4ef0fd40dee  previews/Y2-03/orchid.png
 7ddf8d23e2aac82f8260b40f477f089558beb91720c7edd5e14d1a0152cbe214  previews/Y2-03/pack.png
 4bb2f4cc45e4e7c393809bc3e944e4cec47b9eac47dda0d02fdcc690725d0291  previews/Y2-03/parallax.html
+cdb207d3e9e22083c8b68fbe35895dc953b3e6ea75fbf94fc7f9c6d122426099  previews/Y2-03/rare.csv
+6b47d43ed09d82c32940929f8b3d9812ae1a9b6e4a78ee1986e6a464138c5a9b  previews/Y2-03/rare.mp4
+100fb27c3d438b0be9d87f05e5805e5fbceb6f540e7ed1e1d883560c5dbb2d01  previews/Y2-03/rare.webp
 083e4e789e154622bd284fec8db642a5a420fd68d66dcbff9575efe4a3640eba  previews/Y2-03/scene.webp
 957c54c4730f13eec46e1e282493ff5da297ad11faa89f43be535378434fcf6d  previews/Y2-03/sheet.png
 911c29ed1b2f56fcd46993f8ad0f7f9d9a3888e1d7a27d4a0cb1ec41404312e5  previews/Y2-03/shift-1.png
@@ -79,6 +85,12 @@ a294c108ad1f135b49a19db99545b306608107d6f24b811fd30e4f4d9d648caf  previews/Y2-03
 6c870c31ded3fc9be58c6e00435b8d783f6de3ea1903e79556edef50a9a6d708  previews/Y2-03/traverse-back.webp
 d4e60c2688d6fd7cb889d82c34260f9bbc63a2913e46e5bd4ba6596413c6bb48  previews/Y2-03/traverse.webp
 4fb2d82da8c1669b9c12dac93c7a93b307e7fbf582328a56308cb3f1d1281944  previews/Y2-03/walk.png
+49d2068218b4d73fc25ec54159dc7e64aef20e7b4c511e32bd93665138fce7b3  vfx/Y2-03/ambient/QA.md
+ee7b5eaef0c619aa0b3516003259e0207faa9597815c4d56b65edb3daed52cac  vfx/Y2-03/ambient/Y2-03-fx-ambient.png
+0b5e6a31608ca9374f9774992be4caaf8b2d27293c360966c33c38e89b328008  vfx/Y2-03/ambient/manifest.json
+caa8968b73ac8f5378bf11f50cf5e39e42e46d44a07e2be33034cb7199aaed63  vfx/Y2-03/rare/QA.md
+e28f32e31af8ab410cb563310a27991c19fc055a8fc5a6c7f58eadeceaf621aa  vfx/Y2-03/rare/Y2-03-fx-rare.png
+67b92f4374d09aa8aceca035e3656648eed5148fee3e2d6eccb163ac00c3db4f  vfx/Y2-03/rare/manifest.json
 03a7514391423bd8452dfc6ca9acd5230fafeba5ce6de5f16e86e6ed7ad9034a  vfx/Y2-03/spores/QA.md
 ad31c06a96330e90f697c2728aab786e2a36dac6edbb45a252fafa3f19f23cd3  vfx/Y2-03/spores/Y2-03-fx-spores.png
 4646381f3104a253818ea1cea1e8fe85d5bce1e5abedb64df2233592c1396512  vfx/Y2-03/spores/Y2-03-fx-spores.webp

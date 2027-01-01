@@ -1,0 +1,26 @@
+{
+  "themeId": "Y2-07",
+  "effect": "rare",
+  "label": "滑板雙軌",
+  "file": "Y2-07-fx-rare.png",
+  "width": 4096,
+  "height": 4096,
+  "columns": 8,
+  "rows": 8,
+  "frames": 64,
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "fps": 24,
+  "loop": false,
+  "frameOrder": "row-major-left-to-right",
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "recommendedBlend": "normal",
+  "alpha": true,
+  "peakFrameOneBased": 34,
+  "sha256": "89a51893969639c106f337436a80c752d8b03649abda720a62dfdfd52d55200a",
+  "use": "around card, keep center 169x239 clear",
+  "source": "../../../docs/Y2/effects.cjs"
+}

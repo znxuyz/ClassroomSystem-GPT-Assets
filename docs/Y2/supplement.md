@@ -20,3 +20,22 @@
 |Y2-10|[漸進](../../previews/Y2-10/audio/progressive.ogg)|[接點](../../previews/Y2-10/audio/loop-joint.ogg)|[SSR](../../previews/Y2-10/audio/mix-ssr.ogg)|[UR](../../previews/Y2-10/audio/mix-ur.ogg)|[波形](../../previews/Y2-10/audio/waveforms.png)|[數據](../../previews/Y2-10/audio/metrics.json)|
 |Y2-11|[漸進](../../previews/Y2-11/audio/progressive.ogg)|[接點](../../previews/Y2-11/audio/loop-joint.ogg)|[SSR](../../previews/Y2-11/audio/mix-ssr.ogg)|[UR](../../previews/Y2-11/audio/mix-ur.ogg)|[波形](../../previews/Y2-11/audio/waveforms.png)|[數據](../../previews/Y2-11/audio/metrics.json)|
 |Y2-12|[漸進](../../previews/Y2-12/audio/progressive.ogg)|[接點](../../previews/Y2-12/audio/loop-joint.ogg)|[SSR](../../previews/Y2-12/audio/mix-ssr.ogg)|[UR](../../previews/Y2-12/audio/mix-ur.ogg)|[波形](../../previews/Y2-12/audio/waveforms.png)|[數據](../../previews/Y2-12/audio/metrics.json)|
+
+## 第 98 批　高稀有與環境序列
+
+主爆發保留原路徑。高稀有 rare 在揭卡時單播，512 方格、8×8、24 fps，卡面中心 169×239 像素全透明。環境 ambient 在背景循環，128 方格、4×4、12 fps，使用同月核心的縮小圖案。兩者皆逐行播放。低動態設定建議省略兩層。各月僅取本月素材，生成方法見 [effects.cjs](effects.cjs)，在庫根以 Node.js 搭配 sharp、@napi-rs/canvas 和 ffmpeg 執行。預覽影片並列深淺底，CSV 內環境序列不適用卡面中心檢查。
+
+|月份|軌跡|高稀有|環境|圖集與參數|
+|---|---|---|---|---|
+|Y2-01|巢環裂殼|[單播](../../previews/Y2-01/rare.mp4)|[循環](../../previews/Y2-01/ambient.mp4)|[特效](../../vfx/Y2-01/)|
+|Y2-02|雙齒輪傳動|[單播](../../previews/Y2-02/rare.mp4)|[循環](../../previews/Y2-02/ambient.mp4)|[特效](../../vfx/Y2-02/)|
+|Y2-03|藤瓣繞生|[單播](../../previews/Y2-03/rare.mp4)|[循環](../../previews/Y2-03/ambient.mp4)|[特效](../../vfx/Y2-03/)|
+|Y2-04|雷雲折電|[單播](../../previews/Y2-04/rare.mp4)|[循環](../../previews/Y2-04/ambient.mp4)|[特效](../../vfx/Y2-04/)|
+|Y2-05|九稜折光|[單播](../../previews/Y2-05/rare.mp4)|[循環](../../previews/Y2-05/ambient.mp4)|[特效](../../vfx/Y2-05/)|
+|Y2-06|雙層鐘波|[單播](../../previews/Y2-06/rare.mp4)|[循環](../../previews/Y2-06/ambient.mp4)|[特效](../../vfx/Y2-06/)|
+|Y2-07|滑板雙軌|[單播](../../previews/Y2-07/rare.mp4)|[循環](../../previews/Y2-07/ambient.mp4)|[特效](../../vfx/Y2-07/)|
+|Y2-08|霓虹跑燈|[單播](../../previews/Y2-08/rare.mp4)|[循環](../../previews/Y2-08/ambient.mp4)|[特效](../../vfx/Y2-08/)|
+|Y2-09|石刻方環|[單播](../../previews/Y2-09/rare.mp4)|[循環](../../previews/Y2-09/ambient.mp4)|[特效](../../vfx/Y2-09/)|
+|Y2-10|南瓜糖旋|[單播](../../previews/Y2-10/rare.mp4)|[循環](../../previews/Y2-10/ambient.mp4)|[特效](../../vfx/Y2-10/)|
+|Y2-11|發條彈簧|[單播](../../previews/Y2-11/rare.mp4)|[循環](../../previews/Y2-11/ambient.mp4)|[特效](../../vfx/Y2-11/)|
+|Y2-12|極光波帷|[單播](../../previews/Y2-12/rare.mp4)|[循環](../../previews/Y2-12/ambient.mp4)|[特效](../../vfx/Y2-12/)|

@@ -1,0 +1,26 @@
+{
+  "themeId": "Y2-02",
+  "effect": "rare",
+  "label": "雙齒輪傳動",
+  "file": "Y2-02-fx-rare.png",
+  "width": 4096,
+  "height": 4096,
+  "columns": 8,
+  "rows": 8,
+  "frames": 64,
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "fps": 24,
+  "loop": false,
+  "frameOrder": "row-major-left-to-right",
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "recommendedBlend": "normal",
+  "alpha": true,
+  "peakFrameOneBased": 17,
+  "sha256": "2a4f19aa76ad6305877194704e631fa291c8f39af0a4288546a5af6905c1865a",
+  "use": "around card, keep center 169x239 clear",
+  "source": "../../../docs/Y2/effects.cjs"
+}

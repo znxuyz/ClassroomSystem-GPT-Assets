@@ -30,10 +30,25 @@ for i,row in enumerate(rows[1:],1):
             assert dims(f)==size,f
     assert any(dims(p)==(2048,2048) for p in (root/'core').glob('*.png'))
     assert list((root/'core').glob('*.json'))
-    manifest,=(Path('vfx')/y).glob('*/manifest.json')
-    m=json.loads(manifest.read_text())
-    assert dims(manifest.parent/m['file'])==(4096,4096) and m['frames']==64 and m['fps']==24 and not m['loop']
-    assert any((manifest.parent/'source').iterdir())
+    effects=set()
+    for manifest in (Path('vfx')/y).glob('*/manifest.json'):
+        m=json.loads(manifest.read_text())
+        atlas=manifest.parent/m['file']
+        ambient=m['effect']=='ambient'
+        category=m['effect'] if m['effect'] in ('rare','ambient') else 'burst'
+        assert category not in effects
+        effects.add(category)
+        size=512 if ambient else 4096
+        assert dims(atlas)==(size,size) and m['frames']==(16 if ambient else 64) and m['fps']==(12 if ambient else 24) and m['loop']==ambient
+        assert hashlib.sha256(atlas.read_bytes()).hexdigest()==m['sha256']
+        if category=='burst':assert any((manifest.parent/'source').iterdir())
+        else:assert (manifest.parent/m['source']).is_file()
+        f=Path('previews')/y/(('frames' if category=='burst' else category)+'.csv')
+        data=list(csv.reader(f.read_text().splitlines()))[1:]
+        assert len(data)==len({r[-1] for r in data})==m['frames'] and all(int(r[2])==0 for r in data),f
+        if not ambient:assert int(data[-1][1])==0
+        if category=='rare':assert all(int(r[3])==0 for r in data)
+    assert effects=={'burst','rare','ambient'}
     sound=Path('audio')/y
     assert any((sound/'source').iterdir())
     for d,num in [('bgm',3),('sfx',11)]:

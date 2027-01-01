@@ -1,0 +1,26 @@
+{
+  "themeId": "Y2-07",
+  "effect": "ambient",
+  "label": "滑板雙軌",
+  "file": "Y2-07-fx-ambient.png",
+  "width": 512,
+  "height": 512,
+  "columns": 4,
+  "rows": 4,
+  "frames": 16,
+  "frameWidth": 128,
+  "frameHeight": 128,
+  "fps": 12,
+  "loop": true,
+  "frameOrder": "row-major-left-to-right",
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "recommendedBlend": "normal",
+  "alpha": true,
+  "peakFrameOneBased": 10,
+  "sha256": "e9412170e12a0283d2b03929baa730d8d4de8bfec2864da39b365e8351adfbde",
+  "use": "background only, behind card",
+  "source": "../../../docs/Y2/effects.cjs"
+}

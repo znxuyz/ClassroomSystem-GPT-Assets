@@ -1,0 +1,26 @@
+{
+  "themeId": "Y2-05",
+  "effect": "ambient",
+  "label": "九稜折光",
+  "file": "Y2-05-fx-ambient.png",
+  "width": 512,
+  "height": 512,
+  "columns": 4,
+  "rows": 4,
+  "frames": 16,
+  "frameWidth": 128,
+  "frameHeight": 128,
+  "fps": 12,
+  "loop": true,
+  "frameOrder": "row-major-left-to-right",
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "recommendedBlend": "normal",
+  "alpha": true,
+  "peakFrameOneBased": 2,
+  "sha256": "70cedb9ad83b5e9c48d1998d85feedb9f48470b7e13357cd5868cab94d763938",
+  "use": "background only, behind card",
+  "source": "../../../docs/Y2/effects.cjs"
+}
