@@ -1,0 +1,23 @@
+{
+  "themeId": "Y2-11",
+  "effect": "toyburst",
+  "file": "Y2-11-fx-toyburst.png",
+  "width": 4096,
+  "height": 4096,
+  "columns": 8,
+  "rows": 8,
+  "frames": 64,
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "fps": 24,
+  "loop": false,
+  "frameOrder": "row-major-left-to-right",
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "recommendedBlend": "normal",
+  "alpha": true,
+  "peakFrameOneBased": 20,
+  "sha256": "c2024b9bebb75715f9813fa10ec60fac58bdffb1a507a423ff27a430d6369678"
+}
