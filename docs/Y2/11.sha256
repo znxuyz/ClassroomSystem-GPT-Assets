@@ -47,6 +47,10 @@ d7aea27ef06218ad390d1bf3142a4c2b15a4337a613c911ea436255afed8fe1c  cards/Y2-11/sc
 42c15b73524d89b175a097f08ebe0e304b0894b8b48baf80b93a90dcc391a842  cards/Y2-11/scene/source/train.png
 d94e35301ba70c0264ec6a9e76ca9a277110f8ddd5ab3d8a4be48481db29f484  cards/Y2-11/scene/source/traverse.cjs
 f009eeb462be80ce9f97a22b8c91f5e5ca3c6765dafa4ec0c7a766ce1f8f8bc5  cards/Y2-11/scene/source/window.png
+b0044d2ccad087775517f2cffc236a2c39a0da901514da2118e6c74cb3a53667  cards/Y2-11/title/Y2-11-title.png
+ae55aa757f93867dc9b5eb3eb9043a51325fd98714b8820e4ed749218bcb8267  cards/Y2-11/title/Y2-11-title.webp
+b2f9d80156fde23a59bfca12b574cc9e7df24ba08c15c9746b694f3ff1ab05cb  cards/Y2-11/title/source/export.sh
+ddc9b88faf6ea6a6288a205da05909f21c18b84ae301bac0fb4a3a08b5075748  cards/Y2-11/title/source/script.png
 26c2087eca08d1245f1ac13741adccda0f60539136c30334608c9dd5f5953a60  previews/Y2-11/blend.png
 3f953b5c42e8f75e2c62f2e14e5ed946d5e610d1e6c9e234012d377d4166b944  previews/Y2-11/burst.mp4
 62ca4dd360926e17e287f71c25f094ec6491d1b7b207022d8233a46e68cf366c  previews/Y2-11/check.txt
@@ -62,6 +66,7 @@ eb60a009bdefbbbe0320332d74a1f41c3d1cbc9f353d1f89d49c1d8bf7eda831  previews/Y2-11
 9baafb84d45bfe42922aa420e7f3b475e6ebf8b317180d796e9dfec307930eef  previews/Y2-11/sheet.png
 e97bc3ee0fe6057ed2b9395b343ee2ea19eabcd135c425ce94f948a1430950d2  previews/Y2-11/shift-1.png
 35d9ae6b78c16d31657770e0c29a04db023fb7e87a8d29c4b0738c9a9948da07  previews/Y2-11/shift1.png
+5aaab6c57555a73b1b2ee19b197ba9edd2f867ecd21db056d23672d4c5795669  previews/Y2-11/title.png
 9f5fee26b4fb76280c80e52665caf603ceda3b4c1e49896f83f1dcc79f17039b  previews/Y2-11/traverse.webp
 c8b42a47698718ab0dd216e27c240597d606c5fcb44ab89c0fa69366e105c3d0  previews/Y2-11/tray.png
 4eddb2c8c9b40381b11b2aea53255fb4cd944e32ef1bdad74e5bb64d139eb61c  previews/Y2-11/turn.png
