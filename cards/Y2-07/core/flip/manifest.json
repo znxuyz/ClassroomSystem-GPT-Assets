@@ -1,0 +1,721 @@
+{
+  "id": "Y2-07-flip",
+  "frameCount": 49,
+  "fps": 24,
+  "width": 2048,
+  "height": 2048,
+  "format": "RGBA8 PNG",
+  "colorSpace": "sRGB",
+  "alpha": "straight",
+  "takeoffFrame": 7,
+  "landingFrame": 43,
+  "atlas": {
+    "file": "Y2-07-flip-atlas.webp",
+    "width": 3584,
+    "height": 3584,
+    "columns": 7,
+    "rows": 7,
+    "cellWidth": 512,
+    "cellHeight": 512,
+    "order": "row-major, left-to-right then top-to-bottom",
+    "indexBase": 0,
+    "lossless": true,
+    "sha256": "4a865f28bcf2ba8b71d9781659f5e9b2c692348e44f1b52cd319b8b867433f14"
+  },
+  "frames": [
+    {
+      "frame": 1,
+      "file": "Y2-07-flip-0001.png",
+      "row": 0,
+      "column": 0,
+      "boundsInclusive": [
+        308,
+        1243,
+        1738,
+        1719
+      ],
+      "margin": 308,
+      "sha256": "9477042174a4df9be6ab5a1e053f6e979ed79e1f8936c80eb35acaa97e6d4fc7"
+    },
+    {
+      "frame": 2,
+      "file": "Y2-07-flip-0002.png",
+      "row": 0,
+      "column": 1,
+      "boundsInclusive": [
+        308,
+        1243,
+        1738,
+        1719
+      ],
+      "margin": 308,
+      "sha256": "e7abf9c8c1ee30ce375f1719ab76d7995572f2cad71886014e9de87d873fa590"
+    },
+    {
+      "frame": 3,
+      "file": "Y2-07-flip-0003.png",
+      "row": 0,
+      "column": 2,
+      "boundsInclusive": [
+        308,
+        1243,
+        1738,
+        1719
+      ],
+      "margin": 308,
+      "sha256": "b9fcb7f47f9fc4bce1af28e7005f65888acb201e02b4aae5383d0ccc6be0af2e"
+    },
+    {
+      "frame": 4,
+      "file": "Y2-07-flip-0004.png",
+      "row": 0,
+      "column": 3,
+      "boundsInclusive": [
+        308,
+        1243,
+        1738,
+        1719
+      ],
+      "margin": 308,
+      "sha256": "78aed86ceba1fc7ea47d2ab9eb8b5a2afad380053f4e43290c29689bcf738ee2"
+    },
+    {
+      "frame": 5,
+      "file": "Y2-07-flip-0005.png",
+      "row": 0,
+      "column": 4,
+      "boundsInclusive": [
+        308,
+        1243,
+        1738,
+        1720
+      ],
+      "margin": 308,
+      "sha256": "1cfc7ac37fd1dca3eb39aaa5774de03285e53aa97ef6103cc9c6a7a4125873cb"
+    },
+    {
+      "frame": 6,
+      "file": "Y2-07-flip-0006.png",
+      "row": 0,
+      "column": 5,
+      "boundsInclusive": [
+        308,
+        1243,
+        1738,
+        1720
+      ],
+      "margin": 308,
+      "sha256": "6b95350da057ac6367bc7753230ab81d6be736c4b47d517a741c312f93ee9138"
+    },
+    {
+      "frame": 7,
+      "file": "Y2-07-flip-0007.png",
+      "row": 0,
+      "column": 6,
+      "boundsInclusive": [
+        308,
+        1243,
+        1738,
+        1719
+      ],
+      "margin": 308,
+      "sha256": "a79c8370280f1b9da89acf38624eca4a8d4f5b8c95694dd3850c9d11896bc9cd"
+    },
+    {
+      "frame": 8,
+      "file": "Y2-07-flip-0008.png",
+      "row": 1,
+      "column": 0,
+      "boundsInclusive": [
+        303,
+        1125,
+        1733,
+        1627
+      ],
+      "margin": 303,
+      "sha256": "0cf9794b2a820bbba02727adeb01ab4ba781d2307bb4fc7965c1a437cfdfb232"
+    },
+    {
+      "frame": 9,
+      "file": "Y2-07-flip-0009.png",
+      "row": 1,
+      "column": 1,
+      "boundsInclusive": [
+        299,
+        1013,
+        1727,
+        1535
+      ],
+      "margin": 299,
+      "sha256": "eddde9393710909fc605af1763303c0a2b9b550a46e9358854a48837811a70b9"
+    },
+    {
+      "frame": 10,
+      "file": "Y2-07-flip-0010.png",
+      "row": 1,
+      "column": 2,
+      "boundsInclusive": [
+        296,
+        908,
+        1721,
+        1442
+      ],
+      "margin": 296,
+      "sha256": "61167eabca2b8ae82ce120e7ea529a8f3aa473519c39a2990212b7ec5fc480b9"
+    },
+    {
+      "frame": 11,
+      "file": "Y2-07-flip-0011.png",
+      "row": 1,
+      "column": 3,
+      "boundsInclusive": [
+        293,
+        813,
+        1715,
+        1350
+      ],
+      "margin": 293,
+      "sha256": "e978e82683fc7ee65acecfd1d5977f60b2ac1e29be9cf0cc96852a42d71ea480"
+    },
+    {
+      "frame": 12,
+      "file": "Y2-07-flip-0012.png",
+      "row": 1,
+      "column": 4,
+      "boundsInclusive": [
+        290,
+        728,
+        1709,
+        1258
+      ],
+      "margin": 290,
+      "sha256": "a92a0718c90e620520cc50013d64cd353cac8eec3c06cdcb2512d315d7cdd377"
+    },
+    {
+      "frame": 13,
+      "file": "Y2-07-flip-0013.png",
+      "row": 1,
+      "column": 5,
+      "boundsInclusive": [
+        288,
+        653,
+        1704,
+        1175
+      ],
+      "margin": 288,
+      "sha256": "ead7119a6e4cdb2a2c4daa48ee9e4b9e96e482b40a7fbab35cd9e1ded28b6d63"
+    },
+    {
+      "frame": 14,
+      "file": "Y2-07-flip-0014.png",
+      "row": 1,
+      "column": 6,
+      "boundsInclusive": [
+        287,
+        587,
+        1701,
+        1109
+      ],
+      "margin": 287,
+      "sha256": "b9f86e37eddc060729d57d577b8c11da96e99956a375650a8b755cd7164e8b30"
+    },
+    {
+      "frame": 15,
+      "file": "Y2-07-flip-0015.png",
+      "row": 2,
+      "column": 0,
+      "boundsInclusive": [
+        286,
+        519,
+        1698,
+        1047
+      ],
+      "margin": 286,
+      "sha256": "78d007101c3f37b3b512ec1f3a7359d4c8343d0aeac0dc19939c6f54b92dd86e"
+    },
+    {
+      "frame": 16,
+      "file": "Y2-07-flip-0016.png",
+      "row": 2,
+      "column": 1,
+      "boundsInclusive": [
+        285,
+        451,
+        1697,
+        987
+      ],
+      "margin": 285,
+      "sha256": "7ecca94cf0e8d13c980acfcbeee77618da7e98c101f830b4f8ddd151f83438c2"
+    },
+    {
+      "frame": 17,
+      "file": "Y2-07-flip-0017.png",
+      "row": 2,
+      "column": 2,
+      "boundsInclusive": [
+        286,
+        395,
+        1698,
+        930
+      ],
+      "margin": 286,
+      "sha256": "8dec87b38bcfcbf865919146322cad66906048da8db282d7c1f97ccc2fd791e8"
+    },
+    {
+      "frame": 18,
+      "file": "Y2-07-flip-0018.png",
+      "row": 2,
+      "column": 3,
+      "boundsInclusive": [
+        287,
+        351,
+        1701,
+        876
+      ],
+      "margin": 287,
+      "sha256": "a461f3f338a863602e9932622b87aa7c42551b1d159a24e81f02721a660d189e"
+    },
+    {
+      "frame": 19,
+      "file": "Y2-07-flip-0019.png",
+      "row": 2,
+      "column": 4,
+      "boundsInclusive": [
+        288,
+        320,
+        1704,
+        825
+      ],
+      "margin": 288,
+      "sha256": "a1a72231274dd71e63077383a61da1feba0383afa2f924328ebe7ef240d3d830"
+    },
+    {
+      "frame": 20,
+      "file": "Y2-07-flip-0020.png",
+      "row": 2,
+      "column": 5,
+      "boundsInclusive": [
+        290,
+        301,
+        1709,
+        781
+      ],
+      "margin": 290,
+      "sha256": "b9b3a2fe5bdaecfeb21fe313240d26d380229c693f9c9fbe640535a8e4a74762"
+    },
+    {
+      "frame": 21,
+      "file": "Y2-07-flip-0021.png",
+      "row": 2,
+      "column": 6,
+      "boundsInclusive": [
+        293,
+        293,
+        1715,
+        745
+      ],
+      "margin": 293,
+      "sha256": "ac034857466c2dc475bc640b933f2ad1be4677613fd00d45cfa05894ca7c9b07"
+    },
+    {
+      "frame": 22,
+      "file": "Y2-07-flip-0022.png",
+      "row": 3,
+      "column": 0,
+      "boundsInclusive": [
+        296,
+        296,
+        1721,
+        718
+      ],
+      "margin": 296,
+      "sha256": "4215117caa657c842287f0c7977fc2782b1a4bcf1aad482dd2014b48e1441594"
+    },
+    {
+      "frame": 23,
+      "file": "Y2-07-flip-0023.png",
+      "row": 3,
+      "column": 1,
+      "boundsInclusive": [
+        299,
+        285,
+        1727,
+        702
+      ],
+      "margin": 285,
+      "sha256": "b32154ebdad2a55b13109e3a2f43f5b561f165bbf5dc87001acc47b69adbd134"
+    },
+    {
+      "frame": 24,
+      "file": "Y2-07-flip-0024.png",
+      "row": 3,
+      "column": 2,
+      "boundsInclusive": [
+        304,
+        250,
+        1733,
+        698
+      ],
+      "margin": 250,
+      "sha256": "55251821d4dd77b59ae0193c0db673ef5b783b492010cef7a36225b2d59c2378"
+    },
+    {
+      "frame": 25,
+      "file": "Y2-07-flip-0025.png",
+      "row": 3,
+      "column": 3,
+      "boundsInclusive": [
+        309,
+        226,
+        1738,
+        703
+      ],
+      "margin": 226,
+      "sha256": "860d15f8682a943a80f185d31f1e37f9f63fa6dc99aaaf7ef116df092a6cf13b"
+    },
+    {
+      "frame": 26,
+      "file": "Y2-07-flip-0026.png",
+      "row": 3,
+      "column": 4,
+      "boundsInclusive": [
+        314,
+        214,
+        1743,
+        716
+      ],
+      "margin": 214,
+      "sha256": "f76ff6c0a2d8d045a36c9989bd6d694b29eefdd906c794e445e41b57fcefbdcb"
+    },
+    {
+      "frame": 27,
+      "file": "Y2-07-flip-0027.png",
+      "row": 3,
+      "column": 5,
+      "boundsInclusive": [
+        320,
+        213,
+        1748,
+        735
+      ],
+      "margin": 213,
+      "sha256": "45532239c4c9491e7393cbbdb58c55bd2266e516cd85ea7cb0962edf1a323b7a"
+    },
+    {
+      "frame": 28,
+      "file": "Y2-07-flip-0028.png",
+      "row": 3,
+      "column": 6,
+      "boundsInclusive": [
+        326,
+        225,
+        1752,
+        759
+      ],
+      "margin": 225,
+      "sha256": "e71887afb2cd6d7d6b1380748939b11ef33f3113fced5595142574191ba261ac"
+    },
+    {
+      "frame": 29,
+      "file": "Y2-07-flip-0029.png",
+      "row": 4,
+      "column": 0,
+      "boundsInclusive": [
+        332,
+        249,
+        1755,
+        786
+      ],
+      "margin": 249,
+      "sha256": "69d2b51d59119940389d22eee537337f32d894fcb9599990ce6800fff5bb5c24"
+    },
+    {
+      "frame": 30,
+      "file": "Y2-07-flip-0030.png",
+      "row": 4,
+      "column": 1,
+      "boundsInclusive": [
+        338,
+        285,
+        1757,
+        816
+      ],
+      "margin": 285,
+      "sha256": "7ffdc1415e858faf66f4c76079f15477e0d6f3b5257dfeb90345712107466f67"
+    },
+    {
+      "frame": 31,
+      "file": "Y2-07-flip-0031.png",
+      "row": 4,
+      "column": 2,
+      "boundsInclusive": [
+        343,
+        325,
+        1759,
+        847
+      ],
+      "margin": 288,
+      "sha256": "08ec325f9a58c126de7b0e55c9590541d73909a5fe69f3a7d9068a2d346691b0"
+    },
+    {
+      "frame": 32,
+      "file": "Y2-07-flip-0032.png",
+      "row": 4,
+      "column": 3,
+      "boundsInclusive": [
+        347,
+        360,
+        1760,
+        883
+      ],
+      "margin": 287,
+      "sha256": "943d6bcfcfedcae6f25e4e3e015a35acceb0cb22d2c93395dfafc8e1f1d1dff4"
+    },
+    {
+      "frame": 33,
+      "file": "Y2-07-flip-0033.png",
+      "row": 4,
+      "column": 4,
+      "boundsInclusive": [
+        349,
+        403,
+        1761,
+        932
+      ],
+      "margin": 286,
+      "sha256": "2138734991645601225e543a6b081cd615153a06316169ea316e32aee9e1f68b"
+    },
+    {
+      "frame": 34,
+      "file": "Y2-07-flip-0034.png",
+      "row": 4,
+      "column": 5,
+      "boundsInclusive": [
+        350,
+        457,
+        1762,
+        994
+      ],
+      "margin": 285,
+      "sha256": "9d44fb5df99a9475dccfdd8c963e2d6619212dba00d48c42e69de1035934d2d6"
+    },
+    {
+      "frame": 35,
+      "file": "Y2-07-flip-0035.png",
+      "row": 4,
+      "column": 6,
+      "boundsInclusive": [
+        349,
+        521,
+        1761,
+        1056
+      ],
+      "margin": 286,
+      "sha256": "798a723508459d2c6294efe700c6b5de4477beea036b48ae8f45334edfa0dcdb"
+    },
+    {
+      "frame": 36,
+      "file": "Y2-07-flip-0036.png",
+      "row": 5,
+      "column": 0,
+      "boundsInclusive": [
+        346,
+        594,
+        1760,
+        1118
+      ],
+      "margin": 287,
+      "sha256": "8ecf20d3e4a2d74f229841690ef720f42a611953e0a9285477751a6b79228edc"
+    },
+    {
+      "frame": 37,
+      "file": "Y2-07-flip-0037.png",
+      "row": 5,
+      "column": 1,
+      "boundsInclusive": [
+        343,
+        675,
+        1759,
+        1180
+      ],
+      "margin": 288,
+      "sha256": "95f8fd07e558697f6f54636ccde7a02a9017394649a5af2d0e5cd42224a68a7a"
+    },
+    {
+      "frame": 38,
+      "file": "Y2-07-flip-0038.png",
+      "row": 5,
+      "column": 2,
+      "boundsInclusive": [
+        338,
+        763,
+        1757,
+        1243
+      ],
+      "margin": 290,
+      "sha256": "6832e7ed5f75037ed9fd1340417a33c732cc5218e11b7d3e143de12c34e54480"
+    },
+    {
+      "frame": 39,
+      "file": "Y2-07-flip-0039.png",
+      "row": 5,
+      "column": 3,
+      "boundsInclusive": [
+        332,
+        854,
+        1754,
+        1306
+      ],
+      "margin": 293,
+      "sha256": "5f7e0e8bf73a4e4e544138728d802ec1915094372fe80784d0c2d3fc36a0fef5"
+    },
+    {
+      "frame": 40,
+      "file": "Y2-07-flip-0040.png",
+      "row": 5,
+      "column": 4,
+      "boundsInclusive": [
+        326,
+        949,
+        1751,
+        1371
+      ],
+      "margin": 296,
+      "sha256": "9b6ac763e091bb1536f1b2e0de2039559c6298043c3ef819d19e052cb9adb844"
+    },
+    {
+      "frame": 41,
+      "file": "Y2-07-flip-0041.png",
+      "row": 5,
+      "column": 5,
+      "boundsInclusive": [
+        320,
+        1045,
+        1747,
+        1463
+      ],
+      "margin": 300,
+      "sha256": "2aaca8565fd55e1d722d5cbf9add61807dd4f2a9a2a6239840a7d70056abdefe"
+    },
+    {
+      "frame": 42,
+      "file": "Y2-07-flip-0042.png",
+      "row": 5,
+      "column": 6,
+      "boundsInclusive": [
+        314,
+        1143,
+        1743,
+        1590
+      ],
+      "margin": 304,
+      "sha256": "25e8bc09e65fe307dacc33ae06b4cd197add1f9e333927a83218a85f54f82e16"
+    },
+    {
+      "frame": 43,
+      "file": "Y2-07-flip-0043.png",
+      "row": 6,
+      "column": 0,
+      "boundsInclusive": [
+        308,
+        1243,
+        1738,
+        1719
+      ],
+      "margin": 308,
+      "sha256": "dc4538a24aa755a1887089cb78e21632c6df5475a14cff889bf851686b87a90a"
+    },
+    {
+      "frame": 44,
+      "file": "Y2-07-flip-0044.png",
+      "row": 6,
+      "column": 1,
+      "boundsInclusive": [
+        308,
+        1243,
+        1738,
+        1719
+      ],
+      "margin": 308,
+      "sha256": "98a407049f43df450c6a1a8f2e7e648d42fd9c849eeca3edf5d608193b3794e4"
+    },
+    {
+      "frame": 45,
+      "file": "Y2-07-flip-0045.png",
+      "row": 6,
+      "column": 2,
+      "boundsInclusive": [
+        308,
+        1243,
+        1738,
+        1720
+      ],
+      "margin": 308,
+      "sha256": "494e186d55bf02684292b35c9de53e33f56e4e672a2839a69a44a8e735c77e99"
+    },
+    {
+      "frame": 46,
+      "file": "Y2-07-flip-0046.png",
+      "row": 6,
+      "column": 3,
+      "boundsInclusive": [
+        308,
+        1243,
+        1738,
+        1720
+      ],
+      "margin": 308,
+      "sha256": "4ee1c651e53e11d640d7d6d6e9a0fd59b0fff61c022c7d1938b48c062837c153"
+    },
+    {
+      "frame": 47,
+      "file": "Y2-07-flip-0047.png",
+      "row": 6,
+      "column": 4,
+      "boundsInclusive": [
+        308,
+        1243,
+        1738,
+        1719
+      ],
+      "margin": 308,
+      "sha256": "ed4f6d7222ebd6cc9457eb73538461fe5407ab4220e61752f873cea0a883745a"
+    },
+    {
+      "frame": 48,
+      "file": "Y2-07-flip-0048.png",
+      "row": 6,
+      "column": 5,
+      "boundsInclusive": [
+        308,
+        1243,
+        1738,
+        1719
+      ],
+      "margin": 308,
+      "sha256": "992b72e50176520f6d73194e6e82d739d383c53d1bef69c58302d1b2a560fccc"
+    },
+    {
+      "frame": 49,
+      "file": "Y2-07-flip-0049.png",
+      "row": 6,
+      "column": 6,
+      "boundsInclusive": [
+        308,
+        1243,
+        1738,
+        1719
+      ],
+      "margin": 308,
+      "sha256": "0129587ef508243e9fe72f3c176147be0e8c2f000de589793aca3441155b2391"
+    }
+  ],
+  "preview": {
+    "file": "../../../../previews/Y2-07/flip.mp4",
+    "sha256": "0f40be7253ee0ad507b1e14eceacf0098818e06ae7066a1c39673e9a76b2286a"
+  },
+  "qa": {
+    "file": "QA.md",
+    "sha256": "8c25164e5f527c4086ddefa58f3e35e5e30613361976e41e127918a671eefbcc"
+  }
+}
