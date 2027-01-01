@@ -1,3 +1,11 @@
+4e7887ace8374e0d0023944f2b266aeef8f0f2d0a730ea46b6e64af4fc37f956  cards/Y2-12/pack/Y2-12-pack-body.png
+d8a5d068f96d81d574a1bde5ae8756f7b61b1e9d6a362aa10fe7e89e58d22f8a  cards/Y2-12/pack/Y2-12-pack-body.webp
+76485e8a565b89fad7ecd4db4055a5378530a0794b9f0f1b2d306abbfef69076  cards/Y2-12/pack/Y2-12-pack-top.png
+147a1c1167077c5d56223013c2b9fd05e93f3b5f05a7897fe8829c63be826012  cards/Y2-12/pack/Y2-12-pack-top.webp
+bcdb9669c17a3a5ceb064012fb7cb6623634840cc766ec4861f38114ae73ce8e  cards/Y2-12/pack/Y2-12-pack.png
+865c1536d3c0933bf9688e1d407ad54422ac43616d0bff827befd5f541bb584a  cards/Y2-12/pack/Y2-12-pack.webp
+fee367b9a8747ef4d4711cc8801f28f59bf8ab653d422302bbc39eb314876bf9  cards/Y2-12/pack/source/export.cjs
+da13c4e07ed7ecf3a05464b78b88e65480a4b129fb70656c1d474dfeec32a5c4  cards/Y2-12/pack/source/foil.png
 58bbcf30955ce768b9add92fa3033f3791d563bb850f79fd1a51af8f6b37b525  cards/Y2-12/scene/Y2-12-aurora.png
 a0ffe8047ab46cdadefecabe3b1f27e1632576e0f47e8b6fd8e4c9e89ffa2bc2  cards/Y2-12/scene/Y2-12-far.png
 bb946d9fe079e143ff521fae02d82596d8e77b75bfacdf6901319b081aa5644e  cards/Y2-12/scene/Y2-12-far.webp
@@ -28,6 +36,7 @@ f7602f53b4c023e01a34f9891718a5baeccd2f58e6a06ca39e852080078adda7  cards/Y2-12/sc
 b053231b264a964ba39336e535fcffc17314aa361fef703043a7cdc576ef38db  previews/Y2-12/gate.png
 f78a812b0a4ba0194ecc827d13c2183cc3801a98770f7a0fe132cde279746a6d  previews/Y2-12/key.webp
 5b85c7432e7908274e57bfeedd93007dccbc35d87ca61e9a13a6e97a4fe50058  previews/Y2-12/layers.png
+af539c0dea25150708e9c6c0bb0cc9671c960cfdab2e7886bc0235ed0d17420a  previews/Y2-12/pack.png
 aea67d708fdaa4384d5c98a09fd63217009b1ab548eb814270f75a10f5b2ab5c  previews/Y2-12/parallax.html
 676401790cf4f5105547912e4b1bca12f94fd1b7b8e374681dbd02f5932f8075  previews/Y2-12/path.png
 f29486df81f7a04ea14346c87e707334fd15e138b18ccf8fc20e4933ed5bac47  previews/Y2-12/scene.webp
