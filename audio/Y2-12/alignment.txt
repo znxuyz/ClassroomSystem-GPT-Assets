@@ -1,0 +1,12 @@
+mix deviation in 16-bit steps 1.0
+Y2-12-sfx-burst.wav onset_ms 0.188
+Y2-12-sfx-form.wav onset_ms 0.208
+Y2-12-sfx-gather.wav onset_ms 0.354
+Y2-12-sfx-open.wav onset_ms 0.208
+Y2-12-sfx-rank1.wav onset_ms 0.167
+Y2-12-sfx-rank2.wav onset_ms 0.188
+Y2-12-sfx-rank3.wav onset_ms 0.188
+Y2-12-sfx-rank4.wav onset_ms 0.229
+Y2-12-sfx-rank5.wav onset_ms 0.208
+Y2-12-sfx-reveal-ssr.wav onset_ms 0.229
+Y2-12-sfx-reveal-ur.wav onset_ms 0.25
