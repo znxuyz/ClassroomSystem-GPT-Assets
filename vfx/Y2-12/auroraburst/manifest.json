@@ -1,0 +1,23 @@
+{
+  "themeId": "Y2-12",
+  "effect": "auroraburst",
+  "file": "Y2-12-fx-auroraburst.png",
+  "width": 4096,
+  "height": 4096,
+  "columns": 8,
+  "rows": 8,
+  "frames": 64,
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "fps": 24,
+  "loop": false,
+  "frameOrder": "row-major-left-to-right",
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "recommendedBlend": "normal",
+  "alpha": true,
+  "peakFrameOneBased": 21,
+  "sha256": "09c5aeea4d13a4b340a3269c6227a544e486b406fae192dff9560eeb611f037f"
+}
