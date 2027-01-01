@@ -2,7 +2,35 @@
 
 [製作與驗收進度](progress.csv)
 
-Y2-01 蛋蛋孵化所正在製作。正式整合及實機驗收由 Claude 接手。
+十二個主題的六類必要素材與穿越特寫已交付。狀態為「格式通過·待實機」。音訊數值驗收通過，聽感待試聽。
+
+## 全年交付入口
+
+|主題與 QA|四層與特寫|卡包|核心|主爆發|音訊|標題|預覽|
+|---|---|---|---|---|---|---|---|
+|[Y2-01 蛋蛋孵化所](Y2-01-QA.md)|[場景](../../cards/Y2-01/scene/) · [疊圖](../../previews/Y2-01/scene.webp) · [穿越](../../cards/Y2-01/scene/Y2-01-traverse.webp)|[拆片](../../cards/Y2-01/pack/)|[組裝](../../cards/Y2-01/core/)|[序列](../../vfx/Y2-01/hatchburst/) · [影片](../../previews/Y2-01/burst.mp4)|[來源](../../audio/Y2-01/) · [合奏](../../audio/Y2-01/bgm/listen-reveal.ogg) · [音效](../../audio/Y2-01/sfx/listen-all.ogg)|[字稿](../../cards/Y2-01/title/)|[全部](../../previews/Y2-01/)|
+|[Y2-02 怪奇混搭獸](Y2-02-QA.md)|[場景](../../cards/Y2-02/scene/) · [疊圖](../../previews/Y2-02/scene.webp) · [穿越](../../cards/Y2-02/scene/Y2-02-traverse.webp)|[拆片](../../cards/Y2-02/pack/)|[組裝](../../cards/Y2-02/core/)|[序列](../../vfx/Y2-02/mixburst/) · [影片](../../previews/Y2-02/burst.mp4)|[來源](../../audio/Y2-02/) · [合奏](../../audio/Y2-02/bgm/listen-reveal.ogg) · [音效](../../audio/Y2-02/sfx/listen-all.ogg)|[字稿](../../cards/Y2-02/title/)|[全部](../../previews/Y2-02/)|
+|[Y2-03 變異花園](Y2-03-QA.md)|[場景](../../cards/Y2-03/scene/) · [疊圖](../../previews/Y2-03/scene.webp) · [穿越](../../cards/Y2-03/scene/Y2-03-traverse.webp)|[拆片](../../cards/Y2-03/pack/)|[組裝](../../cards/Y2-03/core/)|[序列](../../vfx/Y2-03/spores/) · [影片](../../previews/Y2-03/burst.mp4)|[來源](../../audio/Y2-03/) · [合奏](../../audio/Y2-03/bgm/listen-reveal.ogg) · [音效](../../audio/Y2-03/sfx/listen-all.ogg)|[字稿](../../cards/Y2-03/title/)|[全部](../../previews/Y2-03/)|
+|[Y2-04 雷雨天氣精靈](Y2-04-QA.md)|[場景](../../cards/Y2-04/scene/) · [疊圖](../../previews/Y2-04/scene.webp) · [穿越](../../cards/Y2-04/scene/Y2-04-traverse.webp)|[拆片](../../cards/Y2-04/pack/)|[組裝](../../cards/Y2-04/core/)|[序列](../../vfx/Y2-04/thunderburst/) · [影片](../../previews/Y2-04/burst.mp4)|[來源](../../audio/Y2-04/) · [合奏](../../audio/Y2-04/bgm/listen-reveal.ogg) · [音效](../../audio/Y2-04/sfx/listen-all.ogg)|[字稿](../../cards/Y2-04/title/)|[全部](../../previews/Y2-04/)|
+|[Y2-05 寶石巨獸](Y2-05-QA.md)|[場景](../../cards/Y2-05/scene/) · [疊圖](../../previews/Y2-05/scene.webp) · [穿越](../../cards/Y2-05/scene/Y2-05-traverse.webp)|[拆片](../../cards/Y2-05/pack/)|[組裝](../../cards/Y2-05/core/)|[序列](../../vfx/Y2-05/crystalburst/) · [影片](../../previews/Y2-05/burst.mp4)|[來源](../../audio/Y2-05/) · [合奏](../../audio/Y2-05/bgm/listen-reveal.ogg) · [音效](../../audio/Y2-05/sfx/listen-all.ogg)|[字稿](../../cards/Y2-05/title/)|[全部](../../previews/Y2-05/)|
+|[Y2-06 功夫動物](Y2-06-QA.md)|[場景](../../cards/Y2-06/scene/) · [疊圖](../../previews/Y2-06/scene.webp) · [穿越](../../cards/Y2-06/scene/Y2-06-traverse.webp)|[拆片](../../cards/Y2-06/pack/)|[組裝](../../cards/Y2-06/core/)|[序列](../../vfx/Y2-06/qiburst/) · [影片](../../previews/Y2-06/burst.mp4)|[來源](../../audio/Y2-06/) · [合奏](../../audio/Y2-06/bgm/listen-reveal.ogg) · [音效](../../audio/Y2-06/sfx/listen-all.ogg)|[字稿](../../cards/Y2-06/title/)|[全部](../../previews/Y2-06/)|
+|[Y2-07 極限運動](Y2-07-QA.md)|[場景](../../cards/Y2-07/scene/) · [疊圖](../../previews/Y2-07/scene.webp) · [穿越](../../cards/Y2-07/scene/Y2-07-traverse.webp)|[拆片](../../cards/Y2-07/pack/)|[組裝](../../cards/Y2-07/core/)|[序列](../../vfx/Y2-07/graffitiburst/) · [影片](../../previews/Y2-07/burst.mp4)|[來源](../../audio/Y2-07/) · [合奏](../../audio/Y2-07/bgm/listen-reveal.ogg) · [音效](../../audio/Y2-07/sfx/listen-all.ogg)|[字稿](../../cards/Y2-07/title/)|[全部](../../previews/Y2-07/)|
+|[Y2-08 霓虹夜市](Y2-08-QA.md)|[場景](../../cards/Y2-08/scene/) · [疊圖](../../previews/Y2-08/scene.webp) · [穿越](../../cards/Y2-08/scene/Y2-08-traverse.webp)|[拆片](../../cards/Y2-08/pack/)|[組裝](../../cards/Y2-08/core/)|[序列](../../vfx/Y2-08/neonsteam/) · [影片](../../previews/Y2-08/burst.mp4)|[來源](../../audio/Y2-08/) · [合奏](../../audio/Y2-08/bgm/listen-reveal.ogg) · [音效](../../audio/Y2-08/sfx/listen-all.ogg)|[字稿](../../cards/Y2-08/title/)|[全部](../../previews/Y2-08/)|
+|[Y2-09 古代遺跡守衛](Y2-09-QA.md)|[場景](../../cards/Y2-09/scene/) · [疊圖](../../previews/Y2-09/scene.webp) · [穿越](../../cards/Y2-09/scene/Y2-09-traverse.webp)|[拆片](../../cards/Y2-09/pack/)|[組裝](../../cards/Y2-09/core/)|[序列](../../vfx/Y2-09/runestoneburst/) · [影片](../../previews/Y2-09/burst.mp4)|[來源](../../audio/Y2-09/) · [合奏](../../audio/Y2-09/bgm/listen-reveal.ogg) · [音效](../../audio/Y2-09/sfx/listen-all.ogg)|[字稿](../../cards/Y2-09/title/)|[全部](../../previews/Y2-09/)|
+|[Y2-10 南瓜怪物派對](Y2-10-QA.md)|[場景](../../cards/Y2-10/scene/) · [疊圖](../../previews/Y2-10/scene.webp) · [穿越](../../cards/Y2-10/scene/Y2-10-traverse.webp)|[拆片](../../cards/Y2-10/pack/)|[組裝](../../cards/Y2-10/core/)|[序列](../../vfx/Y2-10/pumpkinparty/) · [影片](../../previews/Y2-10/burst.mp4)|[來源](../../audio/Y2-10/) · [合奏](../../audio/Y2-10/bgm/listen-reveal.ogg) · [音效](../../audio/Y2-10/sfx/listen-all.ogg)|[字稿](../../cards/Y2-10/title/)|[全部](../../previews/Y2-10/)|
+|[Y2-11 玩具箱大冒險](Y2-11-QA.md)|[場景](../../cards/Y2-11/scene/) · [疊圖](../../previews/Y2-11/scene.webp) · [穿越](../../cards/Y2-11/scene/Y2-11-traverse.webp)|[拆片](../../cards/Y2-11/pack/)|[組裝](../../cards/Y2-11/core/)|[序列](../../vfx/Y2-11/toyburst/) · [影片](../../previews/Y2-11/burst.mp4)|[來源](../../audio/Y2-11/) · [合奏](../../audio/Y2-11/bgm/listen-reveal.ogg) · [音效](../../audio/Y2-11/sfx/listen-all.ogg)|[字稿](../../cards/Y2-11/title/)|[全部](../../previews/Y2-11/)|
+|[Y2-12 極光雪原](Y2-12-QA.md)|[場景](../../cards/Y2-12/scene/) · [疊圖](../../previews/Y2-12/scene.webp) · [穿越](../../cards/Y2-12/scene/Y2-12-traverse.webp)|[拆片](../../cards/Y2-12/pack/)|[組裝](../../cards/Y2-12/core/)|[序列](../../vfx/Y2-12/auroraburst/) · [影片](../../previews/Y2-12/burst.mp4)|[來源](../../audio/Y2-12/) · [合奏](../../audio/Y2-12/bgm/listen-reveal.ogg) · [音效](../../audio/Y2-12/sfx/listen-all.ogg)|[字稿](../../cards/Y2-12/title/)|[全部](../../previews/Y2-12/)|
+
+## 使用與驗收
+
+各項 source 目錄收錄可取得的原始輸出與製作程式。繪圖使用原創生成圖及程式繪製、分層與合成，部分模型由 Blender 建立。生成圖保留原始輸出，無生成服務內部工程檔。配樂與音效以程式作曲、合成及編碼。PNG、WAV 作為母檔，WebP、OGG 供壓縮測試。listen 檔僅供試聽，播放時以 base、energy、reveal 同步疊加。
+
+在素材庫根目錄執行 `python3 docs/Y2/audit.py` 可核對 24 份 SHA-256 清單、必要檔案、尺寸、特效參數、WAV 與索引。預覽資料夾含視差 HTML，請由本地 HTTP 伺服器開啟。各月構圖候選供追溯，請採用 scene 內 full 或四層。
+
+選配進階特效待卡面或色彩測試，保留視差未另製背景影片，分鏡影片待運鏡校準。Claude 接手時請測單抽、十連、各畫質及裝置效能，核對主體遮擋、鏡頭、音訊循環與聲畫落點。尚未修改正式遊戲或執行實機驗收。
+
+## 批次歷史
+
 [01 蛋蛋孵化所](Y2-01-QA.md) · [預覽](../../previews/Y2-01/key-v1.webp)
 
 [場景](../../cards/Y2-01/scene/) · [疊圖](../../previews/Y2-01/scene.webp) · [視差](../../previews/Y2-01/parallax.html)
@@ -244,3 +272,14 @@ Y2-01 蛋蛋孵化所正在製作。正式整合及實機驗收由 Claude 接手
 第94批 [霜晶成形與可變形極光帶](Y2-12-QA.md)
 第95批 [冰霧折射與極光爆發](Y2-12-QA.md)
 第96批 [極光雪原標題與月檢](Y2-12-QA.md)
+
+|批次|提交|
+|---|---|
+| Y2-12 第89批 極光雪原構圖 | [c0a3de9](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/c0a3de93564122a0a0b3b5ec49c43185def5dadc) |
+| Y2-12 第90批 冰湖與極光眼四層 | [9556c8c](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/9556c8cfd9b8e3bde9f98b5049983c03d1601c6b) |
+| Y2-12 第91批 仰望極光中心 | [672a041](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/672a0410d439773e38408fcadcba066c845c4fdb) |
+| Y2-12 第92批 雪原夜曲與冰鈴音效 | [e0c2ff6](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/e0c2ff6fdee53b3478538d51a23363b34d8c47c7) |
+| Y2-12 第93批 虹彩霧冰箔卡包 | [8caeef5](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/8caeef5233ec85c773df3955aa87927dc7b41903) |
+| Y2-12 第94批 霜晶成形與可變形極光帶 | [00b7b39](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/00b7b396fd5189a2d17a01be29eb25f0cd43af02) |
+| Y2-12 第95批 冰霧折射與極光爆發 | [39c544a](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/39c544afe45f814c96ec1e51b37c879316f2d60c) |
+| Y2-12 第96批 極光雪原標題與月檢 | [660bd6a](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/660bd6a1a532a9c772ef6e04382a34afa783b586) |
