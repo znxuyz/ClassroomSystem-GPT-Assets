@@ -223,3 +223,17 @@ Y2-01 蛋蛋孵化所正在製作。正式整合及實機驗收由 Claude 接手
 第86批 [發條積木火車](Y2-11-QA.md)
 第87批 [發條釋放與積木紙花](Y2-11-QA.md)
 第88批 [玩具箱大冒險標題與月檢](Y2-11-QA.md)
+
+|批次|提交|
+|---|---|
+| Y2-11 第81批 玩具盒行進曲與十一音效 | [58b7630](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/58b76303254382402946e9f1118f4b32848f8fd3) |
+| Y2-11 第82批 玩具箱大冒險構圖 | [33efeec](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/33efeec9c5438b87ebe7fabcb86c4ae234f14f64) |
+| Y2-11 第83批 夜窗玩具城四層 | [4bac0b8](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/4bac0b8aef9be89353f8d569f1365b6645b3192e) |
+| Y2-11 第84批 黃銅鉸鏈與開蓋特寫 | [807db0e](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/807db0e5fd7089ca47d0b6276db25e31037daf52) |
+| Y2-11 第85批 積木木框藍漆卡包 | [8e665af](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/8e665af66869aa1f7b4a5b0e6e1d23ebb76ee87c) |
+| Y2-11 第86批 發條積木火車 | [56282ba](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/56282bab8976b8675afbf873afa7d5acae2ac9c8) |
+| Y2-11 第87批 發條釋放與積木紙花 | [98fca32](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/98fca3261c150c9ea64e3669641d43806ec6d40c) |
+| Y2-11 第88批 玩具箱大冒險標題與月檢 | [54b1787](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/54b17871c99331ba7d6bdc3fa71a3e141db03ecb) |
+
+### [Y2-12 極光雪原](Y2-12-QA.md) · [構圖](../../previews/Y2-12/key.webp)
+第89批 [極光雪原構圖](Y2-12-QA.md)
