@@ -52,6 +52,12 @@ a8ccb247f05fa5aed07cd2e9e0b8a151c03ea9eb4ff4cb5c16d1e9cb4045e5af  cards/Y2-05/sc
 d7a26d1b1b92ffe89840f2fd043099f3252a2ad4bf49fc286a8a8d3cdcdb169e  cards/Y2-05/title/Y2-05-title.webp
 18cdb68bf8faea846feca422e811225a20e897e2babb1f734e6095748d327586  cards/Y2-05/title/source/export.sh
 bd8f18ce6cd5ab48310cf6a4e1491c246c890930839644a57c408c129bf5cfb0  cards/Y2-05/title/source/script.png
+4e1195e3fab9a4ee91b02a028d3cf6c9abc20459a4bb51839034da18bfb92308  previews/Y2-05/audio/loop-joint.ogg
+30b73e40a43bad535a2c52a7899801f40bbe0aef5aa1d8d97904adb2bf1d5ae3  previews/Y2-05/audio/metrics.json
+4104699a5f9a07fa4f009ee6f5808687595976c9bcfce9d8417073ebcd02fbb7  previews/Y2-05/audio/mix-ssr.ogg
+d227fdef1c65f01f648db248e0567ada4c9e29ae92cfc094b56855c0e1a2e1d0  previews/Y2-05/audio/mix-ur.ogg
+a660933e53f10474fda737662e8dbdd5f3a12d9189b5cdafecb2f5c48f4b19c9  previews/Y2-05/audio/progressive.ogg
+16a97882acca192361fdd8724d9175a8ff73afc0a42cb2d2243eda60e27e90f0  previews/Y2-05/audio/waveforms.png
 6f8919edc4aaf1708b401856b38ebdd7509927479df17dbaa221b06016c02c14  previews/Y2-05/blend.png
 a173d8445be572d3e7e09e144d21f4e5173b01eda88bcaea694d33a7c042cfcf  previews/Y2-05/burst.mp4
 db0bdaf527a3939560f5b49902f1e3f780ead313fe03cb1e42acb2a9b112ee33  previews/Y2-05/cart.png
@@ -71,9 +77,9 @@ ca90bc8c592a44ca4500c292a222b96766e506e832af07fbbc559e33da073f7d  previews/Y2-05
 885603382a73b677cca3a61d49f4a6efb050ec1aa570da42a8f04ef32aa92487  previews/Y2-05/stage.png
 3c7025c3139e7bee521b450488e64508e404211ff94700e71f1257d9ae19b7b4  previews/Y2-05/title.png
 edd1dff8a9233f9104cf52081a84c7368818beba603b3fa74c04584aa1b611f7  previews/Y2-05/traverse.webp
+90ee4255910a52f6962979e3ab85a1d64c50fe292155c72a1e94875a68233965  vfx/Y2-05/crystalburst/QA.md
 11b2e2573d2be48c2281057641b3bd2207471777af20184fb5a5cc484b6aae4c  vfx/Y2-05/crystalburst/Y2-05-fx-crystalburst.png
 3141c0c6ae9551a3da7bd372f246b39c6fd71ac4b03e7d99d8c798a8e5a71bd5  vfx/Y2-05/crystalburst/Y2-05-fx-crystalburst.webp
 12010beab741ec1e89e0e8bd7e8c6ace2a0f5095aa39f6503f296217d258553d  vfx/Y2-05/crystalburst/manifest.json
 fa2dcfb2b13840d41184988a828b1a2e63a8094131ea9ff0bc3dcb3eb9e62edf  vfx/Y2-05/crystalburst/source/burst.cjs
 d0331c6e43b353eca7dfc6d6c02e8064760b0f91a5f0977c75faf27d6e90d123  vfx/Y2-05/crystalburst/source/preview.cjs
-90ee4255910a52f6962979e3ab85a1d64c50fe292155c72a1e94875a68233965  vfx/Y2-05/crystalburst/QA.md

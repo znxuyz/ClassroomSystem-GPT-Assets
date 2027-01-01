@@ -45,6 +45,12 @@ c5df1e4f0924997e91dbb68c0ff564299344c86b3ac5bab5aac58ee6b84e7a16  cards/Y2-06/ti
 6c67790a83593392f354dbff32e7893897b2491a9878f91b48968a3725606e83  cards/Y2-06/title/Y2-06-title.webp
 80fcbf913d1a0297a03e2ab43a1181bfb74e799b14faf262da61c32a8b6cf79c  cards/Y2-06/title/source/export.sh
 745a5817a8cc456c7e437fcb43c380723b854a9c63d34eb8965242083bf420ff  cards/Y2-06/title/source/script.png
+e4a961116f83c5b5922516a8053fc04bb79c20ee7b66ebd717e7d7de08f7dd1b  previews/Y2-06/audio/loop-joint.ogg
+c9cf9a690ecf46ea4a83c837207cac2c3fbfc52bce333043faccd2b2101668b2  previews/Y2-06/audio/metrics.json
+88acb3d26727bd91448cbe98f23ad6935faf031c5a4c3826c841977bae25e5df  previews/Y2-06/audio/mix-ssr.ogg
+caea0c90eba19d64d295d1d65cff0bdc6dcd43c6aa56b7b5c81196cdcdce6bf4  previews/Y2-06/audio/mix-ur.ogg
+d9cdc106441893b91c6881e814d3dc215150654cc027e83f76fa178bcd068cd1  previews/Y2-06/audio/progressive.ogg
+42e937287e052581578393ec893fcf4f7c6efe4176a62af06b3c5e10c53e45c2  previews/Y2-06/audio/waveforms.png
 7e3cf1c8814ca32f1be7f221a3609811e5f316fcb5a13b66ecfb58a975479f39  previews/Y2-06/blend.png
 83f92861e6aeda546deeeabb9aa4faa2a814b2ddd02482d8f571ace32d905090  previews/Y2-06/burst.mp4
 dd3b4c9508bd50e43f966c4063f1695d4cfaf0371adda972af76981b19ee509e  previews/Y2-06/check.txt
@@ -64,10 +70,10 @@ e4b7b2525707b6f99a687a549709d846f30ceb537c01cee60f43d26677cdf18a  previews/Y2-06
 19cb78d11597d177d997d1f43eceb561c35b9c2ab35fff7cee2a7d5465f5b8a3  previews/Y2-06/stone.png
 c32ea8467236218d94961da2883159835045cf46da7c0f2c1c858a91e0520089  previews/Y2-06/title.png
 0a81dd67cc951bab956e11600806412eed28749da88ec29743ba33f1a534ae52  previews/Y2-06/traverse.webp
+57bfa81c133d6f4de02e72447db9c7f1dd1a8d66e5a18f4af027386f0c43b947  vfx/Y2-06/qiburst/QA.md
 96be4e9084e4c6744cb8b17f6c664d3f6dd77f1f5cf6b5d29432ce58603b5fd9  vfx/Y2-06/qiburst/Y2-06-fx-qiburst.png
 4b269dc0ef523d1515f650c892e644a561694048afb955a094eef86cdc3ba79e  vfx/Y2-06/qiburst/Y2-06-fx-qiburst.webp
 57488fb4f961d49e26e3e7018784c9b227a2113b5bb55b1e31299819082c4e23  vfx/Y2-06/qiburst/manifest.json
 e21b17401f104cea1ca800d1e855d84687686f2adcbae825d1b27035b012ebea  vfx/Y2-06/qiburst/source/burst.cjs
 2f6a047d1c8fa08a64ed3ac30d3fc6b0855ae0431dd1fa2246b8e53d84c3f350  vfx/Y2-06/qiburst/source/preview.cjs
 1f51ee1d90363bf2e353ec78fc0fe7ea2acbe309b1b195abf12a2c0b41898c2a  vfx/Y2-06/qiburst/source/refraction.glsl
-57bfa81c133d6f4de02e72447db9c7f1dd1a8d66e5a18f4af027386f0c43b947  vfx/Y2-06/qiburst/QA.md

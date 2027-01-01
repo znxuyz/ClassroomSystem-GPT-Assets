@@ -50,6 +50,12 @@ e892ab957eadb81819f06e3328e43e2a0a85a69bbfd398eea26f0f3cc4003b56  cards/Y2-08/ti
 3f278ae28a178950fbd2d28c726f5bcd4000bfdece3e416c2359dfd7bde28280  cards/Y2-08/title/source/export.sh
 2c73efe2e24bd534b2b112a8437fcf112a74e1422439167e523e8328cb3de99d  cards/Y2-08/title/source/script.png
 fc75301654474f377b5a2ecc375e6560faa702179344321af42a4a1d38b26952  previews/Y2-08/arch.png
+2b08b1bf858e55b84ae1b8443d7fcb73beed3b4a1ad420462aa30b93e4575e1b  previews/Y2-08/audio/loop-joint.ogg
+56e47b005b61ac02f15d62b6a713614862e15c7e0098c2d089f73c5bb9a6ecea  previews/Y2-08/audio/metrics.json
+9e5aab0bfe89389645c697fb70add8fda0575ad77ea579da8ea3b857058850e4  previews/Y2-08/audio/mix-ssr.ogg
+2669fba30c16d902ba2030279296d9c8244d1f94458fedf40e09e2d8a39a527e  previews/Y2-08/audio/mix-ur.ogg
+409cf5772cac4bd700dbd75eafcf824db8a2433370279b6d9b199a216b7b7988  previews/Y2-08/audio/progressive.ogg
+d62d4ffc65d1d9ff953a158fd66c1759f8258f3be48eee98f96ad5fd75ac285f  previews/Y2-08/audio/waveforms.png
 4bcad1052f22391c65fa1ac70187ac69c6c6ad7a4deaf85a44ce0ebec9f125e9  previews/Y2-08/bao.png
 f23d20979ccbe2f3d450e6239c792ec53bf7697aa95383c87b20122608260442  previews/Y2-08/blend.png
 a495ed15532d42252bb43bfe771378f368762cba9257395fd5991106b5f0e935  previews/Y2-08/burst.mp4
@@ -67,9 +73,9 @@ b79a33611941d079d497610a62072f895fc459abe03fce87cab6805a12f3c2f3  previews/Y2-08
 1206f45a77158bb2d829ca8338a3bdc6668de860cf6f59a66df119bc5563ebe1  previews/Y2-08/title.png
 17a8150fce8c33e808e53ba6a489636703d23e50fed18c0fad60114c60a9c7f2  previews/Y2-08/traverse.webp
 4052674af849044c41ed0ebdb47c4ce31c0f28b3f692b0fd2014e2b95695142d  previews/Y2-08/tray.png
+65da8004ed3d6864872a3de247d2f234d61785246c4f3bad2db4abdb0293b35e  vfx/Y2-08/neonsteam/QA.md
 197783ef0308f4169c28cc0f4c9978078c58b40db51b0d109770d0290e6fe78a  vfx/Y2-08/neonsteam/Y2-08-fx-neonsteam.png
 64569528229faf9afa506aafe973a4a9c7c2d6eb179d6ebf77696159911a79f4  vfx/Y2-08/neonsteam/Y2-08-fx-neonsteam.webp
 f414a9e01c314c841286de36c3a399857cf18b181449d7ca81e8040fd026f20a  vfx/Y2-08/neonsteam/manifest.json
 b64afecb86dc4fb8fafa1afe23fa6b6909f9bb7aabe23247bd61ba4d6c2dd540  vfx/Y2-08/neonsteam/source/burst.cjs
 da9b921f7313de975cd1d5501cef5e700b997efd86192ceacbb693870bd8ef3a  vfx/Y2-08/neonsteam/source/preview.cjs
-65da8004ed3d6864872a3de247d2f234d61785246c4f3bad2db4abdb0293b35e  vfx/Y2-08/neonsteam/QA.md

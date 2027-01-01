@@ -51,6 +51,12 @@ b0044d2ccad087775517f2cffc236a2c39a0da901514da2118e6c74cb3a53667  cards/Y2-11/ti
 ae55aa757f93867dc9b5eb3eb9043a51325fd98714b8820e4ed749218bcb8267  cards/Y2-11/title/Y2-11-title.webp
 b2f9d80156fde23a59bfca12b574cc9e7df24ba08c15c9746b694f3ff1ab05cb  cards/Y2-11/title/source/export.sh
 ddc9b88faf6ea6a6288a205da05909f21c18b84ae301bac0fb4a3a08b5075748  cards/Y2-11/title/source/script.png
+402728e943814bae4849ec31605fd8a9fee602bf16ad0f029d6a5a39a3ece917  previews/Y2-11/audio/loop-joint.ogg
+46461cf739e4228f1f9fc329fac9763dafee2612063fc8cb784ba3fc35f99612  previews/Y2-11/audio/metrics.json
+1c5f00bd2b3ed1e259efac95e2c60425e9c27594734e641ed3d998ea463e0c9f  previews/Y2-11/audio/mix-ssr.ogg
+642256974de26ebcf2c2e56b34bb6cc89c012a5abdb5ebb45744c07f72232ce7  previews/Y2-11/audio/mix-ur.ogg
+5c44443823612192f2b476813896202934e4cdc612a143e33975b433f1665d07  previews/Y2-11/audio/progressive.ogg
+6ded1250143195cabb073a58979b45e35317b08b2caaf85f9ee5517ee7c0743e  previews/Y2-11/audio/waveforms.png
 26c2087eca08d1245f1ac13741adccda0f60539136c30334608c9dd5f5953a60  previews/Y2-11/blend.png
 3f953b5c42e8f75e2c62f2e14e5ed946d5e610d1e6c9e234012d377d4166b944  previews/Y2-11/burst.mp4
 62ca4dd360926e17e287f71c25f094ec6491d1b7b207022d8233a46e68cf366c  previews/Y2-11/check.txt
@@ -70,9 +76,9 @@ e97bc3ee0fe6057ed2b9395b343ee2ea19eabcd135c425ce94f948a1430950d2  previews/Y2-11
 9f5fee26b4fb76280c80e52665caf603ceda3b4c1e49896f83f1dcc79f17039b  previews/Y2-11/traverse.webp
 c8b42a47698718ab0dd216e27c240597d606c5fcb44ab89c0fa69366e105c3d0  previews/Y2-11/tray.png
 4eddb2c8c9b40381b11b2aea53255fb4cd944e32ef1bdad74e5bb64d139eb61c  previews/Y2-11/turn.png
+152ca596e9688c83a4aab374dc65a75e3a31e03f4e70122fa4f46c222bce29cc  vfx/Y2-11/toyburst/QA.md
 c2024b9bebb75715f9813fa10ec60fac58bdffb1a507a423ff27a430d6369678  vfx/Y2-11/toyburst/Y2-11-fx-toyburst.png
 302f397b7f9c4558b1c481ee28acd3dc5792c0761bb4fcbbae69eadff8b2229b  vfx/Y2-11/toyburst/Y2-11-fx-toyburst.webp
 85da7bf524ca169fb35caaf3b15b3da5af1c471ab3a605ebf253059d3cd3384a  vfx/Y2-11/toyburst/manifest.json
 194cc90cbda961abc1fd3b74468faf0ea3cd9a721ad957a5c7d23ab68cdbb097  vfx/Y2-11/toyburst/source/burst.cjs
 1ed9c5b18a3730e8ae4ce023890f901bf7b013df440e79e9eec18466dbb8896f  vfx/Y2-11/toyburst/source/preview.cjs
-152ca596e9688c83a4aab374dc65a75e3a31e03f4e70122fa4f46c222bce29cc  vfx/Y2-11/toyburst/QA.md

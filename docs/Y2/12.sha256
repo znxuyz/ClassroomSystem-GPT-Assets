@@ -46,6 +46,12 @@ bcf161309b140b149d7c8cf9f1b47690ab584f139d74792a940a271fdd0be31f  cards/Y2-12/ti
 3ea40a4ea3e8891545d2a4f49814c642927b9e3290a889e1d7d6ebf66882ff1a  cards/Y2-12/title/Y2-12-title.webp
 9f80310ff556cf75a86d0a18dc78c94c98727cb9715c7776de5433aaa5c030ad  cards/Y2-12/title/source/export.sh
 1068bdd0e84668082fd4e4f668266d83c270f56bf0e15abd4c262dffec48d9bd  cards/Y2-12/title/source/script.png
+4abadb7a55366896404fb550bca627b31e41a1366645ccbfcb2720c11ebc20e7  previews/Y2-12/audio/loop-joint.ogg
+1934f4a643800deda82bf924f2958c446ebffbf080680a60bc602159851646eb  previews/Y2-12/audio/metrics.json
+55a19c33600d0ec038a0ffda37b316da55640c514f293f8638140c280ce1c0f6  previews/Y2-12/audio/mix-ssr.ogg
+3703bc22b49b1dea69fa58ed01021064488ec2e4a5bbf2ea682c4437f591a032  previews/Y2-12/audio/mix-ur.ogg
+b95fd04df05d03a08e436567057c7af40584ebdc3594c05eb38c6f166d42a739  previews/Y2-12/audio/progressive.ogg
+b8ad4463dfb607b9e71bc469e8fcf10a7c1fc73d90f034a6f78059d80cdf4ab5  previews/Y2-12/audio/waveforms.png
 2fc33d9e9c10fd9ec044bd91146952bc62e29bd63a06404e96e832429a5fe16e  previews/Y2-12/blend.png
 72929d1c351138b432d9c6184942edc89fa6830c4686d301272cb19688ac772c  previews/Y2-12/burst.mp4
 54110620b023561b7572c75d6d3418a57fd8a519dbdd9f1351d28f84b953b98f  previews/Y2-12/check.txt
@@ -64,9 +70,9 @@ f29486df81f7a04ea14346c87e707334fd15e138b18ccf8fc20e4933ed5bac47  previews/Y2-12
 5a332fb1388dbf96d9463beb95bb70f358a5f5565f3c9fb66eacce8b5dc7106a  previews/Y2-12/title.png
 c42114c029680467c98ce21f1d83efeab5175e5978b1e880d0afbe5d18e992c2  previews/Y2-12/traverse.webp
 747ef7cbf14eae80516d3b0ae3488710a4ba134139fca2aff30d9302d5037a53  previews/Y2-12/tray.png
+9aca09a80609858b7f1914981bde41dd166032267a37cb50d40fb827c32c24ac  vfx/Y2-12/auroraburst/QA.md
 09c5aeea4d13a4b340a3269c6227a544e486b406fae192dff9560eeb611f037f  vfx/Y2-12/auroraburst/Y2-12-fx-auroraburst.png
 aaa6dbbd0fbdce327b1a362157334999a28f0f9f04f20c3664514d8381066d23  vfx/Y2-12/auroraburst/Y2-12-fx-auroraburst.webp
 9e30cf1036b75c9d89af15f8a8b78c0385ea9994b9b72ff589eca4a70e67d614  vfx/Y2-12/auroraburst/manifest.json
 8716aa16fc74c0d185cfe0e98c37b6f16ef10bf3b76f64f65fcb0b2ed053c21b  vfx/Y2-12/auroraburst/source/burst.cjs
 22ab19d61b82577c1125e3ddf0d756a41df8d12feca260aa8effb3483ed7c9b7  vfx/Y2-12/auroraburst/source/preview.cjs
-9aca09a80609858b7f1914981bde41dd166032267a37cb50d40fb827c32c24ac  vfx/Y2-12/auroraburst/QA.md

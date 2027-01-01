@@ -283,3 +283,5 @@
 | Y2-12 第94批 霜晶成形與可變形極光帶 | [00b7b39](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/00b7b396fd5189a2d17a01be29eb25f0cd43af02) |
 | Y2-12 第95批 冰霧折射與極光爆發 | [39c544a](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/39c544afe45f814c96ec1e51b37c879316f2d60c) |
 | Y2-12 第96批 極光雪原標題與月檢 | [660bd6a](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/660bd6a1a532a9c772ef6e04382a34afa783b586) |
+
+第97批 [混音與循環試聽](supplement.md)
