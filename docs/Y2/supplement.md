@@ -39,3 +39,32 @@
 |Y2-10|南瓜糖旋|[單播](../../previews/Y2-10/rare.mp4)|[循環](../../previews/Y2-10/ambient.mp4)|[特效](../../vfx/Y2-10/)|
 |Y2-11|發條彈簧|[單播](../../previews/Y2-11/rare.mp4)|[循環](../../previews/Y2-11/ambient.mp4)|[特效](../../vfx/Y2-11/)|
 |Y2-12|極光波帷|[單播](../../previews/Y2-12/rare.mp4)|[循環](../../previews/Y2-12/ambient.mp4)|[特效](../../vfx/Y2-12/)|
+
+## 第 99 批　清單、重組與分鏡檢查
+
+[十二月揭曉對照](reveal.jpg) · [離線檢查頁](review.html) · [逐月進度](progress.csv)
+
+在倉庫根目錄執行 `python3 -m http.server 8080 --bind 127.0.0.1`，用支援 OGG 的瀏覽器開啟 http://127.0.0.1:8080/docs/Y2/review.html 。GitHub 檔案頁只顯示 HTML 原碼。檢查頁以第 97 批混音的時間為基準，支援月份、SSR／UR、拖曳、靜音及低動態切換。以 Chromium 測過十二個月份六個時間點的繪製、SSR 播放及低動態選項。此為 13 秒離線分鏡，使用簡化核心定位及卡包示意，未提供正式背景循環影片或電影分鏡影片。未測正式遊戲內讀卡、裝置記憶體和畫面時間。
+
+各月 manifest.json 按倉庫根目錄記錄檔案位置、大小、SHA-256、Git blob、影像尺寸或音訊參數。共 817 筆，含 PNG、WebP、WAV、OGG、組裝與播放資料，格式版本分別計數。原畫、試聽、程式與預覽另由全年校驗清單涵蓋。清單採本庫自訂交接格式。月度清單檔可在加入素材至 Git 暫存區後用 `python3 docs/Y2/inventory.py --write` 重建，需 Pillow。用 `python3 docs/Y2/inventory.py HEAD` 核對指定 Git 樹。用 `node docs/Y2/rebuild.cjs` 加 sharp 重組場景、卡包，全年 12 組 RGBA 比對無差異。全庫離線驗證另見 audit.py。
+
+|月度清單|整合時優先檢查|
+|---|---|
+|[Y2-01 蛋蛋孵化所](../../cards/Y2-01/manifest.json)|蛋殼受力方向與裂光同步|
+|[Y2-02 怪奇混搭獸](../../cards/Y2-02/manifest.json)|漏斗進料遮擋和轉子方向|
+|[Y2-03 變異花園](../../cards/Y2-03/manifest.json)|藤根與台座接點、花瓣遮卡|
+|[Y2-04 雷雨天氣精靈](../../cards/Y2-04/manifest.json)|閃電接收點與低閃光模式|
+|[Y2-05 寶石巨獸](../../cards/Y2-05/manifest.json)|晶簇生長和碎片高亮|
+|[Y2-06 功夫動物](../../cards/Y2-06/manifest.json)|撞槌落點與鐘擺相位|
+|[Y2-07 極限運動](../../cards/Y2-07/manifest.json)|翻板方向、四輪落地|
+|[Y2-08 霓虹夜市](../../cards/Y2-08/manifest.json)|霓虹分段與蒸氣亮度|
+|[Y2-09 古代遺跡守衛](../../cards/Y2-09/manifest.json)|石門轉軸與符文拼合|
+|[Y2-10 南瓜怪物派對](../../cards/Y2-10/manifest.json)|笑口噴糖與正背面切換，沒有連續三維轉台|
+|[Y2-11 玩具箱大冒險](../../cards/Y2-11/manifest.json)|發條方榫與七輪貼軌|
+|[Y2-12 極光雪原](../../cards/Y2-12/manifest.json)|天空光層不可疊加兩次，校準仰角|
+
+## 補件歷史
+
+[第 97 批音訊](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/47e45fd92586e18a4766726c7bb452855dbcbe58) · [第 98 批特效](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commit/0e5647fdeba004c2b00634ba14a349b38ead20d5) · [第 99 批逐月清單與分鏡版本歷史](https://github.com/znxuyz/ClassroomSystem-GPT-Assets/commits/year2-assets/docs/Y2/review.html)
+
+進度表的月份 SHA 對應原月度交付，全年補件以此歷史為準。
